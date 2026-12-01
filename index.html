@@ -734,6 +734,29 @@
       gap: 5px;
       min-width: 0;
     }
+    .atoz-header-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .btn-atoz-edit {
+      display: none;
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #7dd3fc;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-atoz-edit.visible {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
     .atoz-badge {
       display: inline-flex;
       align-items: center;
@@ -1402,7 +1425,7 @@
               <span class="atoz-badge">১. এক নজরে ও ইতিহাস</span>
               <h3>দোহাজারী পৌরসভার ইতিহাস, ভৌগোলিক অবস্থান ও ৯টি ওয়ার্ড</h3>
             </div>
-            <span class="atoz-chevron">▼</span>
+            <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-history')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
           <div class="atoz-body">
             <p>দক্ষিণ চট্টগ্রামের চন্দনাইশ উপজেলার অন্তর্গত অত্যন্ত গুরুত্বপূর্ণ ও ঐতিহ্যবাহী জনপদ দোহাজারী। মোগল আমলে দুই হাজার সৈন্যের ঘাঁটি বা হাজারী পরিবারের ইতিহাস থেকে 'দোহাজারী' নামের উৎপত্তি। শঙ্খ (সাঙ্গু) নদীর তীরে অবস্থিত এই শহরটি বর্তমানে প্রথম শ্রেণির পৌরসভায় উন্নীত হয়েছে।</p>
@@ -1435,7 +1458,7 @@
               <span class="atoz-badge">২. মেডিকেল হব ও ডায়াগনস্টিক</span>
               <h3>সেইফ হেলথ ডায়াগনস্টিক সেন্টার ও দোহাজারী স্বাস্থ্যসেবা</h3>
             </div>
-            <span class="atoz-chevron">▼</span>
+            <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-medical')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
           <div class="atoz-body">
             <p>দোহাজারী ও পার্শ্ববর্তী সাতকানিয়া-লোহাগাড়া-বাঁশখালী অঞ্চলের মানুষের আধুনিক রোগ নির্ণয় ও চিকিৎসার অন্যতম প্রধান কেন্দ্র এখন দোহাজারী মেডিকেল হব।</p>
@@ -1467,7 +1490,7 @@
               <span class="atoz-badge">৩. যাতায়াত, রেলস্টেশন ও শঙ্খ সেতু</span>
               <h3>দোহাজারী রেলওয়ে স্টেশন, শঙ্খ সেতু ও সড়ক যোগাযোগ</h3>
             </div>
-            <span class="atoz-chevron">▼</span>
+            <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-transport')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
           <div class="atoz-body">
             <p>চট্টগ্রাম–কক্সবাজার রেলপথ চালু হওয়ার পর দোহাজারী রেলওয়ে স্টেশন দক্ষিণ চট্টগ্রামের অন্যতম ব্যস্ত জংশনে পরিণত হয়েছে। পাশাপাশি চট্টগ্রাম-কক্সবাজার মহাসড়কের শঙ্খ সেতু দোহাজারীকে বান্দরবান ও কক্সবাজারের সাথে যুক্ত করেছে।</p>
@@ -1499,7 +1522,7 @@
               <span class="atoz-badge">৪. কৃষি ও দোহাজারী সবজি আড়ত</span>
               <h3>দক্ষিণ চট্টগ্রামের বৃহত্তম সবজি ভাণ্ডার ও পাইকারি আড়ত</h3>
             </div>
-            <span class="atoz-chevron">▼</span>
+            <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-agri')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
           <div class="atoz-body">
             <p>শঙ্খ নদীর উর্বর পলিমাটিতে উৎপাদিত টাটকা সবজির জন্য দোহাজারী সারাদেশে বিখ্যাত। প্রতিদিন ভোর থেকে দোহাজারী রেলস্টেশন ও বাজার সংলগ্ন সবজি আড়তে কোটি টাকার পাইকারি সবজি কেনাবেচা হয়।</p>
@@ -1530,7 +1553,7 @@
               <span class="atoz-badge">৫. শিক্ষাপ্রতিষ্ঠান</span>
               <h3>দোহাজারীর স্কুল, কলেজ ও মাদ্রাসাসমূহ</h3>
             </div>
-            <span class="atoz-chevron">▼</span>
+            <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-edu')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
           <div class="atoz-body">
             <p>শিক্ষা ও সংস্কৃতিতে দোহাজারী পৌরসভা বরাবরই অগ্রগামী। এখানে সরকারি প্রাথমিক বিদ্যালয়, ঐতিহ্যবাহী উচ্চ বিদ্যালয় ও ফাজিল-আলিম মাদ্রাসা রয়েছে।</p>
@@ -1554,7 +1577,7 @@
               <span class="atoz-badge">৬. দর্শনীয় স্থান</span>
               <h3>দোহাজারীর দর্শনীয় ও প্রাকৃতিক সৌন্দর্যমণ্ডিত স্থান</h3>
             </div>
-            <span class="atoz-chevron">▼</span>
+            <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-tourism')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
           <div class="atoz-body">
             <p>বিকেলের নির্মল বাতাস ও প্রাকৃতিক দৃশ্য উপভোগ করার জন্য দোহাজারী ভ্রমণপিপাসুদের কাছে অত্যন্ত প্রিয় জায়গা।</p>
@@ -1585,7 +1608,7 @@
               <span class="atoz-badge">৭. ব্যাংক ও ডাকঘর</span>
               <h3>ব্যাংকিং সেবা, এটিএম বুথ ও দোহাজারী ডাকঘর</h3>
             </div>
-            <span class="atoz-chevron">▼</span>
+            <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-bank')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
           <div class="atoz-body">
             <p>ব্যবসায়ী ও প্রবাসীদের রেমিট্যান্স লেনদেনের সুবিধার্থে দোহাজারী বাজারে সরকারি-বেসরকারি একাধিক ব্যাংকের শাখা ও ডাকঘর রয়েছে।</p>
@@ -1612,7 +1635,7 @@
               <span class="atoz-badge">৮. পৌরসভা ও জরুরি প্রশাসন</span>
               <h3>দোহাজারী পৌরসভা, পুলিশ ও জরুরি সেবা</h3>
             </div>
-            <span class="atoz-chevron">▼</span>
+            <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-admin')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
           <div class="atoz-body">
             <p>নাগরিক সনদ, জন্ম নিবন্ধন, আইনশৃঙ্খলা ও জরুরি দুর্যোগ মোকাবিলায় দোহাজারীর প্রশাসনিক দপ্তরসমূহ।</p>
@@ -1636,7 +1659,7 @@
               <span class="atoz-badge">৯. সার্ভিস ও সমাজ</span>
               <h3>সামাজিক সংগঠন, যুব উন্নয়ন ও নাগরিক সেবা</h3>
             </div>
-            <span class="atoz-chevron">▼</span>
+            <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-society')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
           <div class="atoz-body">
             <p>দোহাজারীর মানবিক ও সামাজিক উন্নয়নে স্থানীয় যুব সংগঠন ও স্বেচ্ছাসেবী ফোরামগুলো গুরুত্বপূর্ণ ভূমিকা রাখছে।</p>
@@ -1746,6 +1769,7 @@
     const db = getFirestore(app);
     const LISTINGS_COL = "dohazari_listings";
     const CATEGORIES_COL = "dohazari_categories";
+    const ATOZ_COL = "dohazari_atoz_sections";
 
     const BLOOD_DONORS_LIST = [
       // B+
@@ -2245,6 +2269,8 @@
     let isAdmin = false;
     let firestoreDocs = [];
     let firestoreCategories = [];
+    let firestoreAtozSections = {};
+    let defaultAtozSnapshot = {};
     let activeModalServiceId = null;
     let activeBloodGroupFilter = 'ALL';
     let savedItems = JSON.parse(localStorage.getItem('amarDohazariSaved') || '[]');
@@ -3332,6 +3358,229 @@
 
     // ==================== FIREBASE LISTENERS ====================
 
+
+    // ==================== A-TO-Z LIVE EDIT & SYNC ====================
+
+    function captureDefaultAtozSections() {
+      document.querySelectorAll('.atoz-card').forEach(card => {
+        const id = card.id;
+        const badgeEl = card.querySelector('.atoz-badge');
+        const titleEl = card.querySelector('.atoz-header h3');
+        const bodyEl = card.querySelector('.atoz-body');
+        const introEl = bodyEl ? bodyEl.querySelector(':scope > p') : null;
+        const boxes = bodyEl ? Array.from(bodyEl.querySelectorAll('.detail-box')) : [];
+
+        defaultAtozSnapshot[id] = {
+          badge: badgeEl ? badgeEl.textContent.trim() : '',
+          title: titleEl ? titleEl.textContent.trim() : '',
+          intro: introEl ? introEl.textContent.trim() : '',
+          boxes: boxes.map(b => {
+            const h4 = b.querySelector('h4');
+            const p = b.querySelector('p');
+            const chips = Array.from(b.querySelectorAll('.mini-chip')).map(c => c.textContent.trim());
+            return {
+              heading: h4 ? h4.textContent.trim() : '',
+              text: p ? p.textContent.trim() : '',
+              chips,
+              featured: b.classList.contains('featured')
+            };
+          })
+        };
+      });
+    }
+
+    function applyAtozSectionsToDOM() {
+      document.querySelectorAll('.atoz-card').forEach(card => {
+        const id = card.id;
+        const base = defaultAtozSnapshot[id];
+        if (!base) return;
+        const custom = firestoreAtozSections[id];
+
+        const badgeEl = card.querySelector('.atoz-badge');
+        const titleEl = card.querySelector('.atoz-header h3');
+        const bodyEl = card.querySelector('.atoz-body');
+        const introEl = bodyEl ? bodyEl.querySelector(':scope > p') : null;
+        const gridEl = bodyEl ? bodyEl.querySelector('.detail-grid') : null;
+
+        const badgeText = (custom && custom.badge) ? custom.badge : base.badge;
+        const titleText = (custom && custom.title) ? custom.title : base.title;
+        const introText = (custom && custom.intro !== undefined) ? custom.intro : base.intro;
+        const boxesData = (custom && Array.isArray(custom.boxes) && custom.boxes.length > 0)
+          ? custom.boxes
+          : base.boxes;
+
+        if (badgeEl) badgeEl.textContent = badgeText;
+        if (titleEl) titleEl.textContent = titleText;
+        if (introEl) introEl.textContent = introText;
+
+        if (gridEl) {
+          gridEl.innerHTML = '';
+          boxesData.forEach(bData => {
+            const boxDiv = document.createElement('div');
+            boxDiv.className = `detail-box ${bData.featured ? 'featured' : ''}`;
+            const chipsHtml = (bData.chips && bData.chips.length > 0)
+              ? `<div class="detail-meta">${bData.chips.map(ch => `<span class="mini-chip">${escapeHtml(ch)}</span>`).join('')}</div>`
+              : '';
+            boxDiv.innerHTML = `
+              <h4>${escapeHtml(bData.heading)}</h4>
+              <p>${escapeHtml(bData.text)}</p>
+              ${chipsHtml}
+            `;
+            gridEl.appendChild(boxDiv);
+          });
+        }
+
+        const searchTerms = [
+          badgeText,
+          titleText,
+          introText,
+          ...boxesData.flatMap(b => [b.heading, b.text, ...(b.chips || [])])
+        ].join(' ');
+        card.setAttribute('data-search', searchTerms);
+      });
+    }
+
+    function updateAtozAdminButtonsUI() {
+      document.querySelectorAll('.btn-atoz-edit').forEach(btn => {
+        btn.classList.toggle('visible', isAdmin);
+      });
+    }
+
+    function openAdminEditAtozModal(secId) {
+      if (!isAdmin) {
+        openAdminLoginModal();
+        return;
+      }
+      activeModalServiceId = null;
+      const base = defaultAtozSnapshot[secId];
+      const custom = firestoreAtozSections[secId];
+      const current = {
+        badge: (custom && custom.badge) ? custom.badge : (base ? base.badge : ''),
+        title: (custom && custom.title) ? custom.title : (base ? base.title : ''),
+        intro: (custom && custom.intro !== undefined) ? custom.intro : (base ? base.intro : ''),
+        boxes: (custom && Array.isArray(custom.boxes) && custom.boxes.length > 0)
+          ? custom.boxes
+          : (base ? base.boxes : [])
+      };
+
+      document.getElementById('modalIcon').textContent = '📖';
+      document.getElementById('modalTitle').textContent = 'A to Z অধ্যায় এডিট (Live)';
+      document.getElementById('modalSubtitle').textContent = 'সেভ করলে সাথে সাথে সবার ফোনে লেখা পরিবর্তন হবে';
+
+      const b0 = current.boxes[0] || { heading: '', text: '', chips: [], featured: true };
+      const b1 = current.boxes[1] || { heading: '', text: '', chips: [], featured: false };
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="saveAdminAtozSection(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <input type="hidden" id="atozSecId" value="${escapeHtml(secId)}" />
+
+          <div class="form-group">
+            <label>ব্যাজ / অধ্যায় নম্বর *</label>
+            <input type="text" id="atozBadge" value="${escapeHtml(current.badge)}" required />
+          </div>
+
+          <div class="form-group">
+            <label>অধ্যায়ের মূল শিরোনাম *</label>
+            <input type="text" id="atozTitle" value="${escapeHtml(current.title)}" required />
+          </div>
+
+          <div class="form-group">
+            <label>মূল বর্ণনা *</label>
+            <textarea id="atozIntro" rows="3" required>${escapeHtml(current.intro)}</textarea>
+          </div>
+
+          <div style="background:#ecfdf5; border:1px solid #6ee7b7; padding:10px 12px; border-radius:12px; display:flex; flex-direction:column; gap:8px;">
+            <div style="font-size:13px; font-weight:700; color:#065f46;">প্রথম বক্স (হাইলাইট)</div>
+            <div class="form-group">
+              <label>বক্স ১ শিরোনাম</label>
+              <input type="text" id="atozBox1Heading" value="${escapeHtml(b0.heading)}" required />
+            </div>
+            <div class="form-group">
+              <label>বক্স ১ বিবরণ</label>
+              <textarea id="atozBox1Text" rows="2" required>${escapeHtml(b0.text)}</textarea>
+            </div>
+            <div class="form-group">
+              <label>চিপ/ট্যাগ (কমা দিয়ে লিখুন)</label>
+              <input type="text" id="atozBox1Chips" value="${escapeHtml((b0.chips || []).join(', '))}" />
+            </div>
+          </div>
+
+          <div style="background:#f8fafc; border:1px solid #cbd5e1; padding:10px 12px; border-radius:12px; display:flex; flex-direction:column; gap:8px;">
+            <div style="font-size:13px; font-weight:700; color:#0f172a;">দ্বিতীয় বক্স</div>
+            <div class="form-group">
+              <label>বক্স ২ শিরোনাম</label>
+              <input type="text" id="atozBox2Heading" value="${escapeHtml(b1.heading)}" required />
+            </div>
+            <div class="form-group">
+              <label>বক্স ২ বিবরণ</label>
+              <textarea id="atozBox2Text" rows="2" required>${escapeHtml(b1.text)}</textarea>
+            </div>
+            <div class="form-group">
+              <label>চিপ/ট্যাগ (কমা দিয়ে লিখুন)</label>
+              <input type="text" id="atozBox2Chips" value="${escapeHtml((b1.chips || []).join(', '))}" />
+            </div>
+          </div>
+
+          <button type="submit" id="atozSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            💾 A to Z পরিবর্তন সেভ করুন
+          </button>
+        </form>
+      `;
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    async function saveAdminAtozSection(e) {
+      e.preventDefault();
+      const btn = document.getElementById('atozSaveBtn');
+      btn.disabled = true;
+      btn.textContent = 'সেভ হচ্ছে...';
+
+      const secId = document.getElementById('atozSecId').value;
+      const badge = document.getElementById('atozBadge').value.trim();
+      const title = document.getElementById('atozTitle').value.trim();
+      const intro = document.getElementById('atozIntro').value.trim();
+
+      const b1Chips = document.getElementById('atozBox1Chips').value
+        .split(',').map(s => s.trim()).filter(Boolean);
+      const b2Chips = document.getElementById('atozBox2Chips').value
+        .split(',').map(s => s.trim()).filter(Boolean);
+
+      const base = defaultAtozSnapshot[secId] || { boxes: [{ featured: true }, { featured: false }] };
+      const boxes = [
+        {
+          heading: document.getElementById('atozBox1Heading').value.trim(),
+          text: document.getElementById('atozBox1Text').value.trim(),
+          chips: b1Chips,
+          featured: base.boxes[0] ? !!base.boxes[0].featured : true
+        },
+        {
+          heading: document.getElementById('atozBox2Heading').value.trim(),
+          text: document.getElementById('atozBox2Text').value.trim(),
+          chips: b2Chips,
+          featured: base.boxes[1] ? !!base.boxes[1].featured : false
+        }
+      ];
+
+      try {
+        await setDoc(doc(db, ATOZ_COL, secId), {
+          badge,
+          title,
+          intro,
+          boxes,
+          updatedAt: serverTimestamp()
+        });
+        showToast('✅ A to Z অধ্যায়ের লেখা আপডেট হয়েছে!');
+        closeModal();
+      } catch (err) {
+        console.error(err);
+        showToast('❌ সেভ করতে সমস্যা হয়েছে!');
+        btn.disabled = false;
+        btn.textContent = '💾 A to Z পরিবর্তন সেভ করুন';
+      }
+    }
+
     onAuthStateChanged(auth, user => {
       isAdmin = !!user;
       const bar = document.getElementById('adminStatusBar');
@@ -3352,6 +3601,7 @@
         footerBtn.textContent = '🔐 Admin Login';
         inlineCatBtn.classList.remove('visible');
       }
+      updateAtozAdminButtonsUI();
 
       if (activeModalServiceId) {
         openServiceModal(activeModalServiceId);
@@ -3377,6 +3627,20 @@
       console.warn("Firestore categories listener notice:", err.message);
     });
 
+
+    onSnapshot(collection(db, ATOZ_COL), snapshot => {
+      const mapObj = {};
+      snapshot.forEach(docSnap => {
+        mapObj[docSnap.id] = docSnap.data();
+      });
+      firestoreAtozSections = mapObj;
+      applyAtozSectionsToDOM();
+      updateAtozAdminButtonsUI();
+      filterAll();
+    }, err => {
+      console.warn("Firestore A-to-Z listener notice:", err.message);
+    });
+
     onSnapshot(collection(db, LISTINGS_COL), snapshot => {
       const list = [];
       snapshot.forEach(docSnap => {
@@ -3398,6 +3662,8 @@
 
     // Expose functions globally for inline HTML handlers
     window.toggleAtozCard = toggleAtozCard;
+    window.openAdminEditAtozModal = openAdminEditAtozModal;
+    window.saveAdminAtozSection = saveAdminAtozSection;
     window.jumpToAtoz = jumpToAtoz;
     window.filterAll = filterAll;
     window.quickFilter = quickFilter;
@@ -3431,6 +3697,9 @@
     window.closeModalOnBackdrop = closeModalOnBackdrop;
 
     // Initial Render
+    captureDefaultAtozSections();
+    applyAtozSectionsToDOM();
+    updateAtozAdminButtonsUI();
     updateSavedBadge();
     renderServices(getAllServices());
   </script>
