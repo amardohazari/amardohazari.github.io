@@ -404,6 +404,7 @@
       justify-content: center;
       gap: 6px;
       transition: background 0.15s, transform 0.15s;
+      cursor: pointer;
     }
     .core-box:hover {
       background: rgba(255, 255, 255, 0.2);
@@ -600,19 +601,52 @@
       border-radius: 999px;
     }
 
-    /* Detailed A-to-Z Sections (Original 9 Full Sections Restored) */
+    /* Detailed A-to-Z Accordion Sections (Collapsible Title Cards) */
     .atoz-wrapper {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 10px;
     }
     .atoz-card {
       background: #ffffff;
       border-radius: var(--radius);
-      border: 1px solid var(--border);
-      padding: 18px 16px;
+      border: 1.5px solid var(--border);
       box-shadow: var(--shadow-sm);
       scroll-margin-top: 72px;
+      overflow: hidden;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .atoz-card.open {
+      border-color: #10b981;
+      box-shadow: var(--shadow-md);
+    }
+    .atoz-header {
+      width: 100%;
+      background: #ffffff;
+      border: none;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background-color 0.15s ease;
+    }
+    .atoz-header:hover {
+      background: #f8fafc;
+    }
+    .atoz-card.open .atoz-header {
+      background: #ecfdf5;
+      border-bottom: 1px solid #d1fae5;
+    }
+    .atoz-header-left {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+      min-width: 0;
     }
     .atoz-badge {
       display: inline-flex;
@@ -620,18 +654,49 @@
       gap: 6px;
       background: #d1fae5;
       color: var(--primary-dark);
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 8px;
-      margin-bottom: 10px;
+      padding: 2px 10px;
+      border-radius: 7px;
     }
     .atoz-card h3 {
-      font-size: 18px;
+      font-size: 16.5px;
+      font-weight: 700;
       color: var(--text);
-      margin-bottom: 8px;
+      line-height: 1.35;
+      margin: 0;
     }
-    .atoz-card p {
+    .atoz-chevron {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: var(--primary-dark);
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+      transition: transform 0.22s ease, background-color 0.2s ease;
+    }
+    .atoz-card.open .atoz-chevron {
+      transform: rotate(180deg);
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .atoz-body {
+      display: none;
+      padding: 14px 16px 16px;
+      animation: fadeDown 0.2s ease-out;
+    }
+    .atoz-card.open .atoz-body {
+      display: block;
+    }
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .atoz-body > p {
       font-size: 14px;
       color: var(--muted);
       margin-bottom: 12px;
@@ -1100,39 +1165,39 @@
 
     <!-- Original 9 Core Category Boxes (3x3 Grid inside Hero) -->
     <div class="core-grid">
-      <a href="#sec-history" class="core-box">
+      <a href="#sec-history" class="core-box" onclick="jumpToAtoz('sec-history'); return false;">
         <span class="core-box-icon">🏛️</span>
         <span class="core-box-label">পরিচিতি ও ওয়ার্ড</span>
       </a>
-      <a href="#sec-medical" class="core-box">
+      <a href="#sec-medical" class="core-box" onclick="jumpToAtoz('sec-medical'); return false;">
         <span class="core-box-icon">🏥</span>
         <span class="core-box-label">মেডিকেল হব</span>
       </a>
-      <a href="#sec-transport" class="core-box">
+      <a href="#sec-transport" class="core-box" onclick="jumpToAtoz('sec-transport'); return false;">
         <span class="core-box-icon">🚆</span>
         <span class="core-box-label">যাতায়াত ও ব্রিজ</span>
       </a>
-      <a href="#sec-agri" class="core-box">
+      <a href="#sec-agri" class="core-box" onclick="jumpToAtoz('sec-agri'); return false;">
         <span class="core-box-icon">🌱</span>
         <span class="core-box-label">কৃষি ও বাজার</span>
       </a>
-      <a href="#sec-edu" class="core-box">
+      <a href="#sec-edu" class="core-box" onclick="jumpToAtoz('sec-edu'); return false;">
         <span class="core-box-icon">🎓</span>
         <span class="core-box-label">শিক্ষাপ্রতিষ্ঠান</span>
       </a>
-      <a href="#sec-tourism" class="core-box">
+      <a href="#sec-tourism" class="core-box" onclick="jumpToAtoz('sec-tourism'); return false;">
         <span class="core-box-icon">📸</span>
         <span class="core-box-label">দর্শনীয় স্থান</span>
       </a>
-      <a href="#sec-bank" class="core-box">
+      <a href="#sec-bank" class="core-box" onclick="jumpToAtoz('sec-bank'); return false;">
         <span class="core-box-icon">🏦</span>
         <span class="core-box-label">ব্যাংক ও ডাকঘর</span>
       </a>
-      <a href="#sec-admin" class="core-box">
+      <a href="#sec-admin" class="core-box" onclick="jumpToAtoz('sec-admin'); return false;">
         <span class="core-box-icon">🛡️</span>
         <span class="core-box-label">পৌরসভা ও জরুরি</span>
       </a>
-      <a href="#sec-society" class="core-box">
+      <a href="#sec-society" class="core-box" onclick="jumpToAtoz('sec-society'); return false;">
         <span class="core-box-icon">👥</span>
         <span class="core-box-label">সার্ভিস ও সমাজ</span>
       </a>
@@ -1169,7 +1234,7 @@
       <div class="services-grid" id="servicesGrid"></div>
     </div>
 
-    <!-- Part 2: Original A-to-Z Detailed Sections (All 9 Restored) -->
+    <!-- Part 2: Original A-to-Z Detailed Accordion Sections (Click Title to Expand) -->
     <div id="atozSection">
       <div class="section-head">
         <h2>📖 দোহাজারীর A to Z পূর্ণাঙ্গ তথ্যভাণ্ডার</h2>
@@ -1180,25 +1245,32 @@
 
         <!-- 1. History & Wards -->
         <article class="atoz-card" id="sec-history" data-search="এক নজরে ইতিহাস পরিচিতি ৯টি ওয়ার্ড দোহাজারী পৌরসভা চন্দনাইশ চট্টগ্রাম ৪৩৮২ জামিজুরি চাগাচর দিয়াকুল রায়জোয়ারা হাতিয়াখোলা">
-          <span class="atoz-badge">১. এক নজরে ও ইতিহাস</span>
-          <h3>দোহাজারী পৌরসভার ইতিহাস, ভৌগোলিক অবস্থান ও ৯টি ওয়ার্ড</h3>
-          <p>দক্ষিণ চট্টগ্রামের চন্দনাইশ উপজেলার অন্তর্গত অত্যন্ত গুরুত্বপূর্ণ ও ঐতিহ্যবাহী জনপদ দোহাজারী। মোগল আমলে দুই হাজার সৈন্যের ঘাঁটি বা হাজারী পরিবারের ইতিহাস থেকে 'দোহাজারী' নামের উৎপত্তি। শঙ্খ (সাঙ্গু) নদীর তীরে অবস্থিত এই শহরটি বর্তমানে প্রথম শ্রেণির পৌরসভায় উন্নীত হয়েছে।</p>
-          <div class="detail-grid">
-            <div class="detail-box featured">
-              <h4>পৌরসভা ও পোস্টাল তথ্য</h4>
-              <p>উপজেলা: চন্দনাইশ | জেলা: চট্টগ্রাম | বিভাগ: চট্টগ্রাম | পোস্ট কোড: ৪৩৮২ | মোট ওয়ার্ড: ৯টি।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">পোস্ট কোড: ৪৩৮২</span>
-                <span class="mini-chip">৯টি ওয়ার্ড</span>
-              </div>
+          <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
+            <div class="atoz-header-left">
+              <span class="atoz-badge">১. এক নজরে ও ইতিহাস</span>
+              <h3>দোহাজারী পৌরসভার ইতিহাস, ভৌগোলিক অবস্থান ও ৯টি ওয়ার্ড</h3>
             </div>
-            <div class="detail-box">
-              <h4>প্রধান গ্রাম ও মহল্লাসমূহ</h4>
-              <p>জামিজুরি, চাগাচর, দিয়াকুল, রায়জোয়ারা, হাতিয়াখোলা, দোহাজারী বাজার, রেলস্টেশন এলাকা ও শঙ্খ নদীর উত্তর পাড়।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">জামিজুরি</span>
-                <span class="mini-chip">চাগাচর</span>
-                <span class="mini-chip">দিয়াকুল</span>
+            <span class="atoz-chevron">▼</span>
+          </button>
+          <div class="atoz-body">
+            <p>দক্ষিণ চট্টগ্রামের চন্দনাইশ উপজেলার অন্তর্গত অত্যন্ত গুরুত্বপূর্ণ ও ঐতিহ্যবাহী জনপদ দোহাজারী। মোগল আমলে দুই হাজার সৈন্যের ঘাঁটি বা হাজারী পরিবারের ইতিহাস থেকে 'দোহাজারী' নামের উৎপত্তি। শঙ্খ (সাঙ্গু) নদীর তীরে অবস্থিত এই শহরটি বর্তমানে প্রথম শ্রেণির পৌরসভায় উন্নীত হয়েছে।</p>
+            <div class="detail-grid">
+              <div class="detail-box featured">
+                <h4>পৌরসভা ও পোস্টাল তথ্য</h4>
+                <p>উপজেলা: চন্দনাইশ | জেলা: চট্টগ্রাম | বিভাগ: চট্টগ্রাম | পোস্ট কোড: ৪৩৮২ | মোট ওয়ার্ড: ৯টি।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">পোস্ট কোড: ৪৩৮২</span>
+                  <span class="mini-chip">৯টি ওয়ার্ড</span>
+                </div>
+              </div>
+              <div class="detail-box">
+                <h4>প্রধান গ্রাম ও মহল্লাসমূহ</h4>
+                <p>জামিজুরি, চাগাচর, দিয়াকুল, রায়জোয়ারা, হাতিয়াখোলা, দোহাজারী বাজার, রেলস্টেশন এলাকা ও শঙ্খ নদীর উত্তর পাড়।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">জামিজুরি</span>
+                  <span class="mini-chip">চাগাচর</span>
+                  <span class="mini-chip">দিয়াকুল</span>
+                </div>
               </div>
             </div>
           </div>
@@ -1206,24 +1278,31 @@
 
         <!-- 2. Medical Hub -->
         <article class="atoz-card" id="sec-medical" data-search="মেডিকেল হব সেইফ হেলথ ডায়াগনস্টিক সেন্টার safe health diagnostic centre রক্ত পরীক্ষা cbc প্যাথলজি ৩১ শয্যা হাসপাতাল ডাক্তার চেম্বার">
-          <span class="atoz-badge">২. মেডিকেল হব ও ডায়াগনস্টিক</span>
-          <h3>সেইফ হেলথ ডায়াগনস্টিক সেন্টার ও দোহাজারী স্বাস্থ্যসেবা</h3>
-          <p>দোহাজারী ও পার্শ্ববর্তী সাতকানিয়া-লোহাগাড়া-বাঁশখালী অঞ্চলের মানুষের আধুনিক রোগ নির্ণয় ও চিকিৎসার অন্যতম প্রধান কেন্দ্র এখন দোহাজারী মেডিকেল হব।</p>
-          <div class="detail-grid">
-            <div class="detail-box featured">
-              <h4>সেইফ হেলথ ডায়াগনস্টিক সেন্টার (Safe Health)</h4>
-              <p>আধুনিক অটোমেটেড প্যাথলজি ল্যাব, সব ধরনের রক্ত পরীক্ষা (CBC, RBS, HbA1c, লিপিড প্রোফাইল, থাইরয়েড), ইউরিন টেস্ট, ডিজিটাল ইসিজি ও বিশেষজ্ঞ ডাক্তার চেম্বার।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">প্যাথলজি ও রিপোর্টিং</span>
-                <span class="mini-chip">সকাল ৯টা – রাত ৯টা</span>
-              </div>
+          <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
+            <div class="atoz-header-left">
+              <span class="atoz-badge">২. মেডিকেল হব ও ডায়াগনস্টিক</span>
+              <h3>সেইফ হেলথ ডায়াগনস্টিক সেন্টার ও দোহাজারী স্বাস্থ্যসেবা</h3>
             </div>
-            <div class="detail-box">
-              <h4>দোহাজারী ৩১ শয্যা বিশিষ্ট হাসপাতাল</h4>
-              <p>সরকারি স্বাস্থ্যসেবা কেন্দ্র। জরুরি বিভাগ, বহির্বিভাগ (আউটডোর), মাতৃ ও শিশু স্বাস্থ্য এবং বিনামূল্যে টিকাদান কর্মসূচি পরিচালিত হয়।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">জরুরি: ৯৯৯</span>
-                <span class="mini-chip">স্বাস্থ্য বাতায়ন: ১৬২৬৩</span>
+            <span class="atoz-chevron">▼</span>
+          </button>
+          <div class="atoz-body">
+            <p>দোহাজারী ও পার্শ্ববর্তী সাতকানিয়া-লোহাগাড়া-বাঁশখালী অঞ্চলের মানুষের আধুনিক রোগ নির্ণয় ও চিকিৎসার অন্যতম প্রধান কেন্দ্র এখন দোহাজারী মেডিকেল হব।</p>
+            <div class="detail-grid">
+              <div class="detail-box featured">
+                <h4>সেইফ হেলথ ডায়াগনস্টিক সেন্টার (Safe Health)</h4>
+                <p>আধুনিক অটোমেটেড প্যাথলজি ল্যাব, সব ধরনের রক্ত পরীক্ষা (CBC, RBS, HbA1c, লিপিড প্রোফাইল, থাইরয়েড), ইউরিন টেস্ট, ডিজিটাল ইসিজি ও বিশেষজ্ঞ ডাক্তার চেম্বার।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">প্যাথলজি ও রিপোর্টিং</span>
+                  <span class="mini-chip">সকাল ৯টা – রাত ৯টা</span>
+                </div>
+              </div>
+              <div class="detail-box">
+                <h4>দোহাজারী ৩১ শয্যা বিশিষ্ট হাসপাতাল</h4>
+                <p>সরকারি স্বাস্থ্যসেবা কেন্দ্র। জরুরি বিভাগ, বহির্বিভাগ (আউটডোর), মাতৃ ও শিশু স্বাস্থ্য এবং বিনামূল্যে টিকাদান কর্মসূচি পরিচালিত হয়।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">জরুরি: ৯৯৯</span>
+                  <span class="mini-chip">স্বাস্থ্য বাতায়ন: ১৬২৬৩</span>
+                </div>
               </div>
             </div>
           </div>
@@ -1231,24 +1310,31 @@
 
         <!-- 3. Transport & Bridge -->
         <article class="atoz-card" id="sec-transport" data-search="যাতায়াত ও ব্রিজ রেলস্টেশন দোহাজারী রেলওয়ে স্টেশন কক্সবাজার এক্সপ্রেস পর্যটক এক্সপ্রেস শঙ্খ সেতু সাঙ্গু ব্রিজ চট্টগ্রাম কক্সবাজার মহাসড়ক">
-          <span class="atoz-badge">৩. যাতায়াত, রেলস্টেশন ও শঙ্খ সেতু</span>
-          <h3>দোহাজারী রেলওয়ে স্টেশন, শঙ্খ সেতু ও সড়ক যোগাযোগ</h3>
-          <p>চট্টগ্রাম–কক্সবাজার রেলপথ চালু হওয়ার পর দোহাজারী রেলওয়ে স্টেশন দক্ষিণ চট্টগ্রামের অন্যতম ব্যস্ত জংশনে পরিণত হয়েছে। পাশাপাশি চট্টগ্রাম-কক্সবাজার মহাসড়কের শঙ্খ সেতু দোহাজারীকে বান্দরবান ও কক্সবাজারের সাথে যুক্ত করেছে।</p>
-          <div class="detail-grid">
-            <div class="detail-box featured">
-              <h4>দোহাজারী রেলওয়ে স্টেশন</h4>
-              <p>চট্টগ্রাম থেকে কক্সবাজারগামী আন্তঃনগর ও কমিউটার ট্রেন যাত্রাবিরতি দেয়। অনলাইন টিকেটের জন্য eticket.railway.gov.bd ব্যবহার করা যায়।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">চট্টগ্রাম–কক্সবাজার রুট</span>
-                <span class="mini-chip">রেলওয়ে জংশন</span>
-              </div>
+          <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
+            <div class="atoz-header-left">
+              <span class="atoz-badge">৩. যাতায়াত, রেলস্টেশন ও শঙ্খ সেতু</span>
+              <h3>দোহাজারী রেলওয়ে স্টেশন, শঙ্খ সেতু ও সড়ক যোগাযোগ</h3>
             </div>
-            <div class="detail-box">
-              <h4>শঙ্খ সেতু ও মহাসড়ক বাস-সিএনজি</h4>
-              <p>দোহাজারী বাজার হাইওয়ে থেকে চট্টগ্রাম শহর (নতুন ব্রিজ/বহদ্দারহাট), কক্সবাজার, সাতকানিয়া ও বান্দরবানের বাস ও সিএনজি পাওয়া যায়।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">শঙ্খ সেতু</span>
-                <span class="mini-chip">২৪ ঘণ্টা যোগাযোগ</span>
+            <span class="atoz-chevron">▼</span>
+          </button>
+          <div class="atoz-body">
+            <p>চট্টগ্রাম–কক্সবাজার রেলপথ চালু হওয়ার পর দোহাজারী রেলওয়ে স্টেশন দক্ষিণ চট্টগ্রামের অন্যতম ব্যস্ত জংশনে পরিণত হয়েছে। পাশাপাশি চট্টগ্রাম-কক্সবাজার মহাসড়কের শঙ্খ সেতু দোহাজারীকে বান্দরবান ও কক্সবাজারের সাথে যুক্ত করেছে।</p>
+            <div class="detail-grid">
+              <div class="detail-box featured">
+                <h4>দোহাজারী রেলওয়ে স্টেশন</h4>
+                <p>চট্টগ্রাম থেকে কক্সবাজারগামী আন্তঃনগর ও কমিউটার ট্রেন যাত্রাবিরতি দেয়। অনলাইন টিকেটের জন্য eticket.railway.gov.bd ব্যবহার করা যায়।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">চট্টগ্রাম–কক্সবাজার রুট</span>
+                  <span class="mini-chip">রেলওয়ে জংশন</span>
+                </div>
+              </div>
+              <div class="detail-box">
+                <h4>শঙ্খ সেতু ও মহাসড়ক বাস-সিএনজি</h4>
+                <p>দোহাজারী বাজার হাইওয়ে থেকে চট্টগ্রাম শহর (নতুন ব্রিজ/বহদ্দারহাট), কক্সবাজার, সাতকানিয়া ও বান্দরবানের বাস ও সিএনজি পাওয়া যায়।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">শঙ্খ সেতু</span>
+                  <span class="mini-chip">২৪ ঘণ্টা যোগাযোগ</span>
+                </div>
               </div>
             </div>
           </div>
@@ -1256,23 +1342,30 @@
 
         <!-- 4. Agriculture & Vegetable Market -->
         <article class="atoz-card" id="sec-agri" data-search="কৃষি ও বাজার দোহাজারী সবজি আড়ত শঙ্খ নদীর চর শীতকালীন সবজি পাইকারি বাজার চাষাবাদ">
-          <span class="atoz-badge">৪. কৃষি ও দোহাজারী সবজি আড়ত</span>
-          <h3>দক্ষিণ চট্টগ্রামের বৃহত্তম সবজি ভাণ্ডার ও পাইকারি আড়ত</h3>
-          <p>শঙ্খ নদীর উর্বর পলিমাটিতে উৎপাদিত টাটকা সবজির জন্য দোহাজারী সারাদেশে বিখ্যাত। প্রতিদিন ভোর থেকে দোহাজারী রেলস্টেশন ও বাজার সংলগ্ন সবজি আড়তে কোটি টাকার পাইকারি সবজি কেনাবেচা হয়।</p>
-          <div class="detail-grid">
-            <div class="detail-box featured">
-              <h4>দোহাজারী পাইকারি সবজি আড়ত</h4>
-              <p>মুলা, ফুলকপি, বাঁধাকপি, টমেটো, বেগুন, শিম, কাঁচামরিচ ও মিষ্টিকুমড়াসহ সব ধরনের মৌসুমি সবজি এখান থেকে চট্টগ্রাম শহর ও ঢাকাসহ সারাদেশে সরবরাহ হয়।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">ভোর থেকে পাইকারি বাজার</span>
-                <span class="mini-chip">শঙ্খ চরের সবজি</span>
-              </div>
+          <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
+            <div class="atoz-header-left">
+              <span class="atoz-badge">৪. কৃষি ও দোহাজারী সবজি আড়ত</span>
+              <h3>দক্ষিণ চট্টগ্রামের বৃহত্তম সবজি ভাণ্ডার ও পাইকারি আড়ত</h3>
             </div>
-            <div class="detail-box">
-              <h4>দোহাজারী ঐতিহ্যবাহী বাজার</h4>
-              <p>সাপ্তাহিক হাটবারসহ প্রতিদিন নিত্যপ্রয়োজনীয় কাঁচাবাজার, মাছের আড়ত, মুদি ও হার্ডওয়্যার সামগ্রীর বিশাল বাণিজ্যিক কেন্দ্র।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">দোহাজারী বাজার</span>
+            <span class="atoz-chevron">▼</span>
+          </button>
+          <div class="atoz-body">
+            <p>শঙ্খ নদীর উর্বর পলিমাটিতে উৎপাদিত টাটকা সবজির জন্য দোহাজারী সারাদেশে বিখ্যাত। প্রতিদিন ভোর থেকে দোহাজারী রেলস্টেশন ও বাজার সংলগ্ন সবজি আড়তে কোটি টাকার পাইকারি সবজি কেনাবেচা হয়।</p>
+            <div class="detail-grid">
+              <div class="detail-box featured">
+                <h4>দোহাজারী পাইকারি সবজি আড়ত</h4>
+                <p>মুলা, ফুলকপি, বাঁধাকপি, টমেটো, বেগুন, শিম, কাঁচামরিচ ও মিষ্টিকুমড়াসহ সব ধরনের মৌসুমি সবজি এখান থেকে চট্টগ্রাম শহর ও ঢাকাসহ সারাদেশে সরবরাহ হয়।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">ভোর থেকে পাইকারি বাজার</span>
+                  <span class="mini-chip">শঙ্খ চরের সবজি</span>
+                </div>
+              </div>
+              <div class="detail-box">
+                <h4>দোহাজারী ঐতিহ্যবাহী বাজার</h4>
+                <p>সাপ্তাহিক হাটবারসহ প্রতিদিন নিত্যপ্রয়োজনীয় কাঁচাবাজার, মাছের আড়ত, মুদি ও হার্ডওয়্যার সামগ্রীর বিশাল বাণিজ্যিক কেন্দ্র।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">দোহাজারী বাজার</span>
+                </div>
               </div>
             </div>
           </div>
@@ -1280,40 +1373,54 @@
 
         <!-- 5. Educational Institutions -->
         <article class="atoz-card" id="sec-edu" data-search="শিক্ষাপ্রতিষ্ঠান স্কুল কলেজ মাদ্রাসা দোহাজারী জামিজুরি আব্দুল রহমান উচ্চ বিদ্যালয় প্রাথমিক বিদ্যালয়">
-          <span class="atoz-badge">৫. শিক্ষাপ্রতিষ্ঠান</span>
-          <h3>দোহাজারীর স্কুল, কলেজ ও মাদ্রাসাসমূহ</h3>
-          <p>শিক্ষা ও সংস্কৃতিতে দোহাজারী পৌরসভা বরাবরই অগ্রগামী। এখানে সরকারি প্রাথমিক বিদ্যালয়, ঐতিহ্যবাহী উচ্চ বিদ্যালয় ও ফাজিল-আলিম মাদ্রাসা রয়েছে।</p>
-          <div class="detail-grid">
-            <div class="detail-box">
-              <h4>মাধ্যমিক ও প্রাথমিক বিদ্যালয়</h4>
-              <p>দোহাজারী জামিজুরি আব্দুল রহমান উচ্চ বিদ্যালয়, দোহাজারী সরকারি প্রাথমিক বিদ্যালয়, জামিজুরি, চাগাচর ও দিয়াকুল সরকারি প্রাথমিক বিদ্যালয়সমূহ।</p>
+          <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
+            <div class="atoz-header-left">
+              <span class="atoz-badge">৫. শিক্ষাপ্রতিষ্ঠান</span>
+              <h3>দোহাজারীর স্কুল, কলেজ ও মাদ্রাসাসমূহ</h3>
             </div>
-            <div class="detail-box">
-              <h4>মাদ্রাসা ও কারিগরি শিক্ষা</h4>
-              <p>দোহাজারী ও পার্শ্ববর্তী এলাকার স্বনামধন্য ফাজিল ও আলিম মাদ্রাসা, হেফজখানা এবং কম্পিউটার ও কারিগরি প্রশিক্ষণ কেন্দ্র।</p>
+            <span class="atoz-chevron">▼</span>
+          </button>
+          <div class="atoz-body">
+            <p>শিক্ষা ও সংস্কৃতিতে দোহাজারী পৌরসভা বরাবরই অগ্রগামী। এখানে সরকারি প্রাথমিক বিদ্যালয়, ঐতিহ্যবাহী উচ্চ বিদ্যালয় ও ফাজিল-আলিম মাদ্রাসা রয়েছে।</p>
+            <div class="detail-grid">
+              <div class="detail-box">
+                <h4>মাধ্যমিক ও প্রাথমিক বিদ্যালয়</h4>
+                <p>দোহাজারী জামিজুরি আব্দুল রহমান উচ্চ বিদ্যালয়, দোহাজারী সরকারি প্রাথমিক বিদ্যালয়, জামিজুরি, চাগাচর ও দিয়াকুল সরকারি প্রাথমিক বিদ্যালয়সমূহ।</p>
+              </div>
+              <div class="detail-box">
+                <h4>মাদ্রাসা ও কারিগরি শিক্ষা</h4>
+                <p>দোহাজারী ও পার্শ্ববর্তী এলাকার স্বনামধন্য ফাজিল ও আলিম মাদ্রাসা, হেফজখানা এবং কম্পিউটার ও কারিগরি প্রশিক্ষণ কেন্দ্র।</p>
+              </div>
             </div>
           </div>
         </article>
 
         <!-- 6. Sightseeing & Tourism -->
         <article class="atoz-card" id="sec-tourism" data-search="দর্শনীয় স্থান শঙ্খ নদী সাঙ্গু নদী শঙ্খ সেতু বিকেলের আড্ডা সবুজ চর রেলপথ ভ্রমণ">
-          <span class="atoz-badge">৬. দর্শনীয় স্থান</span>
-          <h3>দোহাজারীর দর্শনীয় ও প্রাকৃতিক সৌন্দর্যমণ্ডিত স্থান</h3>
-          <p>বিকেলের নির্মল বাতাস ও প্রাকৃতিক দৃশ্য উপভোগ করার জন্য দোহাজারী ভ্রমণপিপাসুদের কাছে অত্যন্ত প্রিয় জায়গা।</p>
-          <div class="detail-grid">
-            <div class="detail-box featured">
-              <h4>শঙ্খ (সাঙ্গু) নদী ও শঙ্খ সেতু পাড়</h4>
-              <p>নদীর বুকে সূর্যাস্ত, নৌকা ভ্রমণ এবং শঙ্খ সেতুর ওপর থেকে পাহাড় ও নদীর অপূর্ব দৃশ্য উপভোগ করার জনপ্রিয় স্থান।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">শঙ্খ নদী</span>
-                <span class="mini-chip">সূর্যাস্ত ভিউ</span>
-              </div>
+          <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
+            <div class="atoz-header-left">
+              <span class="atoz-badge">৬. দর্শনীয় স্থান</span>
+              <h3>দোহাজারীর দর্শনীয় ও প্রাকৃতিক সৌন্দর্যমণ্ডিত স্থান</h3>
             </div>
-            <div class="detail-box">
-              <h4>নতুন রেলপথ ও শঙ্খ চরের সবুজ ক্ষেত</h4>
-              <p>শীতকালে শঙ্খ নদীর তীরজুড়ে সবুজ সবজি বাগান এবং আধুনিক দোহাজারী রেলওয়ে স্টেশন চত্বর।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">শীতকালীন ভ্রমণ</span>
+            <span class="atoz-chevron">▼</span>
+          </button>
+          <div class="atoz-body">
+            <p>বিকেলের নির্মল বাতাস ও প্রাকৃতিক দৃশ্য উপভোগ করার জন্য দোহাজারী ভ্রমণপিপাসুদের কাছে অত্যন্ত প্রিয় জায়গা।</p>
+            <div class="detail-grid">
+              <div class="detail-box featured">
+                <h4>শঙ্খ (সাঙ্গু) নদী ও শঙ্খ সেতু পাড়</h4>
+                <p>নদীর বুকে সূর্যাস্ত, নৌকা ভ্রমণ এবং শঙ্খ সেতুর ওপর থেকে পাহাড় ও নদীর অপূর্ব দৃশ্য উপভোগ করার জনপ্রিয় স্থান।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">শঙ্খ নদী</span>
+                  <span class="mini-chip">সূর্যাস্ত ভিউ</span>
+                </div>
+              </div>
+              <div class="detail-box">
+                <h4>নতুন রেলপথ ও শঙ্খ চরের সবুজ ক্ষেত</h4>
+                <p>শীতকালে শঙ্খ নদীর তীরজুড়ে সবুজ সবজি বাগান এবং আধুনিক দোহাজারী রেলওয়ে স্টেশন চত্বর।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">শীতকালীন ভ্রমণ</span>
+                </div>
               </div>
             </div>
           </div>
@@ -1321,19 +1428,26 @@
 
         <!-- 7. Bank & Post Office -->
         <article class="atoz-card" id="sec-bank" data-search="ব্যাংক ও ডাকঘর সোনালী ব্যাংক ইউসিবি ucb ইসলামী ব্যাংক ডাচ বাংলা এটিএম দোহাজারী সাব পোস্ট অফিস ৪৩৮২">
-          <span class="atoz-badge">৭. ব্যাংক ও ডাকঘর</span>
-          <h3>ব্যাংকিং সেবা, এটিএম বুথ ও দোহাজারী ডাকঘর</h3>
-          <p>ব্যবসায়ী ও প্রবাসীদের রেমিট্যান্স লেনদেনের সুবিধার্থে দোহাজারী বাজারে সরকারি-বেসরকারি একাধিক ব্যাংকের শাখা ও ডাকঘর রয়েছে।</p>
-          <div class="detail-grid">
-            <div class="detail-box">
-              <h4>সরকারি ও বেসরকারি ব্যাংক</h4>
-              <p>সোনালী ব্যাংক পিএলসি, ইউনাইটেড কমার্শিয়াল ব্যাংক (UCB), ইসলামী ব্যাংক বাংলাদেশ, ডাচ-বাংলা ব্যাংক (DBBL) ফাস্ট ট্র্যাক ও এজেন্ট ব্যাংকিং।</p>
+          <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
+            <div class="atoz-header-left">
+              <span class="atoz-badge">৭. ব্যাংক ও ডাকঘর</span>
+              <h3>ব্যাংকিং সেবা, এটিএম বুথ ও দোহাজারী ডাকঘর</h3>
             </div>
-            <div class="detail-box featured">
-              <h4>দোহাজারী সাব পোস্ট অফিস</h4>
-              <p>দোহাজারী বাজার সংলগ্ন। পোস্ট কোড: ৪৩৮২। সাধারণ চিঠিপত্র, রেজিস্টার্ড ডাক, পার্সেল ও সঞ্চয়পত্র সেবা।</p>
-              <div class="detail-meta">
-                <span class="mini-chip">পোস্ট কোড: ৪৩৮২</span>
+            <span class="atoz-chevron">▼</span>
+          </button>
+          <div class="atoz-body">
+            <p>ব্যবসায়ী ও প্রবাসীদের রেমিট্যান্স লেনদেনের সুবিধার্থে দোহাজারী বাজারে সরকারি-বেসরকারি একাধিক ব্যাংকের শাখা ও ডাকঘর রয়েছে।</p>
+            <div class="detail-grid">
+              <div class="detail-box">
+                <h4>সরকারি ও বেসরকারি ব্যাংক</h4>
+                <p>সোনালী ব্যাংক পিএলসি, ইউনাইটেড কমার্শিয়াল ব্যাংক (UCB), ইসলামী ব্যাংক বাংলাদেশ, ডাচ-বাংলা ব্যাংক (DBBL) ফাস্ট ট্র্যাক ও এজেন্ট ব্যাংকিং।</p>
+              </div>
+              <div class="detail-box featured">
+                <h4>দোহাজারী সাব পোস্ট অফিস</h4>
+                <p>দোহাজারী বাজার সংলগ্ন। পোস্ট কোড: ৪৩৮২। সাধারণ চিঠিপত্র, রেজিস্টার্ড ডাক, পার্সেল ও সঞ্চয়পত্র সেবা।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">পোস্ট কোড: ৪৩৮২</span>
+                </div>
               </div>
             </div>
           </div>
@@ -1341,34 +1455,48 @@
 
         <!-- 8. Pourashava & Emergency -->
         <article class="atoz-card" id="sec-admin" data-search="পৌরসভা ও জরুরি পুলিশ তদন্ত কেন্দ্র হাইওয়ে থানা ফায়ার সার্ভিস বিদ্যুৎ অফিস পিডিবি">
-          <span class="atoz-badge">৮. পৌরসভা ও জরুরি প্রশাসন</span>
-          <h3>দোহাজারী পৌরসভা, পুলিশ ও জরুরি সেবা</h3>
-          <p>নাগরিক সনদ, জন্ম নিবন্ধন, আইনশৃঙ্খলা ও জরুরি দুর্যোগ মোকাবিলায় দোহাজারীর প্রশাসনিক দপ্তরসমূহ।</p>
-          <div class="detail-grid">
-            <div class="detail-box">
-              <h4>দোহাজারী পুলিশ তদন্ত কেন্দ্র ও হাইওয়ে থানা</h4>
-              <p>পৌরসভা এলাকার নিরাপত্তা এবং চট্টগ্রাম-কক্সবাজার মহাসড়কের শৃঙ্খলা রক্ষায় নিয়োজিত। জরুরি প্রয়োজনে ৯৯৯-এ কল করুন।</p>
+          <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
+            <div class="atoz-header-left">
+              <span class="atoz-badge">৮. পৌরসভা ও জরুরি প্রশাসন</span>
+              <h3>দোহাজারী পৌরসভা, পুলিশ ও জরুরি সেবা</h3>
             </div>
-            <div class="detail-box">
-              <h4>বিদ্যুৎ উন্নয়ন বোর্ড (পিডিবি) ও ফায়ার সার্ভিস</h4>
-              <p>বিদ্যুৎ অভিযোগের জন্য ১৬৯৯৯ এবং অগ্নিনির্বাপণ ও উদ্ধার সহায়তার জন্য ১৬১৬৩ নম্বরে ২৪ ঘণ্টা যোগাযোগ করা যায়।</p>
+            <span class="atoz-chevron">▼</span>
+          </button>
+          <div class="atoz-body">
+            <p>নাগরিক সনদ, জন্ম নিবন্ধন, আইনশৃঙ্খলা ও জরুরি দুর্যোগ মোকাবিলায় দোহাজারীর প্রশাসনিক দপ্তরসমূহ।</p>
+            <div class="detail-grid">
+              <div class="detail-box">
+                <h4>দোহাজারী পুলিশ তদন্ত কেন্দ্র ও হাইওয়ে থানা</h4>
+                <p>পৌরসভা এলাকার নিরাপত্তা এবং চট্টগ্রাম-কক্সবাজার মহাসড়কের শৃঙ্খলা রক্ষায় নিয়োজিত। জরুরি প্রয়োজনে ৯৯৯-এ কল করুন।</p>
+              </div>
+              <div class="detail-box">
+                <h4>বিদ্যুৎ উন্নয়ন বোর্ড (পিডিবি) ও ফায়ার সার্ভিস</h4>
+                <p>বিদ্যুৎ অভিযোগের জন্য ১৬৯৯৯ এবং অগ্নিনির্বাপণ ও উদ্ধার সহায়তার জন্য ১৬১৬৩ নম্বরে ২৪ ঘণ্টা যোগাযোগ করা যায়।</p>
+              </div>
             </div>
           </div>
         </article>
 
         <!-- 9. Service & Society -->
         <article class="atoz-card" id="sec-society" data-search="সার্ভিস ও সমাজ সামাজিক সংগঠন যুব উন্নয়ন সংঘ রক্তদান ফোরাম কুরিয়ার সার্ভিস">
-          <span class="atoz-badge">৯. সার্ভিস ও সমাজ</span>
-          <h3>সামাজিক সংগঠন, যুব উন্নয়ন ও নাগরিক সেবা</h3>
-          <p>দোহাজারীর মানবিক ও সামাজিক উন্নয়নে স্থানীয় যুব সংগঠন ও স্বেচ্ছাসেবী ফোরামগুলো গুরুত্বপূর্ণ ভূমিকা রাখছে।</p>
-          <div class="detail-grid">
-            <div class="detail-box">
-              <h4>স্থানীয় যুব উন্নয়ন সংঘ ও স্বেচ্ছাসেবী ফোরাম</h4>
-              <p>জামিজুরি যুব উন্নয়ন সংঘ, রকিম উদ্দীন যুব সমিতি ও দোহাজারী স্বেচ্ছায় রক্তদান ফোরাম—যারা ক্রীড়া, বৃক্ষরোপণ ও মানবিক সেবায় নিয়োজিত।</p>
+          <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
+            <div class="atoz-header-left">
+              <span class="atoz-badge">৯. সার্ভিস ও সমাজ</span>
+              <h3>সামাজিক সংগঠন, যুব উন্নয়ন ও নাগরিক সেবা</h3>
             </div>
-            <div class="detail-box">
-              <h4>কুরিয়ার, ইন্টারনেট ও অন্যান্য নাগরিক সেবা</h4>
-              <p>সুন্দরবন কুরিয়ার, এসএ পরিবহন, স্টেডফাস্ট, পাঠাও, ব্রডব্যান্ড ওয়াইফাই এবং বাসা ভাড়া সংক্রান্ত সব তথ্য উপরের সার্ভিস কার্ডে পাবেন।</p>
+            <span class="atoz-chevron">▼</span>
+          </button>
+          <div class="atoz-body">
+            <p>দোহাজারীর মানবিক ও সামাজিক উন্নয়নে স্থানীয় যুব সংগঠন ও স্বেচ্ছাসেবী ফোরামগুলো গুরুত্বপূর্ণ ভূমিকা রাখছে।</p>
+            <div class="detail-grid">
+              <div class="detail-box">
+                <h4>স্থানীয় যুব উন্নয়ন সংঘ ও স্বেচ্ছাসেবী ফোরাম</h4>
+                <p>জামিজুরি যুব উন্নয়ন সংঘ, রকিম উদ্দীন যুব সমিতি ও দোহাজারী স্বেচ্ছায় রক্তদান ফোরাম—যারা ক্রীড়া, বৃক্ষরোপণ ও মানবিক সেবায় নিয়োজিত।</p>
+              </div>
+              <div class="detail-box">
+                <h4>কুরিয়ার, ইন্টারনেট ও অন্যান্য নাগরিক সেবা</h4>
+                <p>সুন্দরবন কুরিয়ার, এসএ পরিবহন, স্টেডফাস্ট, পাঠাও, ব্রডব্যান্ড ওয়াইফাই এবং বাসা ভাড়া সংক্রান্ত সব তথ্য উপরের সার্ভিস কার্ডে পাবেন।</p>
+              </div>
             </div>
           </div>
         </article>
@@ -1954,12 +2082,29 @@
       document.getElementById('savedCount').textContent = savedItems.length;
     }
 
+    // Accordion Toggle for A-to-Z Cards
+    function toggleAtozCard(headerBtn) {
+      const card = headerBtn.closest('.atoz-card');
+      if (!card) return;
+      const isOpen = card.classList.toggle('open');
+      headerBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+
+    function jumpToAtoz(secId) {
+      const card = document.getElementById(secId);
+      if (!card) return;
+      card.style.display = 'block';
+      card.classList.add('open');
+      const hdr = card.querySelector('.atoz-header');
+      if (hdr) hdr.setAttribute('aria-expanded', 'true');
+      card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
     // Merge Default items with live Firestore items
     function getMergedServiceItems(serviceId) {
       const service = DEFAULT_SERVICES.find(s => s.id === serviceId);
       if (!service) return [];
 
-      // Map of overrides/deletions keyed by defaultId
       const overrideMap = {};
       const customItems = [];
 
@@ -2074,6 +2219,14 @@
         const hay = (card.textContent + ' ' + (card.getAttribute('data-search') || '')).toLowerCase();
         const match = !q || hay.includes(q);
         card.style.display = match ? 'block' : 'none';
+        const hdr = card.querySelector('.atoz-header');
+        if (q && match) {
+          card.classList.add('open');
+          if (hdr) hdr.setAttribute('aria-expanded', 'true');
+        } else if (!q) {
+          card.classList.remove('open');
+          if (hdr) hdr.setAttribute('aria-expanded', 'false');
+        }
         if (match) atozCount++;
       });
 
@@ -2123,7 +2276,6 @@
       const body = document.getElementById('modalBody');
       body.innerHTML = '';
 
-      // If Admin is logged in, show direct Add button at top of modal
       if (isAdmin) {
         const adminTop = document.createElement('div');
         adminTop.style.cssText = 'background:#ecfdf5; border:1.5px dashed #10b981; padding:10px 12px; border-radius:12px; display:flex; align-items:center; justify-content:space-between; gap:8px;';
@@ -2530,7 +2682,6 @@
 
       try {
         if (isDefault) {
-          // Save override doc using defaultId as document ID
           payload.replacesDefaultId = defaultId;
           payload.deletedDefault = false;
           await setDoc(doc(db, LISTINGS_COL, defaultId), payload);
@@ -2648,7 +2799,6 @@
       snapshot.forEach(docSnap => {
         list.push({ id: docSnap.id, ...docSnap.data() });
       });
-      // Sort newest first
       list.sort((a, b) => {
         const ta = a.createdAt && a.createdAt.seconds ? a.createdAt.seconds : 0;
         const tb = b.createdAt && b.createdAt.seconds ? b.createdAt.seconds : 0;
@@ -2664,6 +2814,8 @@
     });
 
     // Expose functions globally for inline HTML handlers
+    window.toggleAtozCard = toggleAtozCard;
+    window.jumpToAtoz = jumpToAtoz;
     window.filterAll = filterAll;
     window.quickFilter = quickFilter;
     window.clearSearch = clearSearch;
