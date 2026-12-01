@@ -54,6 +54,7 @@
       --text: #0f172a;
       --muted: #475569;
       --border: #e2e8f0;
+      --danger: #dc2626;
       --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
       --shadow-md: 0 8px 24px rgba(6, 78, 59, 0.12);
       --radius: 16px;
@@ -76,6 +77,56 @@
       color: var(--text);
       line-height: 1.6;
       padding-bottom: 86px;
+    }
+
+    /* Admin Active Top Bar */
+    .admin-status-bar {
+      display: none;
+      background: linear-gradient(90deg, #064e3b, #047857);
+      color: #fff;
+      padding: 8px 14px;
+      font-size: 13px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 2px solid #facc15;
+    }
+    .admin-status-bar.active {
+      display: flex;
+    }
+    .admin-status-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+      color: #fde047;
+    }
+    .admin-bar-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-admin-add {
+      background: #facc15;
+      color: #0f172a;
+      border: none;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-admin-logout {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 8px;
+      padding: 4px 9px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
     }
 
     /* Emergency Top Ticker */
@@ -122,51 +173,55 @@
       background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      padding: 10px 16px;
+      padding: 10px 14px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       text-decoration: none;
       color: var(--text);
+      min-width: 0;
     }
     .brand-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
       background: linear-gradient(135deg, var(--primary), var(--primary-light));
       color: #fff;
       display: grid;
       place-items: center;
-      font-size: 20px;
+      font-size: 19px;
       box-shadow: 0 4px 10px rgba(6, 95, 70, 0.25);
       flex-shrink: 0;
     }
     .brand-title {
-      font-size: 19px;
+      font-size: 18px;
       font-weight: 700;
       color: var(--primary-dark);
       line-height: 1.15;
+      white-space: nowrap;
     }
     .brand-sub {
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--muted);
       font-weight: 500;
+      white-space: nowrap;
     }
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
+      flex-shrink: 0;
     }
     .icon-btn {
-      width: 38px;
-      height: 38px;
-      border-radius: 11px;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
       border: 1px solid var(--border);
       background: #f8fafc;
       color: var(--text);
@@ -174,7 +229,12 @@
       place-items: center;
       cursor: pointer;
       position: relative;
-      font-size: 16px;
+      font-size: 15px;
+    }
+    .icon-btn.admin-logged {
+      background: #ecfdf5;
+      border-color: #10b981;
+      color: #065f46;
     }
     .badge-count {
       position: absolute;
@@ -195,10 +255,10 @@
       background: var(--primary);
       color: #fff;
       border: none;
-      border-radius: 11px;
-      padding: 8px 13px;
+      border-radius: 10px;
+      padding: 8px 12px;
       font-family: inherit;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
       cursor: pointer;
       display: inline-flex;
@@ -528,6 +588,17 @@
       max-width: 140px;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
     }
+    .item-count-tag {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(0, 0, 0, 0.28);
+      color: #fef08a;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
 
     /* Detailed A-to-Z Sections (Original 9 Full Sections Restored) */
     .atoz-wrapper {
@@ -632,6 +703,13 @@
       color: #d1fae5;
       margin-bottom: 12px;
     }
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
     .creator-pill {
       display: inline-flex;
       align-items: center;
@@ -644,6 +722,17 @@
       padding: 6px 18px;
       border-radius: 999px;
       letter-spacing: 0.3px;
+    }
+    .footer-admin-btn {
+      background: rgba(15, 23, 42, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #e2e8f0;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
     }
 
     /* Empty Search State */
@@ -788,7 +877,7 @@
     .listing-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
     }
     .btn-call {
       background: var(--primary);
@@ -818,6 +907,28 @@
       border-color: #facc15;
       color: #854d0e;
     }
+    .btn-edit-admin {
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #7dd3fc;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .btn-del-admin {
+      background: #fee2e2;
+      color: #b91c1c;
+      border: 1px solid #fca5a5;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
 
     /* Form inside Modal */
     .form-group {
@@ -837,6 +948,21 @@
       font-family: inherit;
       font-size: 14px;
       outline: none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--primary);
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--primary-dark);
+      background: #ecfdf5;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid #a7f3d0;
     }
 
     /* Bottom Navigation */
@@ -896,10 +1022,25 @@
       z-index: 90;
       display: none;
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      white-space: nowrap;
+      max-width: 92vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
   </style>
 </head>
 <body>
+
+  <!-- Admin Status Bar (Visible only when Admin is logged in) -->
+  <div class="admin-status-bar" id="adminStatusBar">
+    <div class="admin-status-left">
+      <span>🛡️ Admin Mode</span>
+    </div>
+    <div class="admin-bar-actions">
+      <button class="btn-admin-add" onclick="openAdminAddModal()">+ নতুন তথ্য যোগ</button>
+      <button class="btn-admin-logout" onclick="adminLogout()">লগআউট</button>
+    </div>
+  </div>
 
   <!-- Emergency Hotline Bar -->
   <div class="emergency-bar">
@@ -926,7 +1067,8 @@
         🔖
         <span class="badge-count" id="savedCount">0</span>
       </button>
-      <button class="add-btn" onclick="openSubmitModal()">+ যুক্ত</button>
+      <button class="icon-btn" id="navAdminBtn" onclick="handleAdminButtonClick()" title="Admin Panel">🔐</button>
+      <button class="add-btn" onclick="handlePublicOrAdminAdd()">+ যুক্ত</button>
     </div>
   </header>
 
@@ -956,7 +1098,7 @@
       <button class="q-tag" onclick="quickFilter('বাসা ভাড়া', this)">বাসা ভাড়া</button>
     </div>
 
-    <!-- Original 9 Core Category Boxes (Restored) -->
+    <!-- Original 9 Core Category Boxes (3x3 Grid inside Hero) -->
     <div class="core-grid">
       <a href="#sec-history" class="core-box">
         <span class="core-box-icon">🏛️</span>
@@ -1238,7 +1380,10 @@
     <footer class="site-footer">
       <div class="footer-title">আমার দোহাজারী (Amar Dohazari)</div>
       <div class="footer-sub">দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম • পোস্ট কোড: ৪৩৮২</div>
-      <div class="creator-pill">Created by Tazim Ullah</div>
+      <div class="footer-actions">
+        <div class="creator-pill">Created by Tazim Ullah</div>
+        <button class="footer-admin-btn" id="footerAdminBtn" onclick="handleAdminButtonClick()">🔐 Admin Login</button>
+      </div>
     </footer>
 
   </main>
@@ -1287,8 +1432,41 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast">কপি করা হয়েছে!</div>
 
-  <script>
-    const SERVICES_DATA = [
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+    import {
+      getAuth,
+      signInWithEmailAndPassword,
+      signOut,
+      onAuthStateChanged
+    } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+    import {
+      getFirestore,
+      collection,
+      addDoc,
+      setDoc,
+      doc,
+      deleteDoc,
+      onSnapshot,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyBUKfQvkFeG7CCGDTZwjQK4OPGZ8irHPgE",
+      authDomain: "amar-dohazari.firebaseapp.com",
+      projectId: "amar-dohazari",
+      storageBucket: "amar-dohazari.firebasestorage.app",
+      messagingSenderId: "259043443377",
+      appId: "1:259043443377:web:835069dbe0e31baff2d890",
+      measurementId: "G-6Y92EQL8V3"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+    const LISTINGS_COL = "dohazari_listings";
+
+    const DEFAULT_SERVICES = [
       {
         id: 'dohazari',
         title: 'দোহাজারী',
@@ -1745,15 +1923,97 @@
       }
     ];
 
+    let isAdmin = false;
+    let firestoreDocs = [];
+    let activeModalServiceId = null;
     let savedItems = JSON.parse(localStorage.getItem('amarDohazariSaved') || '[]');
 
-    function updateSavedBadge() {
-      document.getElementById('savedCount').textContent = savedItems.length;
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
     }
 
     function toBanglaNum(num) {
       const map = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
       return String(num).replace(/\d/g, d => map[d]);
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2600);
+    }
+
+    function updateSavedBadge() {
+      document.getElementById('savedCount').textContent = savedItems.length;
+    }
+
+    // Merge Default items with live Firestore items
+    function getMergedServiceItems(serviceId) {
+      const service = DEFAULT_SERVICES.find(s => s.id === serviceId);
+      if (!service) return [];
+
+      // Map of overrides/deletions keyed by defaultId
+      const overrideMap = {};
+      const customItems = [];
+
+      firestoreDocs.forEach(d => {
+        if (d.replacesDefaultId) {
+          overrideMap[d.replacesDefaultId] = d;
+        } else if (d.serviceId === serviceId) {
+          customItems.push({
+            id: d.id,
+            isDefault: false,
+            serviceId: d.serviceId,
+            name: d.name || '',
+            tag: d.tag || 'তথ্য',
+            desc: d.desc || '',
+            phone: d.phone || '',
+            highlight: !!d.highlight
+          });
+        }
+      });
+
+      const mergedDefaults = [];
+      service.items.forEach((item, idx) => {
+        const defId = `def_${serviceId}_${idx}`;
+        const ov = overrideMap[defId];
+        if (ov) {
+          if (!ov.deletedDefault) {
+            mergedDefaults.push({
+              id: ov.id,
+              defaultId: defId,
+              isDefault: false,
+              serviceId: serviceId,
+              name: ov.name || item.name,
+              tag: ov.tag || item.tag,
+              desc: ov.desc || item.desc,
+              phone: ov.phone !== undefined ? ov.phone : item.phone,
+              highlight: ov.highlight !== undefined ? !!ov.highlight : !!item.highlight
+            });
+          }
+        } else {
+          mergedDefaults.push({
+            id: defId,
+            defaultId: defId,
+            isDefault: true,
+            serviceId: serviceId,
+            name: item.name,
+            tag: item.tag,
+            desc: item.desc,
+            phone: item.phone || '',
+            highlight: !!item.highlight
+          });
+        }
+      });
+
+      return [...customItems, ...mergedDefaults];
     }
 
     function renderServices(list) {
@@ -1771,14 +2031,16 @@
       section.style.display = 'block';
 
       list.forEach(service => {
+        const mergedItems = getMergedServiceItems(service.id);
         const card = document.createElement('div');
         card.className = 'service-card';
         card.onclick = () => openServiceModal(service.id);
         card.innerHTML = `
+          <span class="item-count-tag">${toBanglaNum(mergedItems.length)}</span>
           <div class="service-icon-box">${service.icon}</div>
           <div>
-            <div class="service-title">${service.title}</div>
-            <div class="service-sub">${service.sub}</div>
+            <div class="service-title">${escapeHtml(service.title)}</div>
+            <div class="service-sub">${escapeHtml(service.sub)}</div>
           </div>
           <button class="click-here-btn" type="button">দেখুন • Click</button>
         `;
@@ -1792,19 +2054,20 @@
       const q = document.getElementById('searchInput').value.trim().toLowerCase();
       document.getElementById('clearSearchBtn').style.display = q ? 'block' : 'none';
 
-      // 1. Filter 25 service cards
-      const filteredServices = !q ? SERVICES_DATA : SERVICES_DATA.filter(s => {
+      const filteredServices = !q ? DEFAULT_SERVICES : DEFAULT_SERVICES.filter(s => {
         const inTitle = s.title.toLowerCase().includes(q);
         const inSub = s.sub.toLowerCase().includes(q);
         const inKeys = s.keywords.toLowerCase().includes(q);
-        const inItems = s.items.some(it =>
-          it.name.toLowerCase().includes(q) || it.desc.toLowerCase().includes(q)
+        const merged = getMergedServiceItems(s.id);
+        const inItems = merged.some(it =>
+          it.name.toLowerCase().includes(q) ||
+          it.desc.toLowerCase().includes(q) ||
+          (it.phone && it.phone.toLowerCase().includes(q))
         );
         return inTitle || inSub || inKeys || inItems;
       });
       const srvCount = renderServices(filteredServices);
 
-      // 2. Filter 9 A-to-Z detailed cards
       const atozCards = document.querySelectorAll('.atoz-card');
       let atozCount = 0;
       atozCards.forEach(card => {
@@ -1818,14 +2081,12 @@
       document.getElementById('visibleAtozCount').textContent = `${toBanglaNum(atozCount)}টি অধ্যায়`;
       atozSec.style.display = atozCount > 0 ? 'block' : 'none';
 
-      // 3. Empty state
       document.getElementById('emptyState').style.display = (srvCount === 0 && atozCount === 0) ? 'block' : 'none';
     }
 
     function quickFilter(keyword, btn) {
       document.querySelectorAll('.q-tag').forEach(el => el.classList.remove('active'));
       if (btn) btn.classList.add('active');
-
       const input = document.getElementById('searchInput');
       input.value = (keyword === 'all') ? '' : keyword;
       filterAll();
@@ -1851,8 +2112,9 @@
     }
 
     function openServiceModal(id) {
-      const service = SERVICES_DATA.find(s => s.id === id);
+      const service = DEFAULT_SERVICES.find(s => s.id === id);
       if (!service) return;
+      activeModalServiceId = id;
 
       document.getElementById('modalIcon').textContent = service.icon;
       document.getElementById('modalTitle').textContent = service.title;
@@ -1861,41 +2123,96 @@
       const body = document.getElementById('modalBody');
       body.innerHTML = '';
 
-      service.items.forEach((item, idx) => {
-        const key = `${service.id}_${idx}`;
+      // If Admin is logged in, show direct Add button at top of modal
+      if (isAdmin) {
+        const adminTop = document.createElement('div');
+        adminTop.style.cssText = 'background:#ecfdf5; border:1.5px dashed #10b981; padding:10px 12px; border-radius:12px; display:flex; align-items:center; justify-content:space-between; gap:8px;';
+        adminTop.innerHTML = `
+          <span style="font-size:13px; font-weight:700; color:#065f46;">🛡️ Admin: এই বিভাগে তথ্য যোগ বা এডিট করুন</span>
+          <button class="add-btn" onclick="openAdminAddModal('${escapeHtml(service.id)}')">+ নতুন যোগ করুন</button>
+        `;
+        body.appendChild(adminTop);
+      }
+
+      const items = getMergedServiceItems(id);
+
+      if (items.length === 0) {
+        const emptyMsg = document.createElement('div');
+        emptyMsg.style.cssText = 'text-align:center; padding:24px 10px; color:var(--muted); font-size:13.5px;';
+        emptyMsg.textContent = 'এই বিভাগে এখনো কোনো তথ্য যুক্ত করা হয়নি।';
+        body.appendChild(emptyMsg);
+      }
+
+      items.forEach(item => {
+        const key = `${service.id}_${item.id}`;
         const isSaved = savedItems.some(s => s.key === key);
 
         const div = document.createElement('div');
         div.className = `listing-item ${item.highlight ? 'highlight' : ''}`;
+
+        const actionsDiv = document.createElement('div');
+        actionsDiv.className = 'listing-actions';
+
+        if (item.phone) {
+          const callA = document.createElement('a');
+          callA.href = `tel:${item.phone}`;
+          callA.className = 'btn-call';
+          callA.textContent = `📞 কল করুন (${item.phone})`;
+          actionsDiv.appendChild(callA);
+
+          const copyBtn = document.createElement('button');
+          copyBtn.className = 'btn-copy';
+          copyBtn.textContent = '📋 নম্বর কপি';
+          copyBtn.onclick = () => copyText(item.phone);
+          actionsDiv.appendChild(copyBtn);
+        }
+
+        const saveBtn = document.createElement('button');
+        saveBtn.className = `btn-save ${isSaved ? 'saved' : ''}`;
+        saveBtn.textContent = isSaved ? '★ সংরক্ষিত' : '☆ সংরক্ষণ করুন';
+        saveBtn.onclick = () => toggleSave(key, service.title, item.name, item.desc, item.phone, saveBtn);
+        actionsDiv.appendChild(saveBtn);
+
+        if (isAdmin) {
+          const editBtn = document.createElement('button');
+          editBtn.className = 'btn-edit-admin';
+          editBtn.textContent = '✏️ Edit';
+          editBtn.onclick = () => openAdminEditModal(item);
+          actionsDiv.appendChild(editBtn);
+
+          const delBtn = document.createElement('button');
+          delBtn.className = 'btn-del-admin';
+          delBtn.textContent = '🗑️ Delete';
+          delBtn.onclick = () => deleteAdminListing(item);
+          actionsDiv.appendChild(delBtn);
+        }
+
         div.innerHTML = `
           <div class="listing-top">
-            <div class="listing-name">${item.name}</div>
-            <span class="listing-tag">${item.tag}</span>
+            <div class="listing-name">${escapeHtml(item.name)}</div>
+            <span class="listing-tag">${escapeHtml(item.tag)}</span>
           </div>
-          <div class="listing-desc">${item.desc}</div>
-          <div class="listing-actions">
-            ${item.phone ? `<a href="tel:${item.phone}" class="btn-call">📞 কল করুন (${item.phone})</a>` : ''}
-            ${item.phone ? `<button class="btn-copy" onclick="copyText('${item.phone}')">📋 নম্বর কপি</button>` : ''}
-            <button class="btn-save ${isSaved ? 'saved' : ''}" onclick="toggleSave('${key}', '${escapeHtml(service.title)}', '${escapeHtml(item.name)}', '${escapeHtml(item.desc)}', '${item.phone || ''}', this)">
-              ${isSaved ? '★ সংরক্ষিত' : '☆ সংরক্ষণ করুন'}
-            </button>
-          </div>
+          <div class="listing-desc">${escapeHtml(item.desc)}</div>
         `;
+        div.appendChild(actionsDiv);
         body.appendChild(div);
       });
 
-      const addMoreBox = document.createElement('div');
-      addMoreBox.style.cssText = 'background:#f1f5f9; padding:12px; border-radius:12px; text-align:center; margin-top:4px;';
-      addMoreBox.innerHTML = `
-        <p style="font-size:12.5px; color:var(--muted); margin-bottom:8px;">এই ক্যাটাগরিতে নতুন কোনো নম্বর বা প্রতিষ্ঠান যুক্ত করতে চান?</p>
-        <button class="add-btn" onclick="openSubmitModal('${escapeHtml(service.title)}')">+ নতুন তথ্য পাঠান</button>
-      `;
-      body.appendChild(addMoreBox);
+      if (!isAdmin) {
+        const addMoreBox = document.createElement('div');
+        addMoreBox.style.cssText = 'background:#f1f5f9; padding:12px; border-radius:12px; text-align:center; margin-top:4px;';
+        addMoreBox.innerHTML = `
+          <p style="font-size:12.5px; color:var(--muted); margin-bottom:8px;">এই ক্যাটাগরিতে নতুন কোনো নম্বর বা প্রতিষ্ঠান যুক্ত করতে চান?</p>
+          <button class="add-btn" onclick="openPublicSubmitModal('${escapeHtml(service.title)}')">+ নতুন তথ্য পাঠান</button>
+        `;
+        body.appendChild(addMoreBox);
+      }
 
       document.getElementById('modalBackdrop').classList.add('open');
     }
 
     function openSavedModal() {
+      activeModalServiceId = null;
       document.getElementById('modalIcon').textContent = '🔖';
       document.getElementById('modalTitle').textContent = 'সংরক্ষিত তথ্যসমূহ';
       document.getElementById('modalSubtitle').textContent = `মোট ${toBanglaNum(savedItems.length)}টি তথ্য সংরক্ষিত আছে`;
@@ -1917,13 +2234,13 @@
           div.className = 'listing-item';
           div.innerHTML = `
             <div class="listing-top">
-              <div class="listing-name">${item.name}</div>
-              <span class="listing-tag">${item.category}</span>
+              <div class="listing-name">${escapeHtml(item.name)}</div>
+              <span class="listing-tag">${escapeHtml(item.category)}</span>
             </div>
-            <div class="listing-desc">${item.desc}</div>
+            <div class="listing-desc">${escapeHtml(item.desc)}</div>
             <div class="listing-actions">
-              ${item.phone ? `<a href="tel:${item.phone}" class="btn-call">📞 কল করুন (${item.phone})</a>` : ''}
-              <button class="btn-save saved" onclick="removeSaved('${item.key}')">✕ মুছে ফেলুন</button>
+              ${item.phone ? `<a href="tel:${escapeHtml(item.phone)}" class="btn-call">📞 কল করুন (${escapeHtml(item.phone)})</a>` : ''}
+              <button class="btn-save saved" onclick="removeSaved('${escapeHtml(item.key)}')">✕ মুছে ফেলুন</button>
             </div>
           `;
           body.appendChild(div);
@@ -1933,33 +2250,35 @@
       document.getElementById('modalBackdrop').classList.add('open');
     }
 
-    function openSubmitModal(defaultCat = '') {
+    // Public WhatsApp Submit Modal (for regular visitors)
+    function openPublicSubmitModal(defaultCat = '') {
+      activeModalServiceId = null;
       document.getElementById('modalIcon').textContent = '➕';
-      document.getElementById('modalTitle').textContent = 'নতুন তথ্য যুক্ত করুন';
+      document.getElementById('modalTitle').textContent = 'নতুন তথ্য পাঠান';
       document.getElementById('modalSubtitle').textContent = 'দোহাজারীর যেকোনো সেবা বা প্রতিষ্ঠানের তথ্য পাঠান';
 
-      const options = SERVICES_DATA.map(s =>
-        `<option value="${s.title}" ${s.title === defaultCat ? 'selected' : ''}>${s.title}</option>`
+      const options = DEFAULT_SERVICES.map(s =>
+        `<option value="${escapeHtml(s.title)}" ${s.title === defaultCat ? 'selected' : ''}>${escapeHtml(s.title)}</option>`
       ).join('');
 
       const body = document.getElementById('modalBody');
       body.innerHTML = `
-        <form onsubmit="submitNewInfo(event)" style="display:flex; flex-direction:column; gap:11px;">
+        <form onsubmit="submitPublicInfo(event)" style="display:flex; flex-direction:column; gap:11px;">
           <div class="form-group">
             <label>সেবার ক্যাটাগরি নির্বাচন করুন</label>
-            <select id="subCat" required>${options}</select>
+            <select id="pubCat" required>${options}</select>
           </div>
           <div class="form-group">
             <label>প্রতিষ্ঠান / ডাক্তার / ব্যক্তির নাম *</label>
-            <input type="text" id="subName" placeholder="যেমন: সেইফ হেলথ ডায়াগনস্টিক সেন্টার" required />
+            <input type="text" id="pubName" placeholder="যেমন: সেইফ হেলথ ডায়াগনস্টিক সেন্টার" required />
           </div>
           <div class="form-group">
             <label>মোবাইল নম্বর *</label>
-            <input type="tel" id="subPhone" placeholder="যেমন: 01XXXXXXXXX" required />
+            <input type="tel" id="pubPhone" placeholder="যেমন: 01XXXXXXXXX" required />
           </div>
           <div class="form-group">
             <label>ঠিকানা ও বিস্তারিত সময়সূচী</label>
-            <textarea id="subDesc" rows="3" placeholder="যেমন: দোহাজারী বাজার, প্রতিদিন সকাল ৯টা - রাত ৯টা"></textarea>
+            <textarea id="pubDesc" rows="3" placeholder="যেমন: দোহাজারী বাজার, প্রতিদিন সকাল ৯টা - রাত ৯টা"></textarea>
           </div>
           <button type="submit" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
             হোয়াটসঅ্যাপে তথ্য পাঠান 📤
@@ -1970,18 +2289,292 @@
       document.getElementById('modalBackdrop').classList.add('open');
     }
 
-    function submitNewInfo(e) {
+    function submitPublicInfo(e) {
       e.preventDefault();
-      const cat = document.getElementById('subCat').value;
-      const name = document.getElementById('subName').value.trim();
-      const phone = document.getElementById('subPhone').value.trim();
-      const desc = document.getElementById('subDesc').value.trim();
+      const cat = document.getElementById('pubCat').value;
+      const name = document.getElementById('pubName').value.trim();
+      const phone = document.getElementById('pubPhone').value.trim();
+      const desc = document.getElementById('pubDesc').value.trim();
 
       const msg = `*আমার দোহাজারী — নতুন তথ্য সংযোজন*%0A• ক্যাটাগরি: ${encodeURIComponent(cat)}%0A• নাম: ${encodeURIComponent(name)}%0A• মোবাইল: ${encodeURIComponent(phone)}%0A• বিবরণ: ${encodeURIComponent(desc || 'প্রযোজ্য নয়')}`;
       window.open(`https://wa.me/?text=${msg}`, '_blank');
       showToast('হোয়াটসঅ্যাপ শেয়ার পেজ খোলা হচ্ছে...');
       closeModal();
     }
+
+    function handlePublicOrAdminAdd() {
+      if (isAdmin) {
+        openAdminAddModal();
+      } else {
+        openPublicSubmitModal();
+      }
+    }
+
+    // ==================== ADMIN PANEL FUNCTIONS ====================
+
+    function handleAdminButtonClick() {
+      if (isAdmin) {
+        openAdminAddModal();
+      } else {
+        openAdminLoginModal();
+      }
+    }
+
+    function openAdminLoginModal() {
+      activeModalServiceId = null;
+      document.getElementById('modalIcon').textContent = '🔐';
+      document.getElementById('modalTitle').textContent = 'Admin Login (Tazim Ullah)';
+      document.getElementById('modalSubtitle').textContent = 'ওয়েবসাইটের তথ্য সরাসরি আপডেট করতে লগইন করুন';
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="adminLogin(event)" style="display:flex; flex-direction:column; gap:12px;">
+          <div class="form-group">
+            <label>Admin Email *</label>
+            <input type="email" id="adminEmail" placeholder="আপনার Firebase Admin ইমেইল লিখুন" required />
+          </div>
+          <div class="form-group">
+            <label>Password *</label>
+            <input type="password" id="adminPassword" placeholder="পাসওয়ার্ড লিখুন" required />
+          </div>
+          <div id="loginErrorMsg" style="display:none; color:#b91c1c; background:#fee2e2; padding:8px 12px; border-radius:8px; font-size:13px; font-weight:600;"></div>
+          <button type="submit" id="loginSubmitBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            লগইন করুন 🔓
+          </button>
+        </form>
+      `;
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    async function adminLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('adminEmail').value.trim();
+      const pass = document.getElementById('adminPassword').value;
+      const btn = document.getElementById('loginSubmitBtn');
+      const errBox = document.getElementById('loginErrorMsg');
+
+      btn.disabled = true;
+      btn.textContent = 'লগইন হচ্ছে...';
+      errBox.style.display = 'none';
+
+      try {
+        await signInWithEmailAndPassword(auth, email, pass);
+        showToast('সফলভাবে Admin Login হয়েছে!');
+        closeModal();
+      } catch (err) {
+        errBox.style.display = 'block';
+        errBox.textContent = 'ইমেইল বা পাসওয়ার্ড ভুল হয়েছে। আবার চেষ্টা করুন।';
+        btn.disabled = false;
+        btn.textContent = 'লগইন করুন 🔓';
+      }
+    }
+
+    async function adminLogout() {
+      try {
+        await signOut(auth);
+        showToast('Admin লগআউট সম্পন্ন হয়েছে');
+        if (activeModalServiceId) openServiceModal(activeModalServiceId);
+      } catch (err) {
+        showToast('লগআউট করতে সমস্যা হয়েছে');
+      }
+    }
+
+    function openAdminAddModal(defaultServiceId = 'hospital') {
+      if (!isAdmin) {
+        openAdminLoginModal();
+        return;
+      }
+
+      document.getElementById('modalIcon').textContent = '➕';
+      document.getElementById('modalTitle').textContent = 'নতুন তথ্য যোগ করুন (Live)';
+      document.getElementById('modalSubtitle').textContent = 'সেভ করার সাথে সাথে ওয়েবসাইটে লাইভ হয়ে যাবে';
+
+      const options = DEFAULT_SERVICES.map(s =>
+        `<option value="${escapeHtml(s.id)}" ${s.id === defaultServiceId ? 'selected' : ''}>${escapeHtml(s.title)}</option>`
+      ).join('');
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="saveAdminNewListing(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <div class="form-group">
+            <label>ক্যাটাগরি নির্বাচন করুন *</label>
+            <select id="admServiceId" required>${options}</select>
+          </div>
+          <div class="form-group">
+            <label>প্রতিষ্ঠান / ডাক্তার / রক্তদাতার নাম *</label>
+            <input type="text" id="admName" placeholder="যেমন: ডাঃ মোঃ আব্দুল করিম (মেডিসিন বিশেষজ্ঞ)" required />
+          </div>
+          <div class="form-group">
+            <label>ছোট ট্যাগ / পদবি / রক্তের গ্রুপ *</label>
+            <input type="text" id="admTag" placeholder="যেমন: মেডিসিন বিশেষজ্ঞ / O+ / ২৪ ঘণ্টা খোলা" required />
+          </div>
+          <div class="form-group">
+            <label>মোবাইল নম্বর (কল বাটনের জন্য)</label>
+            <input type="tel" id="admPhone" placeholder="যেমন: 018XXXXXXXX" />
+          </div>
+          <div class="form-group">
+            <label>ঠিকানা, সময়সূচী ও বিস্তারিত বিবরণ *</label>
+            <textarea id="admDesc" rows="3" placeholder="যেমন: সেইফ হেলথ ডায়াগনস্টিক সেন্টার, দোহাজারী। প্রতিদিন বিকাল ৪টা - রাত ৮টা।" required></textarea>
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" id="admHighlight" checked />
+            <span>সবুজ হাইলাইট কার্ড হিসেবে উপরে দেখান</span>
+          </label>
+          <button type="submit" id="admSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            💾 ডেটাবেসে সেভ করুন
+          </button>
+        </form>
+      `;
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    async function saveAdminNewListing(e) {
+      e.preventDefault();
+      const btn = document.getElementById('admSaveBtn');
+      btn.disabled = true;
+      btn.textContent = 'সেভ হচ্ছে...';
+
+      const serviceId = document.getElementById('admServiceId').value;
+      const name = document.getElementById('admName').value.trim();
+      const tag = document.getElementById('admTag').value.trim();
+      const phone = document.getElementById('admPhone').value.trim();
+      const desc = document.getElementById('admDesc').value.trim();
+      const highlight = document.getElementById('admHighlight').checked;
+
+      try {
+        await addDoc(collection(db, LISTINGS_COL), {
+          serviceId,
+          name,
+          tag,
+          phone,
+          desc,
+          highlight,
+          createdAt: serverTimestamp()
+        });
+        showToast('✅ নতুন তথ্য সফলভাবে যুক্ত হয়েছে!');
+        openServiceModal(serviceId);
+      } catch (err) {
+        console.error(err);
+        showToast('❌ সেভ হয়নি! Firestore Rules Publish করা আছে কি না দেখুন।');
+        btn.disabled = false;
+        btn.textContent = '💾 ডেটাবেসে সেভ করুন';
+      }
+    }
+
+    function openAdminEditModal(item) {
+      if (!isAdmin) return;
+
+      document.getElementById('modalIcon').textContent = '✏️';
+      document.getElementById('modalTitle').textContent = 'তথ্য পরিবর্তন (Edit)';
+      document.getElementById('modalSubtitle').textContent = 'আপডেট করলে সাথে সাথে সবার ফোনে পরিবর্তন হয়ে যাবে';
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="saveAdminEditedListing(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <input type="hidden" id="editItemId" value="${escapeHtml(item.id)}" />
+          <input type="hidden" id="editIsDefault" value="${item.isDefault ? '1' : '0'}" />
+          <input type="hidden" id="editDefaultId" value="${escapeHtml(item.defaultId || '')}" />
+          <input type="hidden" id="editServiceId" value="${escapeHtml(item.serviceId)}" />
+
+          <div class="form-group">
+            <label>প্রতিষ্ঠান / ডাক্তার / ব্যক্তির নাম *</label>
+            <input type="text" id="editName" value="${escapeHtml(item.name)}" required />
+          </div>
+          <div class="form-group">
+            <label>ছোট ট্যাগ / পদবি *</label>
+            <input type="text" id="editTag" value="${escapeHtml(item.tag)}" required />
+          </div>
+          <div class="form-group">
+            <label>মোবাইল নম্বর</label>
+            <input type="tel" id="editPhone" value="${escapeHtml(item.phone || '')}" placeholder="01XXXXXXXXX" />
+          </div>
+          <div class="form-group">
+            <label>ঠিকানা, সময়সূচী ও বিস্তারিত *</label>
+            <textarea id="editDesc" rows="3" required>${escapeHtml(item.desc)}</textarea>
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" id="editHighlight" ${item.highlight ? 'checked' : ''} />
+            <span>সবুজ হাইলাইট কার্ড হিসেবে দেখান</span>
+          </label>
+          <button type="submit" id="editSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            ✅ পরিবর্তন সেভ করুন
+          </button>
+        </form>
+      `;
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    async function saveAdminEditedListing(e) {
+      e.preventDefault();
+      const btn = document.getElementById('editSaveBtn');
+      btn.disabled = true;
+      btn.textContent = 'আপডেট হচ্ছে...';
+
+      const itemId = document.getElementById('editItemId').value;
+      const isDefault = document.getElementById('editIsDefault').value === '1';
+      const defaultId = document.getElementById('editDefaultId').value;
+      const serviceId = document.getElementById('editServiceId').value;
+
+      const payload = {
+        serviceId,
+        name: document.getElementById('editName').value.trim(),
+        tag: document.getElementById('editTag').value.trim(),
+        phone: document.getElementById('editPhone').value.trim(),
+        desc: document.getElementById('editDesc').value.trim(),
+        highlight: document.getElementById('editHighlight').checked,
+        updatedAt: serverTimestamp()
+      };
+
+      try {
+        if (isDefault) {
+          // Save override doc using defaultId as document ID
+          payload.replacesDefaultId = defaultId;
+          payload.deletedDefault = false;
+          await setDoc(doc(db, LISTINGS_COL, defaultId), payload);
+        } else {
+          if (defaultId) {
+            payload.replacesDefaultId = defaultId;
+            payload.deletedDefault = false;
+          }
+          await setDoc(doc(db, LISTINGS_COL, itemId), payload, { merge: true });
+        }
+        showToast('✅ তথ্য সফলভাবে আপডেট হয়েছে!');
+        openServiceModal(serviceId);
+      } catch (err) {
+        console.error(err);
+        showToast('❌ আপডেট করতে সমস্যা হয়েছে!');
+        btn.disabled = false;
+        btn.textContent = '✅ পরিবর্তন সেভ করুন';
+      }
+    }
+
+    async function deleteAdminListing(item) {
+      if (!isAdmin) return;
+      if (!confirm(`আপনি কি নিশ্চিতভাবে "${item.name}" মুছে ফেলতে চান?`)) return;
+
+      try {
+        if (item.isDefault || item.defaultId) {
+          const docId = item.defaultId || item.id;
+          await setDoc(doc(db, LISTINGS_COL, docId), {
+            serviceId: item.serviceId,
+            replacesDefaultId: docId,
+            deletedDefault: true,
+            updatedAt: serverTimestamp()
+          });
+        } else {
+          await deleteDoc(doc(db, LISTINGS_COL, item.id));
+        }
+        showToast('🗑️ তথ্যটি মুছে ফেলা হয়েছে');
+      } catch (err) {
+        console.error(err);
+        showToast('❌ মুছে ফেলতে সমস্যা হয়েছে');
+      }
+    }
+
+    // ==================== BOOKMARKS & HELPERS ====================
 
     function toggleSave(key, category, name, desc, phone, btn) {
       const idx = savedItems.findIndex(s => s.key === key);
@@ -2016,15 +2609,8 @@
       });
     }
 
-    function showToast(msg) {
-      const t = document.getElementById('toast');
-      t.textContent = msg;
-      t.style.display = 'block';
-      clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2400);
-    }
-
     function closeModal() {
+      activeModalServiceId = null;
       document.getElementById('modalBackdrop').classList.remove('open');
     }
 
@@ -2032,13 +2618,79 @@
       if (e.target.id === 'modalBackdrop') closeModal();
     }
 
-    function escapeHtml(str) {
-      return String(str).replace(/'/g, "\\'").replace(/"/g, '&quot;');
-    }
+    // ==================== FIREBASE LISTENERS ====================
+
+    onAuthStateChanged(auth, user => {
+      isAdmin = !!user;
+      const bar = document.getElementById('adminStatusBar');
+      const navBtn = document.getElementById('navAdminBtn');
+      const footerBtn = document.getElementById('footerAdminBtn');
+
+      if (isAdmin) {
+        bar.classList.add('active');
+        navBtn.classList.add('admin-logged');
+        navBtn.textContent = '🛡️';
+        footerBtn.textContent = '🛡️ Admin Panel Active';
+      } else {
+        bar.classList.remove('active');
+        navBtn.classList.remove('admin-logged');
+        navBtn.textContent = '🔐';
+        footerBtn.textContent = '🔐 Admin Login';
+      }
+
+      if (activeModalServiceId) {
+        openServiceModal(activeModalServiceId);
+      }
+    });
+
+    onSnapshot(collection(db, LISTINGS_COL), snapshot => {
+      const list = [];
+      snapshot.forEach(docSnap => {
+        list.push({ id: docSnap.id, ...docSnap.data() });
+      });
+      // Sort newest first
+      list.sort((a, b) => {
+        const ta = a.createdAt && a.createdAt.seconds ? a.createdAt.seconds : 0;
+        const tb = b.createdAt && b.createdAt.seconds ? b.createdAt.seconds : 0;
+        return tb - ta;
+      });
+      firestoreDocs = list;
+      filterAll();
+      if (activeModalServiceId) {
+        openServiceModal(activeModalServiceId);
+      }
+    }, err => {
+      console.warn("Firestore listener notice:", err.message);
+    });
+
+    // Expose functions globally for inline HTML handlers
+    window.filterAll = filterAll;
+    window.quickFilter = quickFilter;
+    window.clearSearch = clearSearch;
+    window.resetAll = resetAll;
+    window.focusSearch = focusSearch;
+    window.openServiceModal = openServiceModal;
+    window.openSavedModal = openSavedModal;
+    window.openPublicSubmitModal = openPublicSubmitModal;
+    window.submitPublicInfo = submitPublicInfo;
+    window.handlePublicOrAdminAdd = handlePublicOrAdminAdd;
+    window.handleAdminButtonClick = handleAdminButtonClick;
+    window.openAdminLoginModal = openAdminLoginModal;
+    window.adminLogin = adminLogin;
+    window.adminLogout = adminLogout;
+    window.openAdminAddModal = openAdminAddModal;
+    window.saveAdminNewListing = saveAdminNewListing;
+    window.openAdminEditModal = openAdminEditModal;
+    window.saveAdminEditedListing = saveAdminEditedListing;
+    window.deleteAdminListing = deleteAdminListing;
+    window.removeSaved = removeSaved;
+    window.copyText = copyText;
+    window.closeModal = closeModal;
+    window.closeModalOnBackdrop = closeModalOnBackdrop;
 
     // Initial Render
     updateSavedBadge();
-    renderServices(SERVICES_DATA);
+    renderServices(DEFAULT_SERVICES);
   </script>
 </body>
 </html>
