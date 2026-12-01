@@ -1068,6 +1068,45 @@
       padding: 1px 8px;
       border-radius: 999px;
     }
+    .subcat-group-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .btn-subcat-quick-add {
+      background: #065f46;
+      color: #fde047;
+      border: none;
+      border-radius: 7px;
+      padding: 2px 9px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .subcat-chip-selector {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+    .subcat-pick-pill {
+      background: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .subcat-pick-pill.selected {
+      background: #065f46;
+      color: #ffffff;
+      border-color: #065f46;
+    }
     .admin-modal-bar {
       background: #ecfdf5;
       border: 1.5px dashed #10b981;
@@ -2946,9 +2985,15 @@
             if (groupItems.length === 0 && !isAdmin) return;
             const headDiv = document.createElement('div');
             headDiv.className = 'subcat-group-heading';
+            const quickAddBtnHtml = (isAdmin && sk !== 'সাধারণ')
+              ? `<button type="button" class="btn-subcat-quick-add" onclick="openAdminAddModal('${escapeHtml(service.id)}', '${escapeHtml(sk)}')">+ তথ্য যোগ</button>`
+              : '';
             headDiv.innerHTML = `
               <span>🗂️ ${escapeHtml(sk)}</span>
-              <span class="subcat-group-count">${toBanglaNum(groupItems.length)}টি</span>
+              <div class="subcat-group-right">
+                ${quickAddBtnHtml}
+                <span class="subcat-group-count">${toBanglaNum(groupItems.length)}টি</span>
+              </div>
             `;
             body.appendChild(headDiv);
 
@@ -3357,7 +3402,7 @@
 
     // ==================== LISTING ADD / EDIT / DELETE ====================
 
-    function openAdminAddModal(defaultServiceId = 'hospital') {
+    function openAdminAddModal(defaultServiceId = 'hospital', presetSubCategory = '') {
       if (!isAdmin) {
         openAdminLoginModal();
         return;
@@ -3388,11 +3433,12 @@
           </div>
           <div class="form-group">
             <div class="form-label-row">
-              <label>সাব-ক্যাটাগরি (ঐচ্ছিক — এক ক্যাটাগরির ভেতরে আলাদা ভাগ)</label>
+              <label>সাব-ক্যাটাগরি নির্বাচন বা লিখুন</label>
               <button type="button" class="link-mini-btn" onclick="openAdminAddSubCategoryModal(document.getElementById('admServiceId').value)">+ নতুন সাব-ক্যাটাগরি</button>
             </div>
-            <input type="text" id="admSubCategory" list="admSubCatSuggestions" placeholder="যেমন: মেডিসিন / শিশু / ফ্যামিলি ফ্ল্যাট / ব্যাচেলর" />
+            <input type="text" id="admSubCategory" list="admSubCatSuggestions" placeholder="যেমন: রাজমিস্ত্রী / ইলেকট্রিশিয়ান / মেডিসিন" />
             <datalist id="admSubCatSuggestions"></datalist>
+            <div class="subcat-chip-selector" id="admSubCatChips"></div>
           </div>
           <div class="form-group">
             <label>প্রতিষ্ঠান / ডাক্তার / রক্তদাতার নাম *</label>
@@ -3423,16 +3469,59 @@
       const selEl = document.getElementById('admServiceId');
       const subInputEl = document.getElementById('admSubCategory');
       const dlEl = document.getElementById('admSubCatSuggestions');
-      const refreshSubSuggestions = () => {
+      const chipsWrapEl = document.getElementById('admSubCatChips');
+
+      const syncChipSelection = () => {
+        const curVal = subInputEl.value.trim().toLowerCase();
+        chipsWrapEl.querySelectorAll('.subcat-pick-pill').forEach(p => {
+          p.classList.toggle('selected', p.dataset.subVal.toLowerCase() === curVal && curVal !== '');
+        });
+      };
+
+      const refreshSubSuggestions = (forcePreset = false) => {
         const sid = selEl.value;
         const subs = getServiceSubCategories(sid);
         dlEl.innerHTML = subs.map(s => `<option value="${escapeHtml(s)}"></option>`).join('');
-        if (activeSubCategoryFilter !== 'ALL' && !subInputEl.value) {
+
+        if (forcePreset && presetSubCategory) {
+          subInputEl.value = presetSubCategory;
+        } else if (forcePreset && activeSubCategoryFilter !== 'ALL' && activeSubCategoryFilter !== 'সাধারণ') {
           subInputEl.value = activeSubCategoryFilter;
+        } else if (forcePreset) {
+          subInputEl.value = '';
         }
+
+        chipsWrapEl.innerHTML = '';
+        const clearPill = document.createElement('button');
+        clearPill.type = 'button';
+        clearPill.className = 'subcat-pick-pill';
+        clearPill.dataset.subVal = '';
+        clearPill.textContent = 'সাধারণ (কোনো সাব-ক্যাট নয়)';
+        clearPill.onclick = () => {
+          subInputEl.value = '';
+          syncChipSelection();
+        };
+        chipsWrapEl.appendChild(clearPill);
+
+        subs.forEach(s => {
+          const pill = document.createElement('button');
+          pill.type = 'button';
+          pill.className = 'subcat-pick-pill';
+          pill.dataset.subVal = s;
+          pill.textContent = s;
+          pill.onclick = () => {
+            subInputEl.value = s;
+            syncChipSelection();
+          };
+          chipsWrapEl.appendChild(pill);
+        });
+
+        syncChipSelection();
       };
-      selEl.addEventListener('change', refreshSubSuggestions);
-      refreshSubSuggestions();
+
+      selEl.addEventListener('change', () => refreshSubSuggestions(true));
+      subInputEl.addEventListener('input', syncChipSelection);
+      refreshSubSuggestions(true);
 
       document.getElementById('modalBackdrop').classList.add('open');
     }
@@ -3452,6 +3541,28 @@
       const highlight = document.getElementById('admHighlight').checked;
 
       try {
+        if (subCategory && subCategory !== 'সাধারণ') {
+          const curSubs = getServiceSubCategories(serviceId);
+          if (!curSubs.some(s => s.toLowerCase() === subCategory.toLowerCase())) {
+            const allSrv = getAllServices();
+            const srvObj = allSrv.find(s => s.id === serviceId);
+            const updatedSubs = [...curSubs, subCategory];
+            const catPayload = {
+              subCategories: updatedSubs,
+              updatedAt: serverTimestamp()
+            };
+            if (srvObj && srvObj.isDefaultCat) {
+              catPayload.replacesDefaultCatId = srvObj.id;
+              catPayload.deletedDefaultCat = false;
+              catPayload.title = srvObj.title;
+              catPayload.sub = srvObj.sub;
+              catPayload.icon = srvObj.icon;
+              catPayload.keywords = srvObj.keywords || '';
+            }
+            await setDoc(doc(db, CATEGORIES_COL, serviceId), catPayload, { merge: true });
+          }
+          activeSubCategoryFilter = subCategory;
+        }
         await addDoc(collection(db, LISTINGS_COL), {
           serviceId,
           subCategory,
