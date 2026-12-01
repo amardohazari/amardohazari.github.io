@@ -6,7 +6,7 @@
   <title>আমার দোহাজারী (Amar Dohazari) — দোহাজারীর A to Z পূর্ণাঙ্গ তথ্যভাণ্ডার</title>
   <meta name="description" content="আমার দোহাজারী (Amar Dohazari) — দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম (পোস্ট কোড: ৪৩৮২)-এর সম্পূর্ণ ডিজিটাল তথ্যভাণ্ডার। সেইফ হেলথ ডায়াগনস্টিক সেন্টার, ইতিহাস, ৯টি ওয়ার্ড, শঙ্খ সেতু, সবজি আড়ত, বিশেষজ্ঞ ডাক্তার, অ্যাম্বুলেন্স, রক্তদাতা, রেলওয়ে সময়সূচী, বিদ্যুৎ অফিস, কুরিয়ার ও বাসা ভাড়া এক ক্লিকে।" />
   <meta name="keywords" content="আমার দোহাজারী, Amar Dohazari, Dohazari, দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম, ৪৩৮২, Safe Health Diagnostic Centre, সেইফ হেলথ ডায়াগনস্টিক সেন্টার, শঙ্খ নদী, শঙ্খ সেতু, দোহাজারী সবজি আড়ত, দোহাজারী রেলস্টেশন, দোহাজারী ডাক্তার, দোহাজারী হাসপাতাল" />
-  <meta name="author" content="Amar Dohazari Community Portal" />
+  <meta name="author" content="Tazim Ullah" />
   <meta name="theme-color" content="#064e3b" />
   <link rel="canonical" href="https://amardohazari.github.io/" />
 
@@ -28,6 +28,10 @@
     "@type": "WebSite",
     "name": "আমার দোহাজারী (Amar Dohazari)",
     "url": "https://amardohazari.github.io/",
+    "author": {
+      "@type": "Person",
+      "name": "Tazim Ullah"
+    },
     "description": "দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম-এর পূর্ণাঙ্গ ডিজিটাল সেবা ও তথ্য পোর্টাল।",
     "potentialAction": {
       "@type": "SearchAction",
@@ -605,6 +609,41 @@
       font-weight: 600;
       padding: 2px 8px;
       border-radius: 6px;
+    }
+
+    /* Footer Credit Card */
+    .site-footer {
+      margin-top: 24px;
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+    .footer-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+    .footer-sub {
+      font-size: 12.5px;
+      color: #d1fae5;
+      margin-bottom: 12px;
+    }
+    .creator-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(250, 204, 21, 0.5);
+      color: #fde047;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 6px 18px;
+      border-radius: 999px;
+      letter-spacing: 0.3px;
     }
 
     /* Empty Search State */
@@ -1194,6 +1233,13 @@
 
       </div>
     </div>
+
+    <!-- Footer Credit -->
+    <footer class="site-footer">
+      <div class="footer-title">আমার দোহাজারী (Amar Dohazari)</div>
+      <div class="footer-sub">দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম • পোস্ট কোড: ৪৩৮২</div>
+      <div class="creator-pill">Created by Tazim Ullah</div>
+    </footer>
 
   </main>
 
@@ -1987,7 +2033,7 @@
     }
 
     function escapeHtml(str) {
-      return String(str).replace(/'/g, "\'").replace(/"/g, '&quot;');
+      return String(str).replace(/'/g, "\\'").replace(/"/g, '&quot;');
     }
 
     // Initial Render
