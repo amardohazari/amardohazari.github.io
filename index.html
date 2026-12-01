@@ -1022,6 +1022,52 @@
       flex-direction: column;
       gap: 12px;
     }
+    .subcat-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 8px 10px;
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 12px;
+    }
+    .subcat-tab-btn {
+      background: #ffffff;
+      color: #065f46;
+      border: 1px solid #6ee7b7;
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .subcat-tab-btn.active {
+      background: #065f46;
+      color: #ffffff;
+      border-color: #065f46;
+    }
+    .subcat-group-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(90deg, #dcfce7, #f0fdf4);
+      border-left: 4px solid #059669;
+      color: #064e3b;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    .subcat-group-count {
+      background: #059669;
+      color: #fff;
+      font-size: 11px;
+      padding: 1px 8px;
+      border-radius: 999px;
+    }
     .admin-modal-bar {
       background: #ecfdf5;
       border: 1.5px dashed #10b981;
@@ -2283,6 +2329,7 @@
     let defaultAtozSnapshot = {};
     let activeModalServiceId = null;
     let activeBloodGroupFilter = 'ALL';
+    let activeSubCategoryFilter = 'ALL';
     let savedItems = JSON.parse(localStorage.getItem('amarDohazariSaved') || '[]');
 
     function escapeHtml(str) {
@@ -2423,6 +2470,7 @@
             serviceId: d.serviceId,
             name: d.name || '',
             tag: d.tag || 'তথ্য',
+            subCategory: d.subCategory || '',
             bloodGroup: d.bloodGroup || '',
             desc: d.desc || '',
             phone: d.phone || '',
@@ -2458,6 +2506,7 @@
             serviceId: serviceId,
             name: item.name,
             tag: item.tag,
+            subCategory: item.subCategory || '',
             bloodGroup: item.bloodGroup || '',
             desc: item.desc,
             phone: item.phone || '',
@@ -2573,6 +2622,125 @@
       setTimeout(() => input.focus(), 250);
     }
 
+
+    // ==================== SUB-CATEGORY HELPERS ====================
+
+    function getServiceSubCategories(serviceId, mergedItems = null) {
+      const items = mergedItems || getMergedServiceItems(serviceId);
+      const fromCat = firestoreCategories.find(c => c.id === serviceId);
+      const list = [];
+      const seen = new Set();
+
+      const addName = (n) => {
+        const clean = String(n || '').trim();
+        if (!clean || clean === 'সাধারণ') return;
+        if (!seen.has(clean.toLowerCase())) {
+          seen.add(clean.toLowerCase());
+          list.push(clean);
+        }
+      };
+
+      if (fromCat && Array.isArray(fromCat.subCategories)) {
+        fromCat.subCategories.forEach(addName);
+      }
+
+      items.forEach(it => {
+        if (it.subCategory) addName(it.subCategory);
+      });
+
+      return list;
+    }
+
+    function setSubCategoryFilter(subName) {
+      activeSubCategoryFilter = subName;
+      if (activeModalServiceId) {
+        openServiceModal(activeModalServiceId);
+      }
+    }
+
+    async function openAdminAddSubCategoryModal(serviceId) {
+      if (!isAdmin) {
+        openAdminLoginModal();
+        return;
+      }
+      const allServices = getAllServices();
+      const service = allServices.find(s => s.id === serviceId);
+      if (!service) return;
+
+      const existingSubs = getServiceSubCategories(serviceId);
+
+      document.getElementById('modalIcon').textContent = '🗂️';
+      document.getElementById('modalTitle').textContent = `"${service.title}"-এ সাব-ক্যাটাগরি যোগ`;
+      document.getElementById('modalSubtitle').textContent = 'এক ক্যাটাগরির ভেতরে একাধিক সাব-ক্যাটাগরি তৈরি করুন';
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="saveAdminSubCategory(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <input type="hidden" id="subCatServiceId" value="${escapeHtml(service.id)}" />
+          <div class="form-group">
+            <label>নতুন সাব-ক্যাটাগরির নাম *</label>
+            <input type="text" id="newSubCatName" placeholder="যেমন: মেডিসিন / শিশু / প্যাথলজি / ফ্যামিলি ফ্ল্যাট / ব্যাচেলর" required />
+          </div>
+          ${existingSubs.length > 0 ? `
+            <div style="font-size:12.5px; color:var(--muted);">
+              <strong>বর্তমান সাব-ক্যাটাগরি:</strong> ${existingSubs.map(s => escapeHtml(s)).join(', ')}
+            </div>
+          ` : ''}
+          <button type="submit" id="subCatSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            🗂️ সাব-ক্যাটাগরি সেভ করুন
+          </button>
+        </form>
+      `;
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    async function saveAdminSubCategory(e) {
+      e.preventDefault();
+      const btn = document.getElementById('subCatSaveBtn');
+      btn.disabled = true;
+      btn.textContent = 'সেভ হচ্ছে...';
+
+      const serviceId = document.getElementById('subCatServiceId').value;
+      const newSub = document.getElementById('newSubCatName').value.trim();
+      const allServices = getAllServices();
+      const service = allServices.find(s => s.id === serviceId);
+
+      const currentSubs = getServiceSubCategories(serviceId);
+      if (!currentSubs.some(s => s.toLowerCase() === newSub.toLowerCase())) {
+        currentSubs.push(newSub);
+      }
+
+      try {
+        const existingCatDoc = firestoreCategories.find(c => c.id === serviceId);
+        const payload = {
+          subCategories: currentSubs,
+          updatedAt: serverTimestamp()
+        };
+        if (service && service.isDefaultCat) {
+          payload.replacesDefaultCatId = service.id;
+          payload.deletedDefaultCat = false;
+          payload.title = service.title;
+          payload.sub = service.sub;
+          payload.icon = service.icon;
+          payload.keywords = service.keywords || '';
+          await setDoc(doc(db, CATEGORIES_COL, service.id), payload, { merge: true });
+        } else if (existingCatDoc) {
+          await setDoc(doc(db, CATEGORIES_COL, serviceId), payload, { merge: true });
+        } else {
+          await setDoc(doc(db, CATEGORIES_COL, serviceId), payload, { merge: true });
+        }
+        activeSubCategoryFilter = newSub;
+        showToast(`✅ "${newSub}" সাব-ক্যাটাগরি যুক্ত হয়েছে!`);
+        openServiceModal(serviceId);
+      } catch (err) {
+        console.error(err);
+        showToast('❌ সাব-ক্যাটাগরি সেভ করতে সমস্যা হয়েছে');
+        btn.disabled = false;
+        btn.textContent = '🗂️ সাব-ক্যাটাগরি সেভ করুন';
+      }
+    }
+
     function setBloodGroupFilter(grp) {
       activeBloodGroupFilter = grp;
       if (activeModalServiceId === 'blood') {
@@ -2646,6 +2814,9 @@
       if (id !== 'blood') {
         activeBloodGroupFilter = 'ALL';
       }
+      if (id !== activeModalServiceId) {
+        activeSubCategoryFilter = 'ALL';
+      }
       const allServices = getAllServices();
       const service = allServices.find(s => s.id === id);
       if (!service) return;
@@ -2665,6 +2836,7 @@
           <div class="admin-modal-bar-top">🛡️ Admin: "${escapeHtml(service.title)}" বিভাগ নিয়ন্ত্রণ</div>
           <div class="admin-modal-bar-btns">
             <button class="add-btn" onclick="openAdminAddModal('${escapeHtml(service.id)}')">+ নতুন তথ্য যোগ</button>
+            ${service.id !== 'blood' ? `<button class="btn-admin-cat" onclick="openAdminAddSubCategoryModal('${escapeHtml(service.id)}')">🗂️ + সাব-ক্যাটাগরি</button>` : ''}
             <button class="btn-edit-admin" onclick="openAdminEditCategoryModal('${escapeHtml(service.id)}')">✏️ ক্যাটাগরি এডিট</button>
             <button class="btn-del-admin" onclick="deleteAdminCategory('${escapeHtml(service.id)}')">🗑️ ক্যাটাগরি ডিলিট</button>
           </div>
@@ -2728,18 +2900,83 @@
           });
         });
       } else {
-        if (items.length === 0) {
-          const emptyMsg = document.createElement('div');
-          emptyMsg.style.cssText = 'text-align:center; padding:24px 10px; color:var(--muted); font-size:13.5px;';
-          emptyMsg.textContent = isAdmin
-            ? 'এই ক্যাটাগরিতে এখনো কোনো তথ্য নেই। উপরের "+ নতুন তথ্য যোগ" বাটনে চাপুন।'
-            : 'এই বিভাগে এখনো কোনো তথ্য যুক্ত করা হয়নি।';
-          body.appendChild(emptyMsg);
-        }
+        const subCats = getServiceSubCategories(id, items);
+        if (subCats.length > 0) {
+          const subBar = document.createElement('div');
+          subBar.className = 'subcat-filter-bar';
 
-        items.forEach(item => {
-          body.appendChild(buildListingCardElement(service, item, false));
-        });
+          const allSubBtn = document.createElement('button');
+          allSubBtn.type = 'button';
+          allSubBtn.className = `subcat-tab-btn ${activeSubCategoryFilter === 'ALL' ? 'active' : ''}`;
+          allSubBtn.textContent = `সব (${toBanglaNum(items.length)})`;
+          allSubBtn.onclick = () => setSubCategoryFilter('ALL');
+          subBar.appendChild(allSubBtn);
+
+          const groupedBySub = {};
+          items.forEach(it => {
+            const keySub = (it.subCategory && it.subCategory.trim()) ? it.subCategory.trim() : 'সাধারণ';
+            if (!groupedBySub[keySub]) groupedBySub[keySub] = [];
+            groupedBySub[keySub].push(it);
+          });
+
+          const orderedSubKeys = [
+            ...subCats,
+            ...Object.keys(groupedBySub).filter(k => k !== 'সাধারণ' && !subCats.some(s => s.toLowerCase() === k.toLowerCase())),
+            ...(groupedBySub['সাধারণ'] ? ['সাধারণ'] : [])
+          ];
+
+          orderedSubKeys.forEach(sk => {
+            const cnt = (groupedBySub[sk] || []).length;
+            const sBtn = document.createElement('button');
+            sBtn.type = 'button';
+            sBtn.className = `subcat-tab-btn ${activeSubCategoryFilter === sk ? 'active' : ''}`;
+            sBtn.textContent = `${sk} (${toBanglaNum(cnt)})`;
+            sBtn.onclick = () => setSubCategoryFilter(sk);
+            subBar.appendChild(sBtn);
+          });
+
+          body.appendChild(subBar);
+
+          const keysToRender = activeSubCategoryFilter === 'ALL'
+            ? orderedSubKeys
+            : orderedSubKeys.filter(k => k === activeSubCategoryFilter);
+
+          keysToRender.forEach(sk => {
+            const groupItems = groupedBySub[sk] || [];
+            if (groupItems.length === 0 && !isAdmin) return;
+            const headDiv = document.createElement('div');
+            headDiv.className = 'subcat-group-heading';
+            headDiv.innerHTML = `
+              <span>🗂️ ${escapeHtml(sk)}</span>
+              <span class="subcat-group-count">${toBanglaNum(groupItems.length)}টি</span>
+            `;
+            body.appendChild(headDiv);
+
+            if (groupItems.length === 0 && isAdmin) {
+              const emptySub = document.createElement('div');
+              emptySub.style.cssText = 'text-align:center; padding:12px; color:var(--muted); font-size:13px;';
+              emptySub.textContent = 'এই সাব-ক্যাটাগরিতে এখনো কোনো তথ্য নেই।';
+              body.appendChild(emptySub);
+            } else {
+              groupItems.forEach(item => {
+                body.appendChild(buildListingCardElement(service, item, false));
+              });
+            }
+          });
+        } else {
+          if (items.length === 0) {
+            const emptyMsg = document.createElement('div');
+            emptyMsg.style.cssText = 'text-align:center; padding:24px 10px; color:var(--muted); font-size:13.5px;';
+            emptyMsg.textContent = isAdmin
+              ? 'এই ক্যাটাগরিতে এখনো কোনো তথ্য নেই। উপরের "+ নতুন তথ্য যোগ" বাটনে চাপুন।'
+              : 'এই বিভাগে এখনো কোনো তথ্য যুক্ত করা হয়নি।';
+            body.appendChild(emptyMsg);
+          }
+
+          items.forEach(item => {
+            body.appendChild(buildListingCardElement(service, item, false));
+          });
+        }
       }
 
       if (!isAdmin) {
@@ -3150,6 +3387,14 @@
             <select id="admServiceId" required>${options}</select>
           </div>
           <div class="form-group">
+            <div class="form-label-row">
+              <label>সাব-ক্যাটাগরি (ঐচ্ছিক — এক ক্যাটাগরির ভেতরে আলাদা ভাগ)</label>
+              <button type="button" class="link-mini-btn" onclick="openAdminAddSubCategoryModal(document.getElementById('admServiceId').value)">+ নতুন সাব-ক্যাটাগরি</button>
+            </div>
+            <input type="text" id="admSubCategory" list="admSubCatSuggestions" placeholder="যেমন: মেডিসিন / শিশু / ফ্যামিলি ফ্ল্যাট / ব্যাচেলর" />
+            <datalist id="admSubCatSuggestions"></datalist>
+          </div>
+          <div class="form-group">
             <label>প্রতিষ্ঠান / ডাক্তার / রক্তদাতার নাম *</label>
             <input type="text" id="admName" placeholder="যেমন: ডাঃ মোঃ আব্দুল করিম (মেডিসিন বিশেষজ্ঞ)" required />
           </div>
@@ -3175,6 +3420,20 @@
         </form>
       `;
 
+      const selEl = document.getElementById('admServiceId');
+      const subInputEl = document.getElementById('admSubCategory');
+      const dlEl = document.getElementById('admSubCatSuggestions');
+      const refreshSubSuggestions = () => {
+        const sid = selEl.value;
+        const subs = getServiceSubCategories(sid);
+        dlEl.innerHTML = subs.map(s => `<option value="${escapeHtml(s)}"></option>`).join('');
+        if (activeSubCategoryFilter !== 'ALL' && !subInputEl.value) {
+          subInputEl.value = activeSubCategoryFilter;
+        }
+      };
+      selEl.addEventListener('change', refreshSubSuggestions);
+      refreshSubSuggestions();
+
       document.getElementById('modalBackdrop').classList.add('open');
     }
 
@@ -3185,6 +3444,7 @@
       btn.textContent = 'সেভ হচ্ছে...';
 
       const serviceId = document.getElementById('admServiceId').value;
+      const subCategory = (document.getElementById('admSubCategory') ? document.getElementById('admSubCategory').value.trim() : '');
       const name = document.getElementById('admName').value.trim();
       const tag = document.getElementById('admTag').value.trim();
       const phone = document.getElementById('admPhone').value.trim();
@@ -3194,6 +3454,7 @@
       try {
         await addDoc(collection(db, LISTINGS_COL), {
           serviceId,
+          subCategory,
           name,
           tag,
           phone,
@@ -3226,6 +3487,10 @@
           <input type="hidden" id="editDefaultId" value="${escapeHtml(item.defaultId || '')}" />
           <input type="hidden" id="editServiceId" value="${escapeHtml(item.serviceId)}" />
 
+          <div class="form-group">
+            <label>সাব-ক্যাটাগরি (ঐচ্ছিক)</label>
+            <input type="text" id="editSubCategory" value="${escapeHtml(item.subCategory || '')}" placeholder="যেমন: মেডিসিন / শিশু / ফ্যামিলি ফ্ল্যাট" />
+          </div>
           <div class="form-group">
             <label>প্রতিষ্ঠান / ডাক্তার / ব্যক্তির নাম *</label>
             <input type="text" id="editName" value="${escapeHtml(item.name)}" required />
@@ -3268,6 +3533,7 @@
 
       const payload = {
         serviceId,
+        subCategory: document.getElementById('editSubCategory') ? document.getElementById('editSubCategory').value.trim() : '',
         name: document.getElementById('editName').value.trim(),
         tag: document.getElementById('editTag').value.trim(),
         phone: document.getElementById('editPhone').value.trim(),
@@ -3692,6 +3958,9 @@
     window.adminLogout = adminLogout;
     window.setEmojiInput = setEmojiInput;
     window.openAdminAddCategoryModal = openAdminAddCategoryModal;
+    window.openAdminAddSubCategoryModal = openAdminAddSubCategoryModal;
+    window.saveAdminSubCategory = saveAdminSubCategory;
+    window.setSubCategoryFilter = setSubCategoryFilter;
     window.saveAdminNewCategory = saveAdminNewCategory;
     window.openAdminEditCategoryModal = openAdminEditCategoryModal;
     window.saveAdminEditedCategory = saveAdminEditedCategory;
