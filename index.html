@@ -1,1253 +1,1799 @@
 <!DOCTYPE html>
-<html lang="bn" class="scroll-smooth">
+<html lang="bn">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>আমার দোহাজারী (Amar Dohazari) — দোহাজারীর A to Z পূর্ণাঙ্গ তথ্যভান্ডার</title>
-    <meta name="description" content="আমার দোহাজারী (Amar Dohazari) — দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রামের ইতিহাস, ৯টি ওয়ার্ড, সেইফ হেলথ ডায়াগনস্টিক সেন্টার, হাসপাতাল, ডাক্তার, রক্তদাতা, রেলস্টেশন, শঙ্খ সেতু, সবজি আড়ত, স্কুল-কলেজ, ব্যাংক ও জরুরি হটলাইনের A to Z তথ্যভান্ডার।">
-    <meta name="keywords" content="আমার দোহাজারী, Amar Dohazari, দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম, Safe Health Diagnostic Centre, শঙ্খ নদী, দোহাজারী রেলস্টেশন, ৪৩৮২, দোহাজারী ডাক্তার, দোহাজারী হাসপাতাল">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>আমার দোহাজারী (Amar Dohazari) — দোহাজারীর A to Z ডিজিটাল তথ্যভাণ্ডার</title>
+  <meta name="description" content="আমার দোহাজারী (Amar Dohazari) — দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম (পোস্ট কোড: ৪৩৮২)-এর সম্পূর্ণ ডিজিটাল তথ্যভাণ্ডার। সেইফ হেলথ ডায়াগনস্টিক সেন্টার, বিশেষজ্ঞ ডাক্তার, অ্যাম্বুলেন্স, রক্তদাতা, রেলওয়ে সময়সূচী, বিদ্যুৎ অফিস, ব্যাংক, কুরিয়ার, বাসা ভাড়া ও জরুরি সেবা এক ক্লিকে।" />
+  <meta name="keywords" content="আমার দোহাজারী, Amar Dohazari, Dohazari, দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম, ৪৩৮২, Safe Health Diagnostic Centre, সেইফ হেলথ ডায়াগনস্টিক সেন্টার, দোহাজারী ডাক্তার, দোহাজারী হাসপাতাল, দোহাজারী রেলওয়ে স্টেশন, দোহাজারী রক্তদাতা" />
+  <meta name="author" content="Amar Dohazari Community Portal" />
+  <meta name="theme-color" content="#064e3b" />
+  <link rel="canonical" href="https://amardohazari.github.io/" />
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://amardohazari.github.io/" />
+  <meta property="og:title" content="আমার দোহাজারী — দোহাজারীর A to Z পূর্ণাঙ্গ তথ্যভাণ্ডার" />
+  <meta property="og:description" content="হাসপাতাল, সেইফ হেলথ ডায়াগনস্টিক, ডাক্তার, অ্যাম্বুলেন্স, রক্তদাতা, ট্রেন সময়সূচী, বিদ্যুৎ অফিস, কুরিয়ার ও ২৫+ স্থানীয় সেবা এক জায়গায়।" />
 
-    <!-- Google Fonts: Hind Siliguri & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Structured Data for Google SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "আমার দোহাজারী (Amar Dohazari)",
+    "url": "https://amardohazari.github.io/",
+    "description": "দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম-এর পূর্ণাঙ্গ ডিজিটাল সেবা ও তথ্য পোর্টাল।",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://amardohazari.github.io/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['"Hind Siliguri"', '"Inter"', 'sans-serif'],
-                        en: ['"Inter"', '"Hind Siliguri"', 'sans-serif']
-                    },
-                    colors: {
-                        civic: {
-                            teal: '#0F766E',
-                            emerald: '#059669',
-                            dark: '#064E3B',
-                            amber: '#D97706'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+  <style>
+    :root {
+      --primary: #065f46;
+      --primary-dark: #064e3b;
+      --primary-light: #10b981;
+      --primary-soft: #ecfdf5;
+      --accent: #facc15;
+      --accent-hover: #eab308;
+      --accent-text: #1e293b;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --danger: #dc2626;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 8px 24px rgba(6, 78, 59, 0.12);
+      --radius: 16px;
+    }
 
-    <style>
-        body {
-            font-family: 'Hind Siliguri', 'Inter', sans-serif;
-            background-color: #f8fafc;
-            color: #0f172a;
-            padding-bottom: 72px; /* Space for mobile bottom nav */
-        }
-        @media (min-width: 1024px) {
-            body { padding-bottom: 0; }
-        }
-        .font-en { font-family: 'Inter', 'Hind Siliguri', sans-serif; }
-        .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
-        .custom-scroll::-webkit-scrollbar-track { background: #f1f5f9; border-radius: 8px; }
-        .custom-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 8px; }
-        .no-scrollbar::-webkit-scrollbar { display: none; }
-        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-        @keyframes fadeSlide {
-            from { opacity: 0; transform: translateY(8px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .animate-fade-slide { animation: fadeSlide 0.22s ease-out forwards; }
-    </style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: 84px;
+    }
+
+    /* Emergency Top Ticker */
+    .emergency-bar {
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 12.5px;
+      padding: 6px 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      white-space: nowrap;
+      scrollbar-width: none;
+    }
+    .emergency-bar::-webkit-scrollbar { display: none; }
+    .emergency-label {
+      color: #fbbf24;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .hotline-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 12px;
+      color: #fff;
+      flex-shrink: 0;
+      transition: transform 0.15s;
+    }
+    .hotline-pill:active { transform: scale(0.96); }
+    .pill-red { background: #dc2626; }
+    .pill-green { background: #059669; }
+    .pill-purple { background: #7c3aed; }
+    .pill-blue { background: #0284c7; }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      box-shadow: 0 4px 10px rgba(6, 95, 70, 0.25);
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.15;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      position: relative;
+      font-size: 16px;
+    }
+    .badge-count {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      min-width: 17px;
+      height: 17px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      padding: 0 4px;
+    }
+    .add-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 11px;
+      padding: 8px 13px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(160deg, #064e3b 0%, #065f46 55%, #047857 100%);
+      color: #fff;
+      padding: 24px 16px 28px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(250, 204, 21, 0.14), transparent 55%);
+      pointer-events: none;
+    }
+    .location-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #fef08a;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-size: clamp(24px, 5vw, 34px);
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+    .hero h1 span {
+      color: #fde047;
+    }
+    .hero p {
+      font-size: 14px;
+      color: #d1fae5;
+      max-width: 650px;
+      margin: 0 auto 18px;
+    }
+
+    /* Search Box */
+    .search-wrap {
+      max-width: 620px;
+      margin: 0 auto 14px;
+      background: #fff;
+      border-radius: 999px;
+      padding: 5px 6px 5px 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    }
+    .search-wrap input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--text);
+      background: transparent;
+      min-width: 0;
+    }
+    .clear-search {
+      background: none;
+      border: none;
+      color: #94a3b8;
+      font-size: 16px;
+      cursor: pointer;
+      display: none;
+      padding: 2px 6px;
+    }
+    .search-submit {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 9px 18px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Quick Tags */
+    .quick-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      max-width: 660px;
+      margin: 0 auto;
+    }
+    .q-tag {
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #fff;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .q-tag:hover, .q-tag.active {
+      background: var(--accent);
+      color: var(--accent-text);
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 18px 14px;
+    }
+
+    /* Featured Safe Health Banner */
+    .featured-banner {
+      background: linear-gradient(135deg, #ffffff 0%, #ecfdf5 100%);
+      border: 1.5px solid #6ee7b7;
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+    .featured-badge {
+      display: inline-block;
+      background: #059669;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 4px;
+    }
+    .featured-banner h2 {
+      font-size: 16.5px;
+      color: var(--primary-dark);
+      line-height: 1.3;
+    }
+    .featured-banner p {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .featured-cta {
+      background: var(--accent);
+      color: var(--accent-text);
+      font-weight: 700;
+      font-size: 12.5px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Section Header */
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .section-head h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .count-pill {
+      background: #d1fae5;
+      color: var(--primary-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    /* 25 Services Grid — Styled like the reference cards with modern polish */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    @media (min-width: 640px) {
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+    }
+    @media (min-width: 960px) {
+      .services-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 16px;
+      }
+    }
+
+    .service-card {
+      background: linear-gradient(180deg, #047857 0%, #065f46 100%);
+      border: 2px solid #10b981;
+      border-radius: 16px;
+      padding: 14px 10px 12px;
+      text-align: center;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 6px 16px rgba(6, 78, 59, 0.16);
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 34px;
+      height: 34px;
+      background: linear-gradient(225deg, #facc15 45%, transparent 46%);
+      opacity: 0.9;
+    }
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(6, 78, 59, 0.24);
+      border-color: #fde047;
+    }
+    .service-card:active {
+      transform: scale(0.97);
+    }
+    .service-icon-box {
+      width: 66px;
+      height: 66px;
+      background: #ffffff;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      font-size: 32px;
+    }
+    .service-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 3px;
+      line-height: 1.25;
+    }
+    .service-sub {
+      font-size: 11.5px;
+      color: #a7f3d0;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .click-here-btn {
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 5px 16px;
+      border-radius: 8px;
+      border: none;
+      width: 88%;
+      max-width: 140px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+      transition: background 0.15s;
+    }
+    .service-card:hover .click-here-btn {
+      background: #fef08a;
+    }
+
+    /* Empty Search State */
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 40px 16px;
+      background: #fff;
+      border-radius: var(--radius);
+      border: 1px dashed #cbd5e1;
+      margin-top: 10px;
+    }
+
+    /* Info Strip */
+    .info-card {
+      background: #fff;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 16px;
+      margin-top: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+    .info-card h3 {
+      font-size: 16.5px;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    @media (min-width: 640px) {
+      .info-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .stat-box {
+      background: var(--primary-soft);
+      border: 1px solid #a7f3d0;
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+    }
+    .stat-num {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+    .stat-lbl {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Modal / Drawer */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(4px);
+      z-index: 60;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    @media (min-width: 640px) {
+      .modal-backdrop {
+        align-items: center;
+        padding: 20px;
+      }
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-sheet {
+      background: #fff;
+      width: 100%;
+      max-width: 640px;
+      max-height: 88vh;
+      border-radius: 22px 22px 0 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 -10px 35px rgba(0, 0, 0, 0.25);
+      animation: slideUp 0.22s ease-out;
+    }
+    @media (min-width: 640px) {
+      .modal-sheet {
+        border-radius: 20px;
+      }
+    }
+    @keyframes slideUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .modal-header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .modal-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .modal-icon {
+      width: 44px;
+      height: 44px;
+      background: #fff;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+    .modal-header h3 {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+    .modal-header p {
+      font-size: 12.5px;
+      color: #a7f3d0;
+    }
+    .close-modal {
+      background: rgba(255, 255, 255, 0.16);
+      border: none;
+      color: #fff;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      font-size: 18px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .modal-body {
+      padding: 16px 18px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .listing-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 14px;
+      background: #f8fafc;
+    }
+    .listing-item.highlight {
+      background: #ecfdf5;
+      border-color: #6ee7b7;
+    }
+    .listing-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .listing-name {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .listing-tag {
+      background: #d1fae5;
+      color: var(--primary-dark);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .listing-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .listing-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn-call {
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 9px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn-copy, .btn-save {
+      background: #fff;
+      color: var(--text);
+      border: 1px solid #cbd5e1;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .btn-save.saved {
+      background: #fef9c3;
+      border-color: #facc15;
+      color: #854d0e;
+    }
+
+    /* Form inside Modal */
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .form-group label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--primary);
+    }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      padding: 6px 4px 8px;
+      z-index: 45;
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.06);
+    }
+    .b-nav-item {
+      background: none;
+      border: none;
+      font-family: inherit;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .b-nav-item.active {
+      color: var(--primary);
+    }
+    .b-nav-center {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      margin-top: -18px;
+      box-shadow: 0 6px 14px rgba(6, 95, 70, 0.32);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 84px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0f172a;
+      color: #fff;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 90;
+      display: none;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+  </style>
 </head>
-<body class="antialiased selection:bg-emerald-600 selection:text-white">
+<body>
 
-    <!-- TOP OFFICIAL EMERGENCY BAR -->
-    <div class="bg-slate-900 text-slate-100 text-xs border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-2">
-            <div class="flex items-center gap-2 shrink-0 text-amber-400 font-semibold">
-                <span class="w-2 h-2 rounded-full bg-rose-500 animate-ping"></span>
-                <span class="hidden sm:inline">জাতীয় জরুরি হটলাইন:</span>
-                <span class="sm:hidden">জরুরি:</span>
-            </div>
-            <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar">
-                <a href="tel:999" class="px-2.5 py-1 rounded-lg bg-rose-600 hover:bg-rose-500 text-white font-bold shrink-0 transition"><i class="fa-solid fa-phone mr-1"></i>৯৯৯ (জরুরি)</a>
-                <a href="tel:16263" class="px-2.5 py-1 rounded-lg bg-emerald-700 hover:bg-emerald-600 text-white font-semibold shrink-0 transition">১৬২৬৩ (স্বাস্থ্য)</a>
-                <a href="tel:109" class="px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-slate-100 font-semibold shrink-0 transition">১০৯ (নারী ও শিশু)</a>
-                <a href="tel:16121" class="px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-slate-100 font-semibold shrink-0 transition">১৬১২১ (ভোক্তা)</a>
-                <a href="tel:106" class="px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-slate-100 font-semibold shrink-0 transition">১০৬ (দুদক)</a>
-            </div>
-        </div>
+  <!-- Emergency Hotline Bar -->
+  <div class="emergency-bar">
+    <span class="emergency-label">জরুরি:</span>
+    <a href="tel:999" class="hotline-pill pill-red">📞 ৯৯৯ (জরুরি সেবা)</a>
+    <a href="tel:16263" class="hotline-pill pill-green">🏥 ১৬২৬৩ (স্বাস্থ্য বাতায়ন)</a>
+    <a href="tel:109" class="hotline-pill pill-purple">🛡️ ১০৯ (নারী ও শিশু)</a>
+    <a href="tel:16999" class="hotline-pill pill-blue">⚡ ১৬৯৯৯ (বিদ্যুৎ অভিযোগ)</a>
+    <a href="tel:16163" class="hotline-pill pill-red">🚒 ১৬১৬৩ (ফায়ার সার্ভিস)</a>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <a href="#" class="brand" onclick="resetAll(); return false;">
+      <div class="brand-icon">📍</div>
+      <div>
+        <div class="brand-title">আমার দোহাজারী</div>
+        <div class="brand-sub">Amar Dohazari • A to Z পোর্টাল</div>
+      </div>
+    </a>
+    <div class="nav-actions">
+      <button class="icon-btn" onclick="focusSearch()" title="সার্চ করুন">🔍</button>
+      <button class="icon-btn" onclick="openSavedModal()" title="সংরক্ষিত তথ্য">
+        🔖
+        <span class="badge-count" id="savedCount">0</span>
+      </button>
+      <button class="add-btn" onclick="openSubmitModal()">+ যুক্ত</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="location-chip">📍 দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম • পোস্ট কোড: ৪৩৮২</div>
+    <h1>আমার দোহাজারী — <span>দোহাজারীর A to Z</span> পূর্ণাঙ্গ তথ্যভাণ্ডার</h1>
+    <p>হাসপাতাল, সেইফ হেলথ ডায়াগনস্টিক, ডাক্তার, অ্যাম্বুলেন্স, রক্তদাতা, ট্রেন সময়সূচী, বিদ্যুৎ অফিস, কুরিয়ার, বাসা ভাড়া ও ২৫+ জরুরি সেবা—সবকিছু এক ক্লিকে।</p>
+
+    <div class="search-wrap">
+      <span>🔍</span>
+      <input type="text" id="searchInput" placeholder="যেকোনো সার্ভিস খুঁজুন: Safe Health, ডাক্তার, রক্তদাতা, ট্রেন..." oninput="filterServices()" />
+      <button class="clear-search" id="clearSearchBtn" onclick="clearSearch()">✕</button>
+      <button class="search-submit" onclick="filterServices()">খুঁজুন</button>
     </div>
 
-    <!-- STICKY TOP HEADER -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16 sm:h-18">
-                <!-- Brand -->
-                <a href="#top" class="flex items-center gap-2.5 group">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-700 to-emerald-600 text-white flex items-center justify-center shadow-md group-hover:scale-105 transition">
-                        <i class="fa-solid fa-location-dot text-lg"></i>
-                    </div>
-                    <div>
-                        <span class="block text-base sm:text-lg font-bold text-slate-900 leading-tight">আমার <span class="text-emerald-600">দোহাজারী</span></span>
-                        <span class="block text-[11px] text-slate-500 font-en font-medium">Amar Dohazari • A to Z পোর্টাল</span>
-                    </div>
-                </a>
+    <div class="quick-tags" id="quickTags">
+      <button class="q-tag active" onclick="quickFilter('all', this)">সব সার্ভিস (২৫)</button>
+      <button class="q-tag" onclick="quickFilter('হাসপাতাল', this)">Safe Health</button>
+      <button class="q-tag" onclick="quickFilter('ডাক্তার', this)">ডাক্তার</button>
+      <button class="q-tag" onclick="quickFilter('রক্তদাতা', this)">রক্তদাতা</button>
+      <button class="q-tag" onclick="quickFilter('অ্যাম্বুলেন্স', this)">অ্যাম্বুলেন্স</button>
+      <button class="q-tag" onclick="quickFilter('রেলওয়ে', this)">ট্রেন সময়সূচী</button>
+      <button class="q-tag" onclick="quickFilter('বিদ্যুৎ', this)">বিদ্যুৎ অফিস</button>
+      <button class="q-tag" onclick="quickFilter('কুরিয়ার', this)">কুরিয়ার</button>
+      <button class="q-tag" onclick="quickFilter('বাসা ভাড়া', this)">বাসা ভাড়া</button>
+    </div>
+  </section>
 
-                <!-- Desktop Navigation -->
-                <nav class="hidden xl:flex items-center gap-5 text-sm font-semibold text-slate-700">
-                    <a href="#overview-section" class="hover:text-emerald-600 transition">পরিচিতি ও ওয়ার্ড</a>
-                    <a href="#medical-section" class="hover:text-emerald-600 transition">মেডিকেল হাব</a>
-                    <a href="#transport-section" class="hover:text-emerald-600 transition">যাতায়াত</a>
-                    <a href="#economy-section" class="hover:text-emerald-600 transition">বাজার ও কৃষি</a>
-                    <a href="#education-section" class="hover:text-emerald-600 transition">শিক্ষা</a>
-                    <a href="#tourism-section" class="hover:text-emerald-600 transition">দর্শনীয় স্থান</a>
-                    <a href="#finance-section" class="hover:text-emerald-600 transition">ব্যাংক ও ডাকঘর</a>
-                    <a href="#emergency-section" class="hover:text-emerald-600 transition">পৌরসভা ও জরুরি</a>
-                </nav>
+  <!-- Main Content -->
+  <main class="container">
 
-                <!-- Header Actions -->
-                <div class="flex items-center gap-2">
-                    <button onclick="scrollToSearch()" class="p-2.5 rounded-xl bg-slate-100 hover:bg-emerald-50 text-slate-600 hover:text-emerald-700 transition" title="সার্চ করুন">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </button>
-                    <button onclick="openSavedDrawer()" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-emerald-50 text-slate-700 hover:text-emerald-700 text-xs sm:text-sm font-semibold transition border border-slate-200/80">
-                        <i class="fa-solid fa-bookmark text-emerald-600"></i>
-                        <span class="hidden sm:inline">সংরক্ষিত</span>
-                        <span id="savedCountBadge" class="min-w-[18px] h-[18px] px-1 rounded-full bg-emerald-600 text-white text-[10px] font-bold font-en flex items-center justify-center">0</span>
-                    </button>
-                    <button onclick="openAddModal()" class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-sm transition">
-                        <i class="fa-solid fa-plus"></i>
-                        <span class="hidden sm:inline">তথ্য যুক্ত করুন</span>
-                        <span class="sm:hidden">যুক্ত</span>
-                    </button>
-                </div>
-            </div>
+    <!-- Featured Diagnostic Banner -->
+    <div class="featured-banner" onclick="openServiceModal('hospital')">
+      <div>
+        <span class="featured-badge">⭐ প্রধান স্বাস্থ্যসেবা কেন্দ্র</span>
+        <h2>সেইফ হেলথ ডায়াগনস্টিক সেন্টার (Safe Health Diagnostic Centre)</h2>
+        <p>আধুনিক প্যাথলজি, রক্ত পরীক্ষা (CBC, ডায়াবেটিস, হরমোন), ডিজিটাল রিপোর্ট ও বিশেষজ্ঞ ডাক্তার চেম্বার • দোহাজারী</p>
+      </div>
+      <div class="featured-cta">বিস্তারিত দেখুন →</div>
+    </div>
+
+    <!-- Section Title -->
+    <div class="section-head">
+      <h2>🗂️ দোহাজারীর সকল সেবাসমূহ</h2>
+      <span class="count-pill" id="visibleCount">২৫টি সেবা</span>
+    </div>
+
+    <!-- 25 Services Grid -->
+    <div class="services-grid" id="servicesGrid"></div>
+
+    <!-- Empty State -->
+    <div class="empty-state" id="emptyState">
+      <div style="font-size: 36px; margin-bottom: 8px;">🔎</div>
+      <h3>দুঃখিত, কোনো সেবা খুঁজে পাওয়া যায়নি</h3>
+      <p style="font-size: 13.5px; color: var(--muted); margin: 6px 0 14px;">অন্য কোনো শব্দ দিয়ে সার্চ করুন অথবা নিচের বাটনে ক্লিক করে সব সার্ভিস দেখুন।</p>
+      <button class="add-btn" onclick="resetAll()">সব সার্ভিস দেখুন</button>
+    </div>
+
+    <!-- Dohazari Quick Overview -->
+    <section class="info-card">
+      <h3>🏛️ এক নজরে দোহাজারী পৌরসভা</h3>
+      <p style="font-size: 13.5px; color: var(--muted);">দক্ষিণ চট্টগ্রামের অন্যতম গুরুত্বপূর্ণ বাণিজ্যিক, কৃষি ও যোগাযোগ কেন্দ্র দোহাজারী। শঙ্খ নদীর তীরঘেঁষে গড়ে ওঠা এই পৌরসভা চট্টগ্রাম-কক্সবাজার মহাসড়ক ও রেলপথের প্রাণকেন্দ্র হিসেবে পরিচিত।</p>
+      <div class="info-grid">
+        <div class="stat-box">
+          <div class="stat-num">৯টি</div>
+          <div class="stat-lbl">পৌরসভা ওয়ার্ড</div>
         </div>
-    </header>
-
-    <!-- HERO SECTION WITH GLOBAL INSTANT LIVE SEARCH -->
-    <section id="top" class="relative bg-gradient-to-br from-teal-900 via-emerald-900 to-slate-900 text-white pt-9 pb-14 sm:pt-12 sm:pb-16 overflow-visible">
-        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#34d399 1px, transparent 1px); background-size: 24px 24px;"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="max-w-4xl mx-auto text-center">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-emerald-200 text-xs sm:text-sm font-medium mb-3">
-                    <i class="fa-solid fa-map-pin text-amber-400"></i>
-                    দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম • পোস্ট কোড: ৪৩৮২
-                </div>
-
-                <h1 class="text-2xl sm:text-4xl lg:text-5xl font-bold leading-snug mb-3">
-                    আমার দোহাজারী — <span class="text-emerald-300">দোহাজারীর A to Z</span> পূর্ণাঙ্গ তথ্যভান্ডার
-                </h1>
-                <p class="text-slate-200 text-sm sm:text-base max-w-2xl mx-auto mb-6">
-                    ইতিহাস, ৯টি ওয়ার্ড, সেইফ হেলথ ডায়াগনস্টিক ও মেডিকেল হাব, রেলস্টেশন ও শঙ্খ সেতু, সবজি আড়ত, শিক্ষাপ্রতিষ্ঠান, ব্যাংক এবং জরুরি হটলাইন—সবকিছু এক ক্লিকে।
-                </p>
-
-                <!-- GLOBAL LIVE SEARCH BAR -->
-                <div class="relative max-w-3xl mx-auto text-left" id="globalSearchWrapper">
-                    <div class="flex items-center bg-white rounded-2xl shadow-2xl p-1.5 sm:p-2 border-2 border-emerald-400/50 focus-within:border-emerald-300 transition">
-                        <div class="pl-3 pr-2 text-emerald-600 text-lg">
-                            <i class="fa-solid fa-magnifying-glass"></i>
-                        </div>
-                        <input
-                            type="text"
-                            id="globalSearchInput"
-                            autocomplete="off"
-                            placeholder="যেকোনো কিছু সার্চ করুন: Safe Health, CBC, শঙ্খ নদী, রেলস্টেশন, ৪৩৮২, ওয়ার্ড, ডাক্তার, ৯৯৯..."
-                            class="w-full py-2.5 px-1.5 text-slate-800 placeholder-slate-400 text-sm sm:text-base focus:outline-none bg-transparent"
-                        >
-                        <button id="clearGlobalBtn" class="hidden px-2.5 py-2 text-slate-400 hover:text-slate-600" aria-label="Clear">
-                            <i class="fa-solid fa-xmark text-lg"></i>
-                        </button>
-                        <button onclick="triggerGlobalSearch()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 sm:px-6 py-2.5 rounded-xl text-sm transition shrink-0 shadow">
-                            খুঁজুন
-                        </button>
-                    </div>
-
-                    <!-- Real-time Categorized Search Dropdown -->
-                    <div id="globalSearchDropdown" class="hidden absolute left-0 right-0 mt-2 bg-white rounded-2xl shadow-2xl border border-slate-200 text-slate-800 z-50 max-h-[420px] overflow-y-auto custom-scroll"></div>
-                </div>
-
-                <!-- Quick Search Chips -->
-                <div class="mt-4 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 text-xs">
-                    <span class="text-emerald-200/80">দ্রুত খুঁজুন:</span>
-                    <button onclick="quickSearch('Safe Health')" class="px-2.5 py-1 rounded-full bg-amber-500/20 hover:bg-amber-500 border border-amber-400/40 text-amber-200 hover:text-white transition">Safe Health</button>
-                    <button onclick="quickSearch('শঙ্খ নদী')" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-emerald-600 border border-white/15 text-white transition">শঙ্খ নদী</button>
-                    <button onclick="quickSearch('রেলস্টেশন')" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-emerald-600 border border-white/15 text-white transition">রেলস্টেশন</button>
-                    <button onclick="quickSearch('পৌরসভা')" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-emerald-600 border border-white/15 text-white transition">পৌরসভা</button>
-                    <button onclick="quickSearch('সবজি')" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-emerald-600 border border-white/15 text-white transition">সবজি আড়ত</button>
-                    <button onclick="quickSearch('O+')" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-emerald-600 border border-white/15 text-white transition">রক্তদাতা</button>
-                    <button onclick="quickSearch('৪৩৮২')" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-emerald-600 border border-white/15 text-white transition">পোস্ট কোড ৪৩৮২</button>
-                </div>
-            </div>
-
-            <!-- 9 A-TO-Z QUICK JUMP CARDS -->
-            <div class="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-2 mt-8">
-                <a href="#overview-section" class="bg-white/10 hover:bg-white/20 border border-white/15 rounded-2xl p-2.5 text-center transition">
-                    <i class="fa-solid fa-landmark text-amber-300 text-base mb-1 block"></i>
-                    <span class="text-[11px] font-semibold block leading-tight">পরিচিতি ও ওয়ার্ড</span>
-                </a>
-                <a href="#medical-section" class="bg-white/10 hover:bg-white/20 border border-white/15 rounded-2xl p-2.5 text-center transition">
-                    <i class="fa-solid fa-hospital text-emerald-300 text-base mb-1 block"></i>
-                    <span class="text-[11px] font-semibold block leading-tight">মেডিকেল হাব</span>
-                </a>
-                <a href="#transport-section" class="bg-white/10 hover:bg-white/20 border border-white/15 rounded-2xl p-2.5 text-center transition">
-                    <i class="fa-solid fa-train text-sky-300 text-base mb-1 block"></i>
-                    <span class="text-[11px] font-semibold block leading-tight">যাতায়াত ও ব্রিজ</span>
-                </a>
-                <a href="#economy-section" class="bg-white/10 hover:bg-white/20 border border-white/15 rounded-2xl p-2.5 text-center transition">
-                    <i class="fa-solid fa-seedling text-lime-300 text-base mb-1 block"></i>
-                    <span class="text-[11px] font-semibold block leading-tight">কৃষি ও বাজার</span>
-                </a>
-                <a href="#education-section" class="bg-white/10 hover:bg-white/20 border border-white/15 rounded-2xl p-2.5 text-center transition">
-                    <i class="fa-solid fa-graduation-cap text-indigo-300 text-base mb-1 block"></i>
-                    <span class="text-[11px] font-semibold block leading-tight">শিক্ষাপ্রতিষ্ঠান</span>
-                </a>
-                <a href="#tourism-section" class="bg-white/10 hover:bg-white/20 border border-white/15 rounded-2xl p-2.5 text-center transition">
-                    <i class="fa-solid fa-camera text-pink-300 text-base mb-1 block"></i>
-                    <span class="text-[11px] font-semibold block leading-tight">দর্শনীয় স্থান</span>
-                </a>
-                <a href="#finance-section" class="bg-white/10 hover:bg-white/20 border border-white/15 rounded-2xl p-2.5 text-center transition">
-                    <i class="fa-solid fa-building-columns text-cyan-300 text-base mb-1 block"></i>
-                    <span class="text-[11px] font-semibold block leading-tight">ব্যাংক ও ডাকঘর</span>
-                </a>
-                <a href="#emergency-section" class="bg-white/10 hover:bg-white/20 border border-white/15 rounded-2xl p-2.5 text-center transition">
-                    <i class="fa-solid fa-shield-halved text-rose-300 text-base mb-1 block"></i>
-                    <span class="text-[11px] font-semibold block leading-tight">পৌরসভা ও জরুরি</span>
-                </a>
-                <a href="#community-section" class="bg-white/10 hover:bg-white/20 border border-white/15 rounded-2xl p-2.5 text-center transition">
-                    <i class="fa-solid fa-people-group text-purple-300 text-base mb-1 block"></i>
-                    <span class="text-[11px] font-semibold block leading-tight">সার্ভিস ও সমাজ</span>
-                </a>
-            </div>
+        <div class="stat-box">
+          <div class="stat-num">৪৩৮২</div>
+          <div class="stat-lbl">পোস্ট কোড</div>
         </div>
+        <div class="stat-box">
+          <div class="stat-num">২৫+</div>
+          <div class="stat-lbl">ডিজিটাল সেবা ক্যাটাগরি</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">২৪/৭</div>
+          <div class="stat-lbl">জরুরি হটলাইন তথ্য</div>
+        </div>
+      </div>
     </section>
 
-    <!-- MAIN CONTENT: ALL 9 A-TO-Z SECTIONS -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-14">
+  </main>
 
-        <!-- ============================================================== -->
-        <!-- 1. এক নজরে ও ইতিহাস (OVERVIEW, HISTORY & 9 WARDS)              -->
-        <!-- ============================================================== -->
-        <section id="overview-section" class="scroll-mt-20">
-            <div class="mb-5">
-                <span class="text-xs font-bold uppercase tracking-wider text-teal-700 bg-teal-100 px-2.5 py-1 rounded-lg">১. এক নজরে ও ইতিহাস</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">দোহাজারী পরিচিতি, ইতিহাস ও ৯টি ওয়ার্ড</h2>
-            </div>
+  <!-- Bottom Mobile Navigation -->
+  <nav class="bottom-nav">
+    <button class="b-nav-item active" onclick="resetAll()">
+      <span style="font-size: 18px;">🏠</span>
+      <span>হোম</span>
+    </button>
+    <button class="b-nav-item" onclick="openServiceModal('hospital')">
+      <span style="font-size: 18px;">🏥</span>
+      <span>মেডিকেল</span>
+    </button>
+    <button class="b-nav-item" onclick="focusSearch()">
+      <span class="b-nav-center">🔍</span>
+      <span>সার্চ</span>
+    </button>
+    <button class="b-nav-item" onclick="openServiceModal('ambulance')">
+      <span style="font-size: 18px;">🚑</span>
+      <span>জরুরি</span>
+    </button>
+    <button class="b-nav-item" onclick="openSavedModal()">
+      <span style="font-size: 18px;">🔖</span>
+      <span>সংরক্ষিত</span>
+    </button>
+  </nav>
 
-            <!-- Quick Facts Grid -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
-                <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
-                    <span class="text-xs text-slate-500 block">জেলা ও উপজেলা</span>
-                    <strong class="text-sm sm:text-base text-slate-900">চট্টগ্রাম • চন্দনাইশ</strong>
-                </div>
-                <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
-                    <span class="text-xs text-slate-500 block">প্রশাসনিক মর্যাদা</span>
-                    <strong class="text-sm sm:text-base text-emerald-700">পৌরসভা (প্রতিষ্ঠা: ২০১৭)</strong>
-                </div>
-                <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
-                    <span class="text-xs text-slate-500 block">মোট ওয়ার্ড ও আসন</span>
-                    <strong class="text-sm sm:text-base text-slate-900">৯টি ওয়ার্ড • চট্টগ্রাম-১৪</strong>
-                </div>
-                <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
-                    <span class="text-xs text-slate-500 block">পোস্ট কোড</span>
-                    <strong class="text-sm sm:text-base text-teal-700 font-en">4382 (৪৩৮২)</strong>
-                </div>
-                <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm col-span-2">
-                    <span class="text-xs text-slate-500 block">প্রধান নদী</span>
-                    <strong class="text-sm sm:text-base text-slate-900">শঙ্খ নদী (সাঙ্গু নদী) — দক্ষিণ চট্টগ্রামের প্রাণ</strong>
-                </div>
-                <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm col-span-2">
-                    <span class="text-xs text-slate-500 block">প্রধান সড়ক ও রেলপথ</span>
-                    <strong class="text-sm sm:text-base text-slate-900">চট্টগ্রাম-কক্সবাজার মহাসড়ক (N1) ও আধুনিক রেলপথ</strong>
-                </div>
-            </div>
-
-            <!-- History & Geography Cards -->
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mb-6">
-                <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-lg text-slate-900 flex items-center gap-2 mb-2">
-                        <i class="fa-solid fa-scroll text-amber-600"></i> নামকরণের ইতিহাস
-                    </h3>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        ঐতিহাসিক তথ্যমতে, মোগল ও আরাকান শাসনামলে শঙ্খ নদীর তীরবর্তী এই কৌশলগত এলাকায় <strong>দুই হাজার সৈন্যের একটি সামরিক ঘাঁটি</strong> অথবা মোগল বাহিনীর <strong>দুইজন 'হাজারী' (এক হাজার সৈন্যের সেনাপতি)</strong>-এর অবস্থান ছিল। সেই 'দুই হাজার' বা 'দুই হাজারী' থেকেই কালক্রমে এই জনপদের নাম <strong>"দোহাজারী"</strong> হিসেবে পরিচিতি লাভ করে।
-                    </p>
-                </div>
-                <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-lg text-slate-900 flex items-center gap-2 mb-2">
-                        <i class="fa-solid fa-compass text-emerald-600"></i> ভৌগোলিক গুরুত্ব
-                    </h3>
-                    <p class="text-sm text-slate-600 leading-relaxed">
-                        দোহাজারী হলো <strong>দক্ষিণ চট্টগ্রামের প্রবেশদ্বার ও বাণিজ্যিক প্রাণকেন্দ্র</strong>। শঙ্খ নদীর উত্তর তীরে অবস্থিত এই পৌরসভাটি চট্টগ্রাম শহর, চন্দনাইশ, সাতকানিয়া, লোহাগাড়া, বান্দরবান এবং পর্যটন নগরী কক্সবাজারের প্রধান সড়ক ও রেল সংযোগস্থল হিসেবে গুরুত্বপূর্ণ ভূমিকা পালন করে।
-                    </p>
-                </div>
-            </div>
-
-            <!-- 9 Wards & Notable Areas -->
-            <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm">
-                <h3 class="font-bold text-base sm:text-lg text-slate-900 mb-3 flex items-center gap-2">
-                    <i class="fa-solid fa-map text-teal-600"></i> দোহাজারী পৌরসভার ৯টি ওয়ার্ড ও উল্লেখযোগ্য গ্রাম/মহল্লা
-                </h3>
-                <div id="wardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
-            </div>
-        </section>
-
-        <!-- ============================================================== -->
-        <!-- 2. স্বাস্থ্য ও মেডিকেল হাব (HEALTHCARE & MEDICAL HUB)            -->
-        <!-- ============================================================== -->
-        <section id="medical-section" class="scroll-mt-20 space-y-6">
-            <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-lg">২. স্বাস্থ্য ও মেডিকেল হাব</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">ডায়াগনস্টিক সেন্টার, হাসপাতাল, ডাক্তার ও রক্তদাতা</h2>
-            </div>
-
-            <!-- FEATURED SPOTLIGHT: SAFE HEALTH DIAGNOSTIC CENTRE -->
-            <div class="bg-gradient-to-br from-white via-emerald-50/50 to-teal-50/70 rounded-3xl p-5 sm:p-7 border-2 border-emerald-500/50 shadow-md">
-                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
-                    <div class="space-y-2.5 flex-1">
-                        <div class="flex flex-wrap items-center gap-2">
-                            <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 border border-amber-300 text-xs font-bold">
-                                <i class="fa-solid fa-star text-amber-500 mr-1"></i> Featured Spotlight
-                            </span>
-                            <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold">
-                                আধুনিক অটোমেটেড ল্যাব ও হোম স্যাম্পল কালেকশন
-                            </span>
-                        </div>
-                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900">
-                            সেইফ হেলথ ডায়াগনস্টিক সেন্টার
-                            <span class="block sm:inline text-base sm:text-lg font-semibold text-teal-700 font-en">(Safe Health Diagnostic Centre)</span>
-                        </h3>
-                        <p class="text-sm text-slate-600"><i class="fa-solid fa-location-dot text-emerald-600 mr-1.5"></i>দোহাজারী সদর (হাজারী বাজার), চন্দনাইশ, চট্টগ্রাম • প্রতিদিন সকাল ৮টা – রাত ১০টা</p>
-                        <div class="flex flex-wrap gap-1.5 pt-1">
-                            <span class="px-2.5 py-1 rounded-lg bg-white border border-emerald-200 text-xs font-semibold">CBC & প্যাথলজি</span>
-                            <span class="px-2.5 py-1 rounded-lg bg-white border border-emerald-200 text-xs font-semibold">ডিজিটাল X-Ray</span>
-                            <span class="px-2.5 py-1 rounded-lg bg-white border border-emerald-200 text-xs font-semibold">USG (Abdomen/Pregnancy)</span>
-                            <span class="px-2.5 py-1 rounded-lg bg-white border border-emerald-200 text-xs font-semibold">Digital ECG</span>
-                            <span class="px-2.5 py-1 rounded-lg bg-white border border-emerald-200 text-xs font-semibold">হরমোন ও থাইরয়েড</span>
-                        </div>
-                    </div>
-                    <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0 lg:w-64">
-                        <button onclick="openSafeHealthModal()" class="w-full py-3 px-4 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-sm shadow transition flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-flask-vial"></i> টেস্ট তালিকা ও ফি দেখুন
-                        </button>
-                        <button onclick="openBookingModal('হোম স্যাম্পল কালেকশন — Safe Health Diagnostic Centre')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-house-medical"></i> হোম স্যাম্পল রিকোয়েস্ট
-                        </button>
-                        <div class="text-center text-[11px] text-slate-500">হটলাইন: <a href="tel:01800000101" class="font-bold text-emerald-700 font-en">01800-000101</a> (নম্বর আপডেটযোগ্য)</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Govt Hospital + Ambulance & 24/7 Pharmacy -->
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <span class="px-2.5 py-0.5 rounded-lg bg-teal-50 text-teal-700 text-xs font-bold">সরকারি হাসপাতাল</span>
-                        <h3 class="font-bold text-slate-900 text-lg mt-2">দোহাজারী ৩১ শয্যা বিশিষ্ট হাসপাতাল</h3>
-                        <p class="text-xs text-slate-500 mt-1"><i class="fa-solid fa-location-dot text-emerald-600 mr-1"></i>হাসপাতাল রোড, দোহাজারী পৌরসভা</p>
-                        <ul class="mt-3 space-y-1.5 text-xs text-slate-600">
-                            <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i>জরুরি বিভাগ (২৪ ঘণ্টা খোলা)</li>
-                            <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i>বহির্বিভাগ (সকাল ৮টা – দুপুর ২:৩০টা)</li>
-                            <li><i class="fa-solid fa-check text-emerald-600 mr-1.5"></i>মা ও শিশু স্বাস্থ্যসেবা এবং ইপিআই টিকাদান</li>
-                        </ul>
-                    </div>
-                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-                        <span class="text-[11px] text-amber-700 bg-amber-50 px-2 py-0.5 rounded font-semibold">নম্বর আপডেটযোগ্য</span>
-                        <a href="tel:01730324411" class="px-3 py-1.5 rounded-xl bg-teal-700 text-white text-xs font-bold"><i class="fa-solid fa-phone mr-1"></i>কল করুন</a>
-                    </div>
-                </div>
-
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <span class="px-2.5 py-0.5 rounded-lg bg-rose-50 text-rose-700 text-xs font-bold">২৪/৭ অ্যাম্বুলেন্স জোন</span>
-                        <h3 class="font-bold text-slate-900 text-lg mt-2">দোহাজারী অ্যাম্বুলেন্স সার্ভিস</h3>
-                        <p class="text-xs text-slate-500 mt-1">দোহাজারী হাসপাতাল গেট ও বাস স্টেশন এলাকা</p>
-                        <div class="mt-3 space-y-2 text-xs">
-                            <div class="p-2.5 rounded-xl bg-slate-50 flex justify-between items-center">
-                                <div><strong class="block text-slate-800">এসি / নন-এসি অ্যাম্বুলেন্স</strong><span class="text-[11px] text-slate-500">চমেক ও কক্সবাজার রোড</span></div>
-                                <a href="tel:01800000401" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white font-bold">কল</a>
-                            </div>
-                            <div class="p-2.5 rounded-xl bg-slate-50 flex justify-between items-center">
-                                <div><strong class="block text-slate-800">আইসিইউ ও অক্সিজেন অ্যাম্বুলেন্স</strong><span class="text-[11px] text-slate-500">২৪ ঘণ্টা জরুরি</span></div>
-                                <a href="tel:01800000402" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white font-bold">কল</a>
-                            </div>
-                        </div>
-                    </div>
-                    <span class="text-[11px] text-amber-700 mt-2 block">* স্থানীয় অ্যাম্বুলেন্স নম্বর আপডেটযোগ্য</span>
-                </div>
-
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <span class="px-2.5 py-0.5 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-bold">২৪ ঘণ্টা ফার্মেসি জোন</span>
-                        <h3 class="font-bold text-slate-900 text-lg mt-2">হাসপাতাল গেট ও বাজার ফার্মেসি</h3>
-                        <p class="text-xs text-slate-500 mt-1">দোহাজারী ৩১ শয্যা হাসপাতাল গেট ও হাজারী বাজার</p>
-                        <div class="mt-3 space-y-2 text-xs">
-                            <div class="p-2.5 rounded-xl bg-slate-50 flex justify-between items-center">
-                                <div><strong class="block text-slate-800">সেইফ হেলথ মডেল ফার্মেসি</strong><span class="text-[11px] text-slate-500">হাজারী বাজার, দোহাজারী</span></div>
-                                <a href="tel:01800000411" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold">কল</a>
-                            </div>
-                            <div class="p-2.5 rounded-xl bg-slate-50 flex justify-between items-center">
-                                <div><strong class="block text-slate-800">হাসপাতাল গেট ২৪/৭ মেডিসিন</strong><span class="text-[11px] text-slate-500">জরুরি ওষুধ ও অক্সিজেন</span></div>
-                                <a href="tel:01800000412" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold">কল</a>
-                            </div>
-                        </div>
-                    </div>
-                    <span class="text-[11px] text-amber-700 mt-2 block">* ফার্মেসি নম্বর আপডেটযোগ্য</span>
-                </div>
-            </div>
-
-            <!-- Specialist Doctors Sub-section -->
-            <div id="doctors-box" class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-                    <div>
-                        <h3 class="text-lg sm:text-xl font-bold text-slate-900">বিশেষজ্ঞ ডাক্তার তালিকা</h3>
-                        <p class="text-xs text-slate-500">বিভাগ অনুযায়ী খুঁজুন এবং সরাসরি সিরিয়াল রিকোয়েস্ট দিন।</p>
-                    </div>
-                    <button id="todayDoctorsBtn" onclick="toggleTodayDoctors()" class="self-start sm:self-auto px-3.5 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-800 text-xs sm:text-sm font-bold transition flex items-center gap-2">
-                        <i class="fa-regular fa-calendar-check"></i> শুধু আজকের ডাক্তার
-                    </button>
-                </div>
-                <div id="doctorDeptTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2 mb-4"></div>
-                <div id="doctorsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
-            </div>
-
-            <!-- Blood Donor Directory Sub-section -->
-            <div id="blood-box" class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-                    <div>
-                        <h3 class="text-lg sm:text-xl font-bold text-slate-900 flex items-center gap-2">
-                            <i class="fa-solid fa-droplet text-rose-600"></i> দোহাজারী ব্লাড ডোনার ডিরেক্টরি (রক্তদাতা)
-                        </h3>
-                        <p class="text-xs text-slate-500">রক্তের গ্রুপ বেছে নিয়ে জরুরি প্রয়োজনে যোগাযোগ করুন।</p>
-                    </div>
-                    <button onclick="openBloodModal()" class="self-start sm:self-auto px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs sm:text-sm font-bold shadow transition">
-                        + রক্তদাতা হিসেবে যুক্ত হোন
-                    </button>
-                </div>
-                <div id="bloodGroupTabs" class="flex flex-wrap gap-1.5 mb-4"></div>
-                <div id="bloodDonorsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5"></div>
-            </div>
-        </section>
-
-        <!-- ============================================================== -->
-        <!-- 3. যোগাযোগ ও যাতায়াত (TRANSPORT & CONNECTIVITY)                -->
-        <!-- ============================================================== -->
-        <section id="transport-section" class="scroll-mt-20">
-            <div class="mb-5">
-                <span class="text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-100 px-2.5 py-1 rounded-lg">৩. যোগাযোগ ও যাতায়াত</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">দোহাজারী রেলস্টেশন, শঙ্খ সেতু ও বাস সার্ভিস</h2>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
-                <!-- Dohazari Railway Station -->
-                <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm lg:col-span-2">
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <h3 class="font-bold text-lg text-slate-900 flex items-center gap-2">
-                            <i class="fa-solid fa-train text-teal-700"></i> দোহাজারী রেলওয়ে স্টেশন (১৯৩১ – আধুনিক রেলপথ)
-                        </h3>
-                        <a href="https://eticket.railway.gov.bd" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold hover:bg-emerald-100 transition">
-                            অনলাইন টিকিট (eticket.railway.gov.bd) <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
-                        </a>
-                    </div>
-                    <p class="text-sm text-slate-600 mb-4">
-                        ১৯৩১ সালে ব্রিটিশ আমলে নির্মিত ঐতিহাসিক দোহাজারী স্টেশনটি বর্তমানে <strong>চট্টগ্রাম–দোহাজারী–কক্সবাজার আইকনিক রেলপথের</strong> অন্যতম আধুনিক ও গুরুত্বপূর্ণ জংশন স্টেশন।
-                    </p>
-                    <div class="overflow-x-auto">
-                        <table class="w-full text-left text-xs sm:text-sm">
-                            <thead>
-                                <tr class="bg-slate-100 text-slate-700">
-                                    <th class="py-2 px-3 rounded-l-xl">ট্রেন</th>
-                                    <th class="py-2 px-3">রুট</th>
-                                    <th class="py-2 px-3 rounded-r-xl">তথ্য ও টিকিট</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-slate-100">
-                                <tr>
-                                    <td class="py-2.5 px-3 font-bold">সৈকত ও প্রবাল এক্সপ্রেস</td>
-                                    <td class="py-2.5 px-3 text-slate-600">চট্টগ্রাম ⇄ দোহাজারী ⇄ কক্সবাজার</td>
-                                    <td class="py-2.5 px-3 text-emerald-700 font-semibold">দোহাজারী স্টপেজ (সোমবার বন্ধ)</td>
-                                </tr>
-                                <tr>
-                                    <td class="py-2.5 px-3 font-bold">দোহাজারী-চট্টগ্রাম কমিউটার</td>
-                                    <td class="py-2.5 px-3 text-slate-600">চট্টগ্রাম ⇄ পটিয়া ⇄ দোহাজারী</td>
-                                    <td class="py-2.5 px-3 text-slate-600">নিয়মিত যাত্রীবাহী সার্ভিস</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-
-                <!-- Sangu Bridge -->
-                <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <h3 class="font-bold text-lg text-slate-900 flex items-center gap-2 mb-2">
-                            <i class="fa-solid fa-bridge text-amber-600"></i> শঙ্খ সেতু (নতুন ৬-লেন ও পুরোনো ব্রিজ)
-                        </h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            শঙ্খ (সাঙ্গু) নদীর ওপর নির্মিত আধুনিক <strong>৬-লেন শঙ্খ সেতু</strong> এবং পুরোনো ঐতিহাসিক ব্রিজটি দক্ষিণ চট্টগ্রাম, কক্সবাজার ও বান্দরবানের সাথে সারাদেশের প্রধান সড়ক সংযোগ রক্ষা করে।
-                        </p>
-                    </div>
-                    <div class="mt-4 p-3 rounded-2xl bg-slate-50 border border-slate-100 text-xs text-slate-600 space-y-1">
-                        <p><strong>চট্টগ্রাম (নতুন ব্রিজ) দূরত্ব:</strong> প্রায় ৪৫ কিমি (১.৫–২ ঘণ্টা)</p>
-                        <p><strong>প্রধান মহাসড়ক:</strong> চট্টগ্রাম-কক্সবাজার মহাসড়ক (N1)</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Bus Routes Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-5">
-                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
-                    <h4 class="font-bold text-slate-900 text-sm mb-1"><i class="fa-solid fa-bus text-emerald-600 mr-1.5"></i>দোহাজারী ⇄ চট্টগ্রাম (নতুন ব্রিজ / বহদ্দারহাট)</h4>
-                    <p class="text-xs text-slate-600">পূরবী, মারসা, লোকাল বাস ও সিএনজি — সকাল ৬টা থেকে রাত ১০টা পর্যন্ত প্রতি ১০ মিনিটে।</p>
-                </div>
-                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
-                    <h4 class="font-bold text-slate-900 text-sm mb-1"><i class="fa-solid fa-bus text-teal-600 mr-1.5"></i>দোহাজারী ⇄ কক্সবাজার ও ঢাকা</h4>
-                    <p class="text-xs text-slate-600">এস আলম, সৌদিয়া, হানিফ ও মারসা পরিবহন (হাজারী বাজার কাউন্টার থেকে)।</p>
-                </div>
-                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
-                    <h4 class="font-bold text-slate-900 text-sm mb-1"><i class="fa-solid fa-mountain text-amber-600 mr-1.5"></i>দোহাজারী ⇄ বান্দরবান (কেরানীহাট হয়ে)</h4>
-                    <p class="text-xs text-slate-600">কেরানীহাট সংযোগ হয়ে বান্দরবান জেলা শহরে নিয়মিত পূরবী ও পূর্বাণী বাস।</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============================================================== -->
-        <!-- 4. অর্থনীতি, কৃষি ও বাজার (ECONOMY, AGRICULTURE & MARKETS)      -->
-        <!-- ============================================================== -->
-        <section id="economy-section" class="scroll-mt-20">
-            <div class="mb-5">
-                <span class="text-xs font-bold uppercase tracking-wider text-lime-800 bg-lime-100 px-2.5 py-1 rounded-lg">৪. অর্থনীতি, কৃষি ও বাজার</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">দোহাজারী সবজি আড়ত, বাণিজ্যিক মার্কেট ও পাওয়ার প্ল্যান্ট</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm">
-                    <div class="w-10 h-10 rounded-xl bg-lime-100 text-lime-700 flex items-center justify-center text-lg mb-3"><i class="fa-solid fa-carrot"></i></div>
-                    <h3 class="font-bold text-slate-900 text-lg">দোহাজারী কাঁচাবাজার (বৃহত্তম সবজি আড়ত)</h3>
-                    <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-                        দক্ষিণ চট্টগ্রামের সবচেয়ে বড় পাইকারি সবজি আড়ত। শঙ্খের চরের বিখ্যাত <strong>শীতকালীন সবজি (মুলা, বেগুন, শিম, টমেটো, বাঁধাকপি, ফুলকপি)</strong> এবং চন্দনাইশের সুস্বাদু <strong>পেয়ারা ও লেবু</strong> এখান থেকে সারাদেশে সরবরাহ হয়।
-                    </p>
-                </div>
-                <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm">
-                    <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-lg mb-3"><i class="fa-solid fa-store"></i></div>
-                    <h3 class="font-bold text-slate-900 text-lg">বাণিজ্যিক কেন্দ্র ও মার্কেটসমূহ</h3>
-                    <ul class="mt-2 space-y-1.5 text-xs sm:text-sm text-slate-600">
-                        <li>• <strong>হাজারী শপিং সেন্টার ও হাজারী টাওয়ার</strong></li>
-                        <li>• <strong>দোহাজারী পৌর মার্কেট</strong> ও স্টেশন মার্কেট</li>
-                        <li>• <strong>দোহাজারী সাপ্তাহিক হাট</strong> (ঐতিহ্যবাহী গ্রামীণ ও পাইকারি হাট)</li>
-                    </ul>
-                </div>
-                <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm">
-                    <div class="w-10 h-10 rounded-xl bg-yellow-100 text-yellow-700 flex items-center justify-center text-lg mb-3"><i class="fa-solid fa-bolt"></i></div>
-                    <h3 class="font-bold text-slate-900 text-lg">১০০ মেগাওয়াট পিকিং পাওয়ার প্ল্যান্ট</h3>
-                    <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-                        <strong>দোহাজারী-কালিয়াইশ ১০০ মেগাওয়াট পিকিং পাওয়ার প্ল্যান্ট</strong> জাতীয় বিদ্যুৎ গ্রিডে গুরুত্বপূর্ণ বিদ্যুৎ সরবরাহকারী একটি বৃহৎ জ্বালানি ও শিল্প স্থাপনা।
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============================================================== -->
-        <!-- 5. শিক্ষাপ্রতিষ্ঠান (EDUCATION)                                -->
-        <!-- ============================================================== -->
-        <section id="education-section" class="scroll-mt-20">
-            <div class="mb-5">
-                <span class="text-xs font-bold uppercase tracking-wider text-indigo-700 bg-indigo-100 px-2.5 py-1 rounded-lg">৫. শিক্ষাপ্রতিষ্ঠান</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">দোহাজারী ও নিকটবর্তী স্কুল, মাদ্রাসা, কলেজ ও বিশ্ববিদ্যালয়</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-                    <span class="text-xs font-bold text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded-lg">মাধ্যমিক ও প্রাথমিক</span>
-                    <ul class="mt-3 space-y-2 text-sm text-slate-700">
-                        <li><strong>দোহাজারী জামিজুরী আ. রহমান উচ্চ বিদ্যালয়</strong> <span class="block text-xs text-slate-500">জামিরজুরি, দোহাজারী পৌরসভা</span></li>
-                        <li><strong>দোহাজারী জামিজুরী বালিকা উচ্চ বিদ্যালয়</strong> <span class="block text-xs text-slate-500">নারী শিক্ষার ঐতিহ্যবাহী বিদ্যাপীঠ</span></li>
-                        <li><strong>দোহাজারী পাবলিক স্কুল ও কিন্ডারগার্টেনসমূহ</strong> <span class="block text-xs text-slate-500">দোহাজারী সদর ও বাজার এলাকা</span></li>
-                    </ul>
-                </div>
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-lg">মাদ্রাসা ও ধর্মীয় শিক্ষা</span>
-                    <ul class="mt-3 space-y-2 text-sm text-slate-700">
-                        <li><strong>দোহাজারী আবদুর রহমান ফাজিল মাদ্রাসা</strong> <span class="block text-xs text-slate-500">দাখিল, আলিম ও ফাজিল স্তর</span></li>
-                        <li><strong>জামিরজুরি ও দোহাজারী কওমি মাদ্রাসাসমূহ</strong> <span class="block text-xs text-slate-500">দ্বীনি শিক্ষা ও নূরানী বিভাগ</span></li>
-                        <li><strong>স্থানীয় হেফজখানা ও এতিমখানা</strong> <span class="block text-xs text-slate-500">পৌরসভার বিভিন্ন ওয়ার্ডে</span></li>
-                    </ul>
-                </div>
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-                    <span class="text-xs font-bold text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-lg">নিকটবর্তী উচ্চশিক্ষা</span>
-                    <ul class="mt-3 space-y-2 text-sm text-slate-700">
-                        <li><strong>গাছবাড়িয়া সরকারি কলেজ</strong> <span class="block text-xs text-slate-500">চন্দনাইশ (উচ্চ মাধ্যমিক, স্নাতক ও অনার্স)</span></li>
-                        <li><strong>বিজিসি ট্রাস্ট ইউনিভার্সিটি বাংলাদেশ</strong> <span class="block text-xs text-slate-500">বিজিসি বিদ্যানগর, চন্দনাইশ, চট্টগ্রাম</span></li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============================================================== -->
-        <!-- 6. দর্শনীয় স্থান, প্রকৃতি ও সংস্কৃতি (TOURISM & CULTURE)        -->
-        <!-- ============================================================== -->
-        <section id="tourism-section" class="scroll-mt-20">
-            <div class="mb-5">
-                <span class="text-xs font-bold uppercase tracking-wider text-pink-700 bg-pink-100 px-2.5 py-1 rounded-lg">৬. দর্শনীয় স্থান, প্রকৃতি ও সংস্কৃতি</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">দোহাজারীর প্রাকৃতিক সৌন্দর্য, সংস্কৃতি ও খাবার</h2>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-                    <i class="fa-solid fa-water text-2xl text-sky-600 mb-2.5 block"></i>
-                    <h3 class="font-bold text-slate-900">শঙ্খ নদী ও শঙ্খ সেতু</h3>
-                    <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">বিকেলের নির্মল বাতাস, সূর্যাস্তের মনোরম দৃশ্য, নৌকা ভ্রমণ ও আড্ডার সবচেয়ে জনপ্রিয় স্থান।</p>
-                </div>
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-                    <i class="fa-solid fa-leaf text-2xl text-emerald-600 mb-2.5 block"></i>
-                    <h3 class="font-bold text-slate-900">শঙ্খের চরের সবজি বাগান</h3>
-                    <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">শীতকালে নদীর চরে দিগন্তজোড়া সবুজ সবজি ক্ষেত ও কুয়াশাচ্ছন্ন সকালের অপূর্ব কৃষি দৃশ্য।</p>
-                </div>
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-                    <i class="fa-solid fa-train-subway text-2xl text-teal-700 mb-2.5 block"></i>
-                    <h3 class="font-bold text-slate-900">আধুনিক রেলস্টেশন ও রেলসেতু</h3>
-                    <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">শঙ্খ নদীর ওপর আধুনিক রেলসেতু ও নতুন দোহাজারী রেলস্টেশন এলাকার জনপ্রিয় ফটোগ্রাফি স্পট।</p>
-                </div>
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-                    <i class="fa-solid fa-utensils text-2xl text-amber-600 mb-2.5 block"></i>
-                    <h3 class="font-bold text-slate-900">সংস্কৃতি, মেজবান ও সম্প্রীতি</h3>
-                    <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">ঐতিহ্যবাহী মেজবান, বাজারের মিষ্টান্ন ও চা-নাশতা এবং মসজিদ, মন্দির ও বৌদ্ধ বিহারের সাম্প্রদায়িক সম্প্রীতি।</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============================================================== -->
-        <!-- 7. ব্যাংক, এটিএম, ডাকঘর ও কুরিয়ার (FINANCE & LOGISTICS)         -->
-        <!-- ============================================================== -->
-        <section id="finance-section" class="scroll-mt-20">
-            <div class="mb-5">
-                <span class="text-xs font-bold uppercase tracking-wider text-cyan-800 bg-cyan-100 px-2.5 py-1 rounded-lg">৭. ব্যাংক, এটিএম, ডাকঘর ও কুরিয়ার</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">আর্থিক প্রতিষ্ঠান, পোস্ট অফিস (৪৩৮২) ও পার্সেল সেবা</h2>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
-                <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-slate-900 text-lg mb-3 flex items-center gap-2">
-                        <i class="fa-solid fa-building-columns text-teal-700"></i> ব্যাংক, এটিএম ও মোবাইল ব্যাংকিং
-                    </h3>
-                    <div class="flex flex-wrap gap-2 text-xs font-semibold">
-                        <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800">সোনালী ব্যাংক</span>
-                        <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800">ইসলামী ব্যাংক বাংলাদেশ</span>
-                        <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800">পূবালী ব্যাংক</span>
-                        <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800">অগ্রণী ব্যাংক</span>
-                        <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800">ইউসিবি (UCB)</span>
-                        <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800">ডাচ-বাংলা (এজেন্ট/ফাস্ট ট্র্যাক)</span>
-                        <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800">আল-আরাফাহ ইসলামী ব্যাংক</span>
-                        <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800">ফার্স্ট সিকিউরিটি ইসলামী ব্যাংক</span>
-                        <span class="px-3 py-1.5 rounded-xl bg-pink-50 text-pink-700 border border-pink-200">বিকাশ • নগদ • রকেট</span>
-                    </div>
-                    <p class="text-xs text-slate-500 mt-3"><i class="fa-solid fa-location-dot text-emerald-600 mr-1"></i>অবস্থান: হাজারী বাজার, হাজারী টাওয়ার ও দোহাজারী মেইন রোড।</p>
-                </div>
-
-                <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-slate-900 text-lg mb-3 flex items-center gap-2">
-                        <i class="fa-solid fa-envelope-open-text text-amber-600"></i> ডাকঘর ও কুরিয়ার সার্ভিস
-                    </h3>
-                    <div class="space-y-2.5 text-xs sm:text-sm">
-                        <div class="p-3 rounded-2xl bg-emerald-50 border border-emerald-200/70 flex justify-between items-center">
-                            <div>
-                                <strong class="text-slate-900 block">দোহাজারী ডাকঘর (Post Office)</strong>
-                                <span class="text-slate-600 text-xs">দোহাজারী সদর, চন্দনাইশ, চট্টগ্রাম</span>
-                            </div>
-                            <span class="px-3 py-1 rounded-xl bg-emerald-600 text-white font-bold font-en">4382</span>
-                        </div>
-                        <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200/70">
-                            <strong class="text-slate-900 block">কুরিয়ার ও ই-কমার্স ডেলিভারি হাব</strong>
-                            <span class="text-slate-600 text-xs">সুন্দরবন কুরিয়ার, এসএ পরিবহন, স্টেডফাস্ট ও পাঠাও পার্সেল — হাজারী বাজার ও স্টেশন রোড।</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============================================================== -->
-        <!-- 8. জরুরি সেবা ও পৌর প্রশাসন (EMERGENCY & CIVIC SERVICES)       -->
-        <!-- ============================================================== -->
-        <section id="emergency-section" class="scroll-mt-20">
-            <div class="mb-5">
-                <span class="text-xs font-bold uppercase tracking-wider text-rose-700 bg-rose-100 px-2.5 py-1 rounded-lg">৮. জরুরি সেবা ও পৌর প্রশাসন</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">জাতীয় হটলাইন, দোহাজারী পৌরসভা, থানা ও বিদ্যুৎ</h2>
-            </div>
-
-            <!-- Official National Hotlines -->
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-5">
-                <a href="tel:999" class="bg-rose-600 hover:bg-rose-700 text-white rounded-2xl p-4 shadow-sm transition text-center">
-                    <span class="text-2xl font-bold font-en block">999</span>
-                    <span class="text-xs font-semibold">জাতীয় জরুরি সেবা</span>
-                </a>
-                <a href="tel:16263" class="bg-emerald-700 hover:bg-emerald-800 text-white rounded-2xl p-4 shadow-sm transition text-center">
-                    <span class="text-2xl font-bold font-en block">16263</span>
-                    <span class="text-xs font-semibold">সরকারি স্বাস্থ্য বাতায়ন</span>
-                </a>
-                <a href="tel:106" class="bg-slate-800 hover:bg-slate-900 text-white rounded-2xl p-4 shadow-sm transition text-center">
-                    <span class="text-2xl font-bold font-en block">106</span>
-                    <span class="text-xs font-semibold">দুদক হটলাইন</span>
-                </a>
-                <a href="tel:109" class="bg-purple-700 hover:bg-purple-800 text-white rounded-2xl p-4 shadow-sm transition text-center">
-                    <span class="text-2xl font-bold font-en block">109</span>
-                    <span class="text-xs font-semibold">নারী ও শিশু সহায়তা</span>
-                </a>
-                <a href="tel:16121" class="bg-amber-600 hover:bg-amber-700 text-white rounded-2xl p-4 shadow-sm transition text-center col-span-2 sm:col-span-1">
-                    <span class="text-2xl font-bold font-en block">16121</span>
-                    <span class="text-xs font-semibold">ভোক্তা অধিকার</span>
-                </a>
-            </div>
-
-            <!-- Local Administration & Utility Cards -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-                    <div class="flex justify-between items-start mb-1">
-                        <h3 class="font-bold text-slate-900">দোহাজারী পৌরসভা কার্যালয়</h3>
-                        <span class="text-[10px] bg-amber-100 text-amber-800 px-2 py-0.5 rounded font-bold">নম্বর আপডেটযোগ্য</span>
-                    </div>
-                    <p class="text-xs text-slate-600 mt-1">সেবাসমূহ: জন্ম ও মৃত্যু নিবন্ধন, নাগরিক ও ওয়ারিশ সনদ, ট্রেড লাইসেন্স, হোল্ডিং ট্যাক্স ও বর্জ্য ব্যবস্থাপনা।</p>
-                    <a href="tel:01800000501" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 font-en"><i class="fa-solid fa-phone"></i> 01800-000501</a>
-                </div>
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-                    <div class="flex justify-between items-start mb-1">
-                        <h3 class="font-bold text-slate-900">দোহাজারী হাইওয়ে থানা ও চন্দনাইশ থানা</h3>
-                        <span class="text-[10px] bg-amber-100 text-amber-800 px-2 py-0.5 rounded font-bold">নম্বর আপডেটযোগ্য</span>
-                    </div>
-                    <p class="text-xs text-slate-600 mt-1">সড়ক দুর্ঘটনা, মহাসড়ক নিরাপত্তা ও আইন-শৃঙ্খলা রক্ষায় ২৪ ঘণ্টা টহল ও ডিউটি অফিসার।</p>
-                    <a href="tel:01320108450" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 font-en"><i class="fa-solid fa-phone"></i> 01320-108450</a>
-                </div>
-                <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
-                    <div class="flex justify-between items-start mb-1">
-                        <h3 class="font-bold text-slate-900">পল্লী বিদ্যুৎ সমিতি-১ ও ফায়ার সার্ভিস</h3>
-                        <span class="text-[10px] bg-amber-100 text-amber-800 px-2 py-0.5 rounded font-bold">নম্বর আপডেটযোগ্য</span>
-                    </div>
-                    <p class="text-xs text-slate-600 mt-1">দোহাজারী/চন্দনাইশ বিদ্যুৎ অভিযোগ কেন্দ্র এবং চন্দনাইশ-সাতকানিয়া ফায়ার সার্ভিস স্টেশন।</p>
-                    <div class="mt-3 flex gap-3 text-xs font-bold font-en">
-                        <a href="tel:01769402210" class="text-amber-700"><i class="fa-solid fa-bolt mr-1"></i>01769-402210</a>
-                        <a href="tel:01730002415" class="text-rose-600"><i class="fa-solid fa-fire mr-1"></i>01730-002415</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============================================================== -->
-        <!-- 9. স্থানীয় সার্ভিস ও কমিউনিটি (LOCAL SERVICES & COMMUNITY)      -->
-        <!-- ============================================================== -->
-        <section id="community-section" class="scroll-mt-20">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5">
-                <div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700 bg-purple-100 px-2.5 py-1 rounded-lg">৯. স্থানীয় সার্ভিস ও কমিউনিটি</span>
-                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2">হোম সার্ভিস, টেকনিশিয়ান, খেলার মাঠ ও সামাজিক সংগঠন</h2>
-                </div>
-                <button onclick="openAddModal('local')" class="self-start sm:self-auto px-3.5 py-2 rounded-xl bg-purple-50 text-purple-700 border border-purple-200 text-xs sm:text-sm font-bold hover:bg-purple-100 transition">
-                    + সার্ভিস / দোকান যুক্ত করুন
-                </button>
-            </div>
-
-            <div id="localServicesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="bg-slate-900 text-slate-300 pt-10 pb-8 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div>
-                <h3 class="text-white font-bold text-lg">আমার দোহাজারী <span class="text-emerald-400 font-en">(Amar Dohazari)</span></h3>
-                <p class="text-xs text-slate-400 mt-0.5">দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম • পোস্ট কোড: ৪৩৮২</p>
-            </div>
-            <p class="text-xs text-slate-400 max-w-md text-center sm:text-right">
-                জাতীয় হটলাইনগুলো (৯৯৯, ১৬২৬৩, ১০৬, ১০৯, ১৬১২১) সরকারি অফিসিয়াল নম্বর। স্থানীয় ব্যক্তিগত/অফিস নম্বরগুলো "তথ্য যুক্ত করুন" বাটনের মাধ্যমে আপডেট করা যাবে।
-            </p>
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <div class="modal-icon" id="modalIcon">📍</div>
+          <div>
+            <h3 id="modalTitle">সেবার বিস্তারিত</h3>
+            <p id="modalSubtitle">দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম</p>
+          </div>
         </div>
-    </footer>
+        <button class="close-modal" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
 
-    <!-- MOBILE APP-LIKE BOTTOM NAVIGATION BAR -->
-    <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-slate-200 shadow-[0_-4px_12px_rgba(0,0,0,0.06)] px-2 py-1.5">
-        <div class="grid grid-cols-5 gap-1 text-center">
-            <a href="#top" class="flex flex-col items-center py-1 text-emerald-700">
-                <i class="fa-solid fa-house text-base"></i>
-                <span class="text-[10px] font-bold mt-0.5">হোম</span>
-            </a>
-            <a href="#medical-section" class="flex flex-col items-center py-1 text-slate-600 hover:text-emerald-700">
-                <i class="fa-solid fa-hospital text-base"></i>
-                <span class="text-[10px] font-semibold mt-0.5">মেডিকেল</span>
-            </a>
-            <button onclick="scrollToSearch()" class="flex flex-col items-center -mt-4">
-                <span class="w-11 h-11 rounded-2xl bg-emerald-600 text-white shadow-lg flex items-center justify-center text-lg border-2 border-white">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </span>
-                <span class="text-[10px] font-bold text-emerald-700 mt-0.5">সার্চ</span>
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">কপি করা হয়েছে!</div>
+
+  <script>
+    const SERVICES_DATA = [
+      {
+        id: 'dohazari',
+        title: 'দোহাজারী',
+        sub: 'পরিচিতি, ইতিহাস ও ৯টি ওয়ার্ড',
+        icon: '🏛️',
+        keywords: 'দোহাজারী পৌরসভা ইতিহাস ওয়ার্ড শঙ্খ নদী পোস্ট কোড ৪৩৮২ পরিচিতি',
+        items: [
+          {
+            name: 'দোহাজারী পৌরসভা কার্যালয়',
+            tag: 'পৌর সেবা',
+            desc: 'দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম (পোস্ট কোড: ৪৩৮২)। জন্ম-মৃত্যু নিবন্ধন, নাগরিক সনদ ও ট্রেড লাইসেন্স সেবা।',
+            phone: '999',
+            highlight: true
+          },
+          {
+            name: 'ভৌগোলিক ও ঐতিহাসিক পরিচিতি',
+            tag: 'তথ্য',
+            desc: 'শঙ্খ (সাঙ্গু) নদীর উত্তর তীরে অবস্থিত দক্ষিণ চট্টগ্রামের প্রধান বাণিজ্যিক কেন্দ্র। সবজি ভাণ্ডার, রেলওয়ে জংশন ও ঐতিহ্যবাহী হাজারী পরিবারের ইতিহাসে সমৃদ্ধ।',
+            phone: ''
+          },
+          {
+            name: 'পৌরসভার ৯টি ওয়ার্ড ও এলাকা',
+            tag: 'ওয়ার্ড তালিকা',
+            desc: 'জামিজুরি, চাগাচর, দিয়াকুল, রায়জোয়ারা, হাতিয়াখোলা, দোহাজারী বাজার, রেলস্টেশন এলাকা ও শঙ্খ পাড়।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'hospital',
+        title: 'হাসপাতাল',
+        sub: 'সেইফ হেলথ ও সরকারি হাসপাতাল',
+        icon: '🏥',
+        keywords: 'হাসপাতাল ডায়াগনস্টিক সেইফ হেলথ safe health pathology রক্ত পরীক্ষা',
+        items: [
+          {
+            name: 'সেইফ হেলথ ডায়াগনস্টিক সেন্টার (Safe Health Diagnostic Centre)',
+            tag: 'ডায়াগনস্টিক ও প্যাথলজি',
+            desc: 'দোহাজারী। আধুনিক প্যাথলজি ল্যাব, রক্ত ও ইউরিন পরীক্ষা (CBC, RBS, HbA1c, লিপিড প্রোফাইল), ইসিজি, আল্ট্রাসনোগ্রাফি ও বিশেষজ্ঞ ডাক্তার চেম্বার।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'দোহাজারী ৩১ শয্যা বিশিষ্ট হাসপাতাল',
+            tag: 'সরকারি হাসপাতাল',
+            desc: 'দোহাজারী, চন্দনাইশ। জরুরি বিভাগ, বহির্বিভাগ (আউটডোর), মাতৃ ও শিশু স্বাস্থ্যসেবা এবং টিকাদান কর্মসূচি।',
+            phone: '16263'
+          },
+          {
+            name: 'চন্দনাইশ উপজেলা স্বাস্থ্য কমপ্লেক্স',
+            tag: 'উপজেলা হাসপাতাল',
+            desc: 'চন্দনাইশ, চট্টগ্রাম। ২৪ ঘণ্টা জরুরি চিকিৎসা ও ভর্তি সেবা।',
+            phone: '16263'
+          }
+        ]
+      },
+      {
+        id: 'ambulance',
+        title: 'অ্যাম্বুলেন্স',
+        sub: '২৪ ঘণ্টা জরুরি রোগী পরিবহন',
+        icon: '🚑',
+        keywords: 'অ্যাম্বুলেন্স ambulance জরুরি রোগী আইসিইউ ac non ac',
+        items: [
+          {
+            name: 'জাতীয় জরুরি অ্যাম্বুলেন্স সেবা (৯৯৯)',
+            tag: '২৪/৭ ফ্রি কল',
+            desc: 'যেকোনো জরুরি মুহূর্তে নিকটস্থ সরকারি বা বেসরকারি অ্যাম্বুলেন্স সহায়তার জন্য টোল-ফ্রি নম্বর।',
+            phone: '999',
+            highlight: true
+          },
+          {
+            name: 'দোহাজারী বাজার ও হাসপাতাল গেট অ্যাম্বুলেন্স স্ট্যান্ড',
+            tag: 'AC / Non-AC',
+            desc: 'দোহাজারী থেকে চট্টগ্রাম মেডিকেল কলেজ (চমেক) ও শহরের যেকোনো হাসপাতালে দ্রুত রোগী পরিবহনের জন্য এসি ও নন-এসি অ্যাম্বুলেন্স।',
+            phone: '16263'
+          }
+        ]
+      },
+      {
+        id: 'blood',
+        title: 'রক্তদাতা',
+        sub: 'স্বেচ্ছায় রক্তদান ও ব্লাড ব্যাংক',
+        icon: '🩸',
+        keywords: 'রক্তদাতা রক্ত blood donor ব্লাড ব্যাংক জরুরি রক্ত',
+        items: [
+          {
+            name: 'দোহাজারী স্বেচ্ছায় রক্তদান ফোরাম',
+            tag: 'A+, B+, O+, AB+',
+            desc: 'দোহাজারী ও চন্দনাইশের যেকোনো হাসপাতালে জরুরি রোগীর জন্য স্বেচ্ছায় রক্তদাতা খুঁজতে গ্রুপ ও তারিখ উল্লেখ করে "+ যুক্ত" বাটনে রিকোয়েস্ট পাঠান।',
+            phone: '16263',
+            highlight: true
+          },
+          {
+            name: 'রক্তদাতা হিসেবে নাম যুক্ত করুন',
+            tag: 'নিবন্ধন',
+            desc: 'আপনার নাম, রক্তের গ্রুপ (A+, A-, B+, B-, O+, O-, AB+, AB-) এবং মোবাইল নম্বর আমাদের পোর্টালে যুক্ত করে মানুষের জীবন বাঁচাতে সাহায্য করুন।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'doctor',
+        title: 'ডাক্তার',
+        sub: 'বিশেষজ্ঞ চিকিৎসক ও চেম্বার',
+        icon: '🩺',
+        keywords: 'ডাক্তার doctor বিশেষজ্ঞ মেডিসিন গাইনি শিশু অর্থোপেডিক্স চেম্বার',
+        items: [
+          {
+            name: 'বিশেষজ্ঞ ডাক্তার চেম্বার — সেইফ হেলথ ডায়াগনস্টিক সেন্টার',
+            tag: 'নিয়মিত চেম্বার',
+            desc: 'মেডিসিন, গাইনি ও প্রসূতি, শিশু রোগ, হৃদরোগ, ডায়াবেটিস, অর্থোপেডিক্স ও চর্মরোগ বিশেষজ্ঞ ডাক্তারদের নিয়মিত চেম্বার ও সিরিয়াল সুবিধা।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'স্বাস্থ্য বাতায়ন টেলিমেডিসিন (১৬২৬৩)',
+            tag: '২৪ ঘণ্টা ডাক্তার পরামর্শ',
+            desc: 'সরকারি এমবিবিএস ডাক্তারের সাথে সরাসরি ফোনে স্বাস্থ্য পরামর্শ নিতে কল করুন।',
+            phone: '16263'
+          }
+        ]
+      },
+      {
+        id: 'education',
+        title: 'শিক্ষাপ্রতিষ্ঠান',
+        sub: 'স্কুল, মাদ্রাসা, কলেজ ও কোচিং',
+        icon: '🏫',
+        keywords: 'শিক্ষাপ্রতিষ্ঠান স্কুল কলেজ মাদ্রাসা কোচিং হাই স্কুল প্রাথমিক বিদ্যালয়',
+        items: [
+          {
+            name: 'দোহাজারী জামিজুরি আব্দুল রহমান উচ্চ বিদ্যালয়',
+            tag: 'মাধ্যমিক বিদ্যালয়',
+            desc: 'দোহাজারী পৌরসভার অন্যতম প্রাচীন ও ঐতিহ্যবাহী মাধ্যমিক শিক্ষাপ্রতিষ্ঠান।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'দোহাজারী সরকারি প্রাথমিক বিদ্যালয়সমূহ',
+            tag: 'প্রাথমিক শিক্ষা',
+            desc: 'দোহাজারী, জামিজুরি, চাগাচর ও দিয়াকুল এলাকার সরকারি প্রাথমিক বিদ্যালয়সমূহ।',
+            phone: ''
+          },
+          {
+            name: 'ফাজিল ও আলিম মাদ্রাসাসমূহ',
+            tag: 'মাদ্রাসা শিক্ষা',
+            desc: 'দোহাজারী ও পার্শ্ববর্তী এলাকার স্বনামধন্য ইসলামি আরবি বিশ্ববিদ্যালয় অধিভুক্ত ফাজিল ও আলিম মাদ্রাসা।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'police',
+        title: 'পুলিশ',
+        sub: 'থানা, তদন্ত কেন্দ্র ও হাইওয়ে পুলিশ',
+        icon: '👮',
+        keywords: 'পুলিশ থানা তদন্ত কেন্দ্র হাইওয়ে পুলিশ আইনশৃঙ্খলা 999',
+        items: [
+          {
+            name: 'দোহাজারী পুলিশ তদন্ত কেন্দ্র',
+            tag: 'স্থানীয় পুলিশ',
+            desc: 'দোহাজারী পৌরসভা এলাকার আইনশৃঙ্খলা রক্ষা ও জরুরি পুলিশি সহায়তা।',
+            phone: '999',
+            highlight: true
+          },
+          {
+            name: 'দোহাজারী হাইওয়ে থানা',
+            tag: 'মহাসড়ক নিরাপত্তা',
+            desc: 'চট্টগ্রাম-কক্সবাজার মহাসড়কের দোহাজারী অংশে সড়ক দুর্ঘটনা ও যানজট নিরসন।',
+            phone: '999'
+          },
+          {
+            name: 'চন্দনাইশ থানা',
+            tag: 'উপজেলা থানা',
+            desc: 'চন্দনাইশ উপজেলা সদর, চট্টগ্রাম। যেকোনো জিডি ও আইনি সহায়তা।',
+            phone: '999'
+          }
+        ]
+      },
+      {
+        id: 'fireservice',
+        title: 'ফায়ার সার্ভিস',
+        sub: 'অগ্নিনির্বাপণ ও জরুরি উদ্ধার',
+        icon: '🚒',
+        keywords: 'ফায়ার সার্ভিস আগুন fire service উদ্ধার 16163',
+        items: [
+          {
+            name: 'ফায়ার সার্ভিস ও সিভিল ডিফেন্স হটলাইন',
+            tag: '২৪/৭ জরুরি',
+            desc: 'অগ্নিকাণ্ড বা যেকোনো দুর্ঘটনায় দ্রুত ফায়ার সার্ভিসের গাড়ি ডাকতে কল করুন ১৬১৬৩ অথবা ৯৯৯ নম্বরে।',
+            phone: '16163',
+            highlight: true
+          },
+          {
+            name: 'চন্দনাইশ / সাতকানিয়া ফায়ার স্টেশন',
+            tag: 'নিকটস্থ স্টেশন',
+            desc: 'দোহাজারী বাজার ও পৌরসভা এলাকার অগ্নিনির্বাপণ ও উদ্ধার কার্যক্রম পরিচালনা করে।',
+            phone: '999'
+          }
+        ]
+      },
+      {
+        id: 'bank',
+        title: 'ব্যাংক',
+        sub: 'সরকারি-বেসরকারি ব্যাংক ও এটিএম',
+        icon: '🏦',
+        keywords: 'ব্যাংক bank সোনালী ইসলামী ইউসিবি ucb ডাচ বাংলা dbbl এটিএম atm',
+        items: [
+          {
+            name: 'সোনালী ব্যাংক পিএলসি — দোহাজারী শাখা',
+            tag: 'সরকারি ব্যাংক',
+            desc: 'দোহাজারী বাজার। সরকারি চালান, পেনশন, সঞ্চয় ও রেমিট্যান্স সেবা।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'ইউনাইটেড কমার্শিয়াল ব্যাংক (UCB) ও ইসলামী ব্যাংক',
+            tag: 'বেসরকারি ব্যাংক',
+            desc: 'দোহাজারী বাজার শাখা ও এজেন্ট ব্যাংকিং আউটলেট। ২৪ ঘণ্টা এটিএম বুথ সুবিধা।',
+            phone: ''
+          },
+          {
+            name: 'ডাচ-বাংলা ব্যাংক (DBBL) ফাস্ট ট্র্যাক ও এজেন্ট ব্যাংকিং',
+            tag: 'এটিএম ও মোবাইল ব্যাংকিং',
+            desc: 'দোহাজারী স্টেশন রোড ও বাজার এলাকায় ২৪ ঘণ্টা টাকা উত্তোলন ও জমা দেওয়ার সুবিধা।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'pharmacy',
+        title: 'ঔষধ ফার্মেসি',
+        sub: 'পাইকারি ও খুচরা ঔষধের দোকান',
+        icon: '💊',
+        keywords: 'ঔষধ ফার্মেসি pharmacy medicine দোকান',
+        items: [
+          {
+            name: 'হাসপাতাল গেট ও সেইফ হেলথ সংলগ্ন ফার্মেসি',
+            tag: 'দিন-রাত খোলা',
+            desc: 'সকল প্রকার দেশি-বিদেশি জীবনরক্ষাকারী ঔষধ, ইনসুলিন ও সার্জিক্যাল সামগ্রী পাওয়া যায়।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'দোহাজারী বাজার মেইন রোড ফার্মেসি মার্কেট',
+            tag: 'পাইকারি ও খুচরা',
+            desc: 'সকাল ৮টা থেকে রাত ১১টা পর্যন্ত নিয়মিত ফার্মেসি সেবা।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'cng',
+        title: 'সিএনজি',
+        sub: 'লোকাল ও রিজার্ভ সিএনজি স্ট্যান্ড',
+        icon: '🛺',
+        keywords: 'সিএনজি cng অটোরিকশা স্ট্যান্ড রিজার্ভ ভাড়া',
+        items: [
+          {
+            name: 'দোহাজারী–চন্দনাইশ–চট্টগ্রাম সিএনজি স্ট্যান্ড',
+            tag: 'মহাসড়ক রুট',
+            desc: 'দোহাজারী ব্রিজ সংলগ্ন স্ট্যান্ড থেকে গাছবাড়িয়া, চন্দনাইশ, পটিয়া ও নতুন ব্রিজ অভিমুখী সিএনজি।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'দোহাজারী–কেরানীহাট–সাতকানিয়া–বাঁশখালী স্ট্যান্ড',
+            tag: 'দক্ষিণ রুট',
+            desc: 'শঙ্খ ব্রিজের দক্ষিণ প্রান্ত থেকে কেরানীহাট, সাতকানিয়া ও বান্দরবান রাস্তার মাথা রুটের সিএনজি।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'rickshaw',
+        title: 'রিকশা',
+        sub: 'পৌরসভার অভ্যন্তরীণ রিকশা ও ভ্যান',
+        icon: '🚲',
+        keywords: 'রিকশা অটো ভ্যান rickshaw যাতায়াত',
+        items: [
+          {
+            name: 'দোহাজারী রেলস্টেশন ও বাজার রিকশা স্ট্যান্ড',
+            tag: 'ওয়ার্ড যাতায়াত',
+            desc: 'রেলস্টেশন থেকে হাসপাতাল, পৌরসভা, জামিজুরি, চাগাচর ও দিয়াকুল যাওয়ার ব্যাটারি ও প্যাডেল চালিত রিকশা।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'সবজি আড়ত ও মালামাল পরিবহন ভ্যান',
+            tag: 'পণ্য পরিবহন',
+            desc: 'দোহাজারী সবজি বাজার থেকে পাইকারি মালামাল পরিবহনের ভ্যান ও পিকআপ।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'car',
+        title: 'কার / মাইক্রো',
+        sub: 'রেন্ট-এ-কার (Noah, HiAce, প্রাইভেট কার)',
+        icon: '🚐',
+        keywords: 'কার মাইক্রো রেন্ট এ কার rent a car noah hiace প্রাইভেট কার',
+        items: [
+          {
+            name: 'দোহাজারী রেন্ট-এ-কার স্ট্যান্ড',
+            tag: '২৪ ঘণ্টা রিজার্ভ',
+            desc: 'বিমানবন্দর (শাহ আমানত), হাসপাতাল, বিয়ে ও কক্সবাজার ভ্রমণের জন্য এসি/নন-এসি প্রাইভেট কার, নোয়াহ ও হাইয়েস মাইক্রোবাস।',
+            phone: '',
+            highlight: true
+          }
+        ]
+      },
+      {
+        id: 'bus',
+        title: 'বাস টিকেট',
+        sub: 'চট্টগ্রাম ও কক্সবাজার বাস কাউন্টার',
+        icon: '🚌',
+        keywords: 'বাস টিকেট কাউন্টার bus ticket কক্সবাজার চট্টগ্রাম পূরবী শ্যামলী হানিফ',
+        items: [
+          {
+            name: 'দোহাজারী হাইওয়ে বাস কাউন্টারসমূহ',
+            tag: 'চট্টগ্রাম ↔ কক্সবাজার',
+            desc: 'পূরবী, সৌদিয়া, এস আলম, হানিফ, শ্যামলী ও ইউনিক পরিবহনের টিকেট কাউন্টার (দোহাজারী বাজার হাইওয়ে সংলগ্ন)।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'চট্টগ্রাম শহর লোকাল ও স্পেশাল বাস সার্ভিস',
+            tag: 'প্রতি ১৫ মিনিট পরপর',
+            desc: 'দোহাজারী থেকে নতুন ব্রিজ ও বহদ্দারহাট রুটে নিয়মিত বাস চলাচল করে।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'newspaper',
+        title: 'সংবাদপত্র',
+        sub: 'দৈনিক পত্রিকা ও অনলাইন নিউজ',
+        icon: '📰',
+        keywords: 'সংবাদপত্র পত্রিকা নিউজ news দৈনিক আজাদী পূর্বকোণ প্রথম আলো',
+        items: [
+          {
+            name: 'দৈনিক আজাদী ও দৈনিক পূর্বকোণ (চট্টগ্রাম)',
+            tag: 'আঞ্চলিক দৈনিক',
+            desc: 'চট্টগ্রাম ও দোহাজারী-চন্দনাইশের প্রতিদিনের তাজা খবর ও বিজ্ঞাপন।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'দোহাজারী বাজার পত্রিকা এজেন্ট',
+            tag: 'হোম ডেলিভারি',
+            desc: 'প্রথম আলো, কালের কণ্ঠ, যুগান্তর, নয়া দিগন্ত ও আজাদী পত্রিকার সকালের এজেন্ট।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'dish',
+        title: 'ডিশ ও ইন্টারনেট',
+        sub: 'ব্রডব্যান্ড ওয়াইফাই ও ক্যাবল টিভি',
+        icon: '📺',
+        keywords: 'ডিশ ইন্টারনেট wifi ওয়াইফাই ব্রডব্যান্ড ক্যাবল টিভি',
+        items: [
+          {
+            name: 'দোহাজারী ব্রডব্যান্ড ওয়াইফাই (ISP) সার্ভিস',
+            tag: 'হাই-স্পিড ইন্টারনেট',
+            desc: 'দোহাজারী পৌরসভার ৯টি ওয়ার্ডে অপটিক্যাল ফাইবার ব্রডব্যান্ড ইন্টারনেট সংযোগ ও সাপোর্ট।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'দোহাজারী ক্যাবল টিভি নেটওয়ার্ক',
+            tag: 'ডিশ লাইন',
+            desc: 'ডিজিটাল সেট-টপ বক্স ও ক্যাবল টিভি সংযোগ সেবা।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'journalist',
+        title: 'সাংবাদিক',
+        sub: 'স্থানীয় সংবাদকর্মী ও প্রেসক্লাব',
+        icon: '🎙️',
+        keywords: 'সাংবাদিক প্রেসক্লাব সংবাদকর্মী রিপোর্টার press club',
+        items: [
+          {
+            name: 'দোহাজারী ও চন্দনাইশ প্রেসক্লাব প্রতিনিধিবৃন্দ',
+            tag: 'গণমাধ্যম',
+            desc: 'এলাকার যেকোনো জনগুরুত্বপূর্ণ সংবাদ, উন্নয়ন বা সমস্যার তথ্য জানাতে স্থানীয় সাংবাদিকদের সাথে যোগাযোগ করুন।',
+            phone: '',
+            highlight: true
+          }
+        ]
+      },
+      {
+        id: 'lawyer',
+        title: 'আইনজীবী',
+        sub: 'আইনি পরামর্শ, দলিল ও কোর্ট সহায়তা',
+        icon: '⚖️',
+        keywords: 'আইনজীবী উকিল অ্যাডভোকেট advocate lawyer দলিল রেজিস্ট্রি',
+        items: [
+          {
+            name: 'অ্যাডভোকেট ও আইনি পরামর্শ কেন্দ্র',
+            tag: 'দেওয়ানি ও ফৌজদারি',
+            desc: 'জমিজমা সংক্রান্ত পরামর্শ, দলিল যাচাই, এফিডেভিট এবং চন্দনাইশ, পটিয়া ও চট্টগ্রাম জজ কোর্টের আইনজীবী সহায়তা।',
+            phone: '',
+            highlight: true
+          }
+        ]
+      },
+      {
+        id: 'electricity',
+        title: 'বিদ্যুৎ অফিস',
+        sub: 'পিডিবি অভিযোগ কেন্দ্র ও বিল সেবা',
+        icon: '⚡',
+        keywords: 'বিদ্যুৎ অফিস পিডিবি pdb পল্লী বিদ্যুৎ অভিযোগ 16999',
+        items: [
+          {
+            name: 'বিদ্যুৎ উন্নয়ন বোর্ড (পিডিবি) — দোহাজারী অভিযোগ কেন্দ্র',
+            tag: 'জরুরি বিদ্যুৎ সেবা',
+            desc: 'ট্রান্সফরমার সমস্যা, তার ছিঁড়ে যাওয়া বা বিদ্যুৎ বিভ্রাটের অভিযোগ জানাতে কল করুন ১৬৯৯৯ নম্বরে।',
+            phone: '16999',
+            highlight: true
+          },
+          {
+            name: 'প্রিপেইড মিটার ভেন্ডিং ও বিল পেমেন্ট',
+            tag: 'বিল সেবা',
+            desc: 'বিকাশ, নগদ, ইউসিবি UNET ও দোহাজারী বাজারের অনুমোদিত এজেন্ট পয়েন্ট থেকে প্রিপেইড মিটার রিচার্জ।',
+            phone: '16999'
+          }
+        ]
+      },
+      {
+        id: 'railway',
+        title: 'রেলওয়ে',
+        sub: 'দোহাজারী রেলস্টেশন ও ট্রেন সময়সূচী',
+        icon: '🚆',
+        keywords: 'রেলওয়ে ট্রেন দোহাজারী স্টেশন কক্সবাজার এক্সপ্রেস পর্যটক এক্সপ্রেস train',
+        items: [
+          {
+            name: 'দোহাজারী রেলওয়ে স্টেশন (চট্টগ্রাম–কক্সবাজার লাইন)',
+            tag: 'রেলওয়ে জংশন',
+            desc: 'চট্টগ্রাম–দোহাজারী–কক্সবাজার রেলপথের গুরুত্বপূর্ণ স্টেশন। কক্সবাজার এক্সপ্রেস, পর্যটক এক্সপ্রেস ও কমিউটার ট্রেন চলাচল তথ্য।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'অনলাইন ট্রেন টিকেট বুকিং (eticket.railway.gov.bd)',
+            tag: 'টিকেট তথ্য',
+            desc: 'বাংলাদেশ রেলওয়ের অফিসিয়াল ওয়েবসাইট বা Rail Sheba অ্যাপের মাধ্যমে ঘরে বসে টিকেট কাটুন।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'jewellers',
+        title: 'জুয়েলার্স',
+        sub: 'স্বর্ণ ও রৌপ্য অলংকার প্রতিষ্ঠান',
+        icon: '💍',
+        keywords: 'জুয়েলার্স স্বর্ণ সোনা রুপা গহনা jewellers gold',
+        items: [
+          {
+            name: 'দোহাজারী বাজার স্বর্ণ শিল্পালয় ও জুয়েলার্স মার্কেট',
+            tag: '২২ ও ২১ ক্যারেট হলমার্ক',
+            desc: 'বিয়ে ও অনুষ্ঠানের আধুনিক ডিজাইনের স্বর্ণ ও রৌপ্য অলংকার তৈরি ও বিক্রয় কেন্দ্র (দোহাজারী বাজার)।',
+            phone: '',
+            highlight: true
+          }
+        ]
+      },
+      {
+        id: 'hotel',
+        title: 'হোটেল ও রেস্টুরেন্ট',
+        sub: 'খাবার হোটেল, বিরিয়ানি ও মিষ্টান্ন',
+        icon: '🍽️',
+        keywords: 'হোটেল রেস্টুরেন্ট খাবার বিরিয়ানি কাচ্চি মিষ্টি ক্যাটারিং hotel restaurant',
+        items: [
+          {
+            name: 'দোহাজারী বাজার ও হাইওয়ে রেস্টুরেন্টসমূহ',
+            tag: 'সকাল-দুপুর-রাত',
+            desc: 'কাচ্চি বিরিয়ানি, চিকেন রোস্ট, দেশি মাছ-ভাত, পরোটা-চা ও ঐতিহ্যবাহী মিষ্টান্ন ভাণ্ডার।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'অনুষ্ঠান ও ঘরোয়া ক্যাটারিং সার্ভিস',
+            tag: 'অর্ডার সাপ্লাই',
+            desc: 'বিয়ে, মেজবান ও সামাজিক অনুষ্ঠানের জন্য বাবুর্চি ও ক্যাটারিং অর্ডার সুবিধা।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'courier',
+        title: 'কুরিয়ার সার্ভিস',
+        sub: 'সুন্দরবন, এসএ পরিবহন, স্টেডফাস্ট, পাঠাও',
+        icon: '🚚',
+        keywords: 'কুরিয়ার সার্ভিস সুন্দরবন এসএ পরিবহন স্টেডফাস্ট পাঠাও রেডএক্স courier parcel',
+        items: [
+          {
+            name: 'সুন্দরবন কুরিয়ার সার্ভিস ও এসএ পরিবহন — দোহাজারী শাখা',
+            tag: 'পার্সেল ও ডকুমেন্ট',
+            desc: 'সারাদেশে দ্রুত ডকুমেন্ট, ঔষধ ও পার্সেল পাঠানো ও গ্রহণের নির্ভরযোগ্য মাধ্যম (দোহাজারী বাজার)।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'Steadfast, Pathao ও RedX হোম ডেলিভারি হাব',
+            tag: 'অনলাইন ডেলিভারি',
+            desc: 'দোহাজারী পৌরসভার ৯টি ওয়ার্ডে ই-কমার্স ও ক্যাশ-অন-ডেলিভারি পার্সেল রিসিভ ও বুকিং পয়েন্ট।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'houserent',
+        title: 'বাসা ভাড়া',
+        sub: 'ফ্যামিলি বাসা, ব্যাচেলর ও দোকান ভাড়া',
+        icon: '🏘️',
+        keywords: 'বাসা ভাড়া ফ্ল্যাট মেস দোকান ভাড়া to let house rent',
+        items: [
+          {
+            name: 'দোহাজারী পৌরসভা ফ্যামিলি ফ্ল্যাট ও বাসা ভাড়া (To-Let)',
+            tag: 'ফ্যামিলি ও ব্যাচেলর',
+            desc: 'রেলস্টেশন রোড, হাসপাতাল এলাকা, জামিজুরি ও বাজার সংলগ্ন ২ ও ৩ রুমের টাইলসকৃত ফ্ল্যাট ও সেমি-পাকা বাসার তথ্য।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'আপনার বাসা বা দোকানের বিজ্ঞাপন দিন',
+            tag: 'ফ্রি লিস্টিং',
+            desc: 'উপরের "+ যুক্ত" বাটনে ক্লিক করে আপনার খালি বাসা বা দোকানের বিবরণ ও মোবাইল নম্বর আমাদের পাঠিয়ে দিন।',
+            phone: ''
+          }
+        ]
+      },
+      {
+        id: 'residential',
+        title: 'আবাসিক ও কমিউনিটি',
+        sub: 'আবাসিক সুবিধা ও কমিউনিটি সেন্টার',
+        icon: '🏢',
+        keywords: 'আবাসিক হোটেল কমিউনিটি সেন্টার কনভেনশন হল বিয়ের হল residential',
+        items: [
+          {
+            name: 'দোহাজারী কমিউনিটি সেন্টার ও কনভেনশন হল',
+            tag: 'সামাজিক অনুষ্ঠান',
+            desc: 'বিয়ে, আকিকা, সেমিনার ও সামাজিক অনুষ্ঠানের জন্য প্রশস্ত হলরুম ও ডেকোরেশন সুবিধা।',
+            phone: '',
+            highlight: true
+          },
+          {
+            name: 'আবাসিক বোর্ডিং ও গেস্ট হাউস তথ্য',
+            tag: 'থাকার ব্যবস্থা',
+            desc: 'দোহাজারী বাজার ও চন্দনাইশ সদরে আগত অতিথি ও ব্যবসায়ীদের থাকার আবাসিক ব্যবস্থা।',
+            phone: ''
+          }
+        ]
+      }
+    ];
+
+    let savedItems = JSON.parse(localStorage.getItem('amarDohazariSaved') || '[]');
+
+    function updateSavedBadge() {
+      document.getElementById('savedCount').textContent = savedItems.length;
+    }
+
+    function renderServices(list) {
+      const grid = document.getElementById('servicesGrid');
+      const empty = document.getElementById('emptyState');
+      const countPill = document.getElementById('visibleCount');
+
+      grid.innerHTML = '';
+      countPill.textContent = `${toBanglaNum(list.length)}টি সেবা`;
+
+      if (list.length === 0) {
+        empty.style.display = 'block';
+        return;
+      }
+      empty.style.display = 'none';
+
+      list.forEach(service => {
+        const card = document.createElement('div');
+        card.className = 'service-card';
+        card.onclick = () => openServiceModal(service.id);
+        card.innerHTML = `
+          <div class="service-icon-box">${service.icon}</div>
+          <div>
+            <div class="service-title">${service.title}</div>
+            <div class="service-sub">${service.sub}</div>
+          </div>
+          <button class="click-here-btn" type="button">দেখুন • Click</button>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function toBanglaNum(num) {
+      const map = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+      return String(num).replace(/\d/g, d => map[d]);
+    }
+
+    function filterServices() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      document.getElementById('clearSearchBtn').style.display = q ? 'block' : 'none';
+
+      if (!q) {
+        renderServices(SERVICES_DATA);
+        return;
+      }
+
+      const filtered = SERVICES_DATA.filter(s => {
+        const inTitle = s.title.toLowerCase().includes(q);
+        const inSub = s.sub.toLowerCase().includes(q);
+        const inKeys = s.keywords.toLowerCase().includes(q);
+        const inItems = s.items.some(it =>
+          it.name.toLowerCase().includes(q) || it.desc.toLowerCase().includes(q)
+        );
+        return inTitle || inSub || inKeys || inItems;
+      });
+
+      renderServices(filtered);
+    }
+
+    function quickFilter(keyword, btn) {
+      document.querySelectorAll('.q-tag').forEach(el => el.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+
+      const input = document.getElementById('searchInput');
+      if (keyword === 'all') {
+        input.value = '';
+      } else {
+        input.value = keyword;
+      }
+      filterServices();
+    }
+
+    function clearSearch() {
+      document.getElementById('searchInput').value = '';
+      document.querySelectorAll('.q-tag').forEach((el, idx) => {
+        el.classList.toggle('active', idx === 0);
+      });
+      filterServices();
+    }
+
+    function resetAll() {
+      clearSearch();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function focusSearch() {
+      const input = document.getElementById('searchInput');
+      input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      setTimeout(() => input.focus(), 250);
+    }
+
+    function openServiceModal(id) {
+      const service = SERVICES_DATA.find(s => s.id === id);
+      if (!service) return;
+
+      document.getElementById('modalIcon').textContent = service.icon;
+      document.getElementById('modalTitle').textContent = service.title;
+      document.getElementById('modalSubtitle').textContent = `${service.sub} • দোহাজারী`;
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = '';
+
+      service.items.forEach((item, idx) => {
+        const key = `${service.id}_${idx}`;
+        const isSaved = savedItems.some(s => s.key === key);
+
+        const div = document.createElement('div');
+        div.className = `listing-item ${item.highlight ? 'highlight' : ''}`;
+        div.innerHTML = `
+          <div class="listing-top">
+            <div class="listing-name">${item.name}</div>
+            <span class="listing-tag">${item.tag}</span>
+          </div>
+          <div class="listing-desc">${item.desc}</div>
+          <div class="listing-actions">
+            ${item.phone ? `<a href="tel:${item.phone}" class="btn-call">📞 কল করুন (${item.phone})</a>` : ''}
+            ${item.phone ? `<button class="btn-copy" onclick="copyText('${item.phone}')">📋 নম্বর কপি</button>` : ''}
+            <button class="btn-save ${isSaved ? 'saved' : ''}" onclick="toggleSave('${key}', '${escapeHtml(service.title)}', '${escapeHtml(item.name)}', '${escapeHtml(item.desc)}', '${item.phone || ''}', this)">
+              ${isSaved ? '★ সংরক্ষিত' : '☆ সংরক্ষণ করুন'}
             </button>
-            <a href="#emergency-section" class="flex flex-col items-center py-1 text-slate-600 hover:text-rose-600">
-                <i class="fa-solid fa-phone-volume text-base"></i>
-                <span class="text-[10px] font-semibold mt-0.5">জরুরি</span>
-            </a>
-            <button onclick="openSavedDrawer()" class="flex flex-col items-center py-1 text-slate-600 hover:text-emerald-700">
-                <i class="fa-solid fa-bookmark text-base"></i>
-                <span class="text-[10px] font-semibold mt-0.5">সংরক্ষিত</span>
-            </button>
-        </div>
-    </nav>
+          </div>
+        `;
+        body.appendChild(div);
+      });
 
-    <!-- MODAL 1: SAFE HEALTH DIAGNOSTIC TEST DIRECTORY -->
-    <div id="safeHealthModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden animate-fade-slide">
-            <div class="p-5 bg-gradient-to-r from-teal-700 to-emerald-700 text-white flex items-center justify-between">
-                <div>
-                    <h3 class="text-lg font-bold">সেইফ হেলথ ডায়াগনস্টিক সেন্টার — টেস্ট ও ফি</h3>
-                    <p class="text-xs text-emerald-100">দোহাজারী সদর, চট্টগ্রাম • প্রস্তুতির নিয়ম ও রিপোর্ট ডেলিভারি সময়</p>
-                </div>
-                <button onclick="closeModal('safeHealthModal')" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+      const addMoreBox = document.createElement('div');
+      addMoreBox.style.cssText = 'background:#f1f5f9; padding:12px; border-radius:12px; text-align:center; margin-top:4px;';
+      addMoreBox.innerHTML = `
+        <p style="font-size:12.5px; color:var(--muted); margin-bottom:8px;">এই ক্যাটাগরিতে নতুন কোনো নম্বর বা প্রতিষ্ঠান যুক্ত করতে চান?</p>
+        <button class="add-btn" onclick="openSubmitModal('${escapeHtml(service.title)}')">+ নতুন তথ্য পাঠান</button>
+      `;
+      body.appendChild(addMoreBox);
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function openSavedModal() {
+      document.getElementById('modalIcon').textContent = '🔖';
+      document.getElementById('modalTitle').textContent = 'সংরক্ষিত তথ্যসমূহ';
+      document.getElementById('modalSubtitle').textContent = `মোট ${toBanglaNum(savedItems.length)}টি তথ্য সংরক্ষিত আছে`;
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = '';
+
+      if (savedItems.length === 0) {
+        body.innerHTML = `
+          <div style="text-align:center; padding:28px 10px;">
+            <div style="font-size:34px; margin-bottom:8px;">🔖</div>
+            <p style="font-weight:700; margin-bottom:4px;">এখনো কোনো তথ্য সংরক্ষণ করা হয়নি</p>
+            <p style="font-size:13px; color:var(--muted);">যেকোনো সেবার ভেতরে ঢুকে "সংরক্ষণ করুন" বাটনে চাপলে তা এখানে জমা থাকবে।</p>
+          </div>
+        `;
+      } else {
+        savedItems.forEach(item => {
+          const div = document.createElement('div');
+          div.className = 'listing-item';
+          div.innerHTML = `
+            <div class="listing-top">
+              <div class="listing-name">${item.name}</div>
+              <span class="listing-tag">${item.category}</span>
             </div>
-            <div class="p-3.5 border-b border-slate-100 bg-slate-50">
-                <input type="text" id="safeTestSearch" placeholder="টেস্ট খুঁজুন (CBC, Lipid, TSH, USG, X-Ray, ECG)..." class="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white">
+            <div class="listing-desc">${item.desc}</div>
+            <div class="listing-actions">
+              ${item.phone ? `<a href="tel:${item.phone}" class="btn-call">📞 কল করুন (${item.phone})</a>` : ''}
+              <button class="btn-save saved" onclick="removeSaved('${item.key}')">✕ মুছে ফেলুন</button>
             </div>
-            <div id="safeTestList" class="p-4 overflow-y-auto custom-scroll space-y-2.5 flex-1"></div>
-        </div>
-    </div>
-
-    <!-- MODAL 2: BOOKING / HOME SAMPLE / SERIAL REQUEST -->
-    <div id="bookingModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl relative animate-fade-slide">
-            <button onclick="closeModal('bookingModal')" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600"><i class="fa-solid fa-xmark"></i></button>
-            <h3 class="text-lg font-bold text-slate-900 mb-1">বুকিং / সিরিয়াল রিকোয়েস্ট</h3>
-            <p id="bookingSubtitle" class="text-xs text-emerald-700 font-semibold mb-4"></p>
-            <form id="bookingForm" class="space-y-3">
-                <input type="text" id="bkName" required placeholder="রোগীর পূর্ণ নাম *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
-                <input type="tel" id="bkPhone" required placeholder="মোবাইল নম্বর (018XXXXXXXX) *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-en focus:ring-2 focus:ring-emerald-500 focus:outline-none">
-                <input type="text" id="bkAddress" placeholder="ঠিকানা / ওয়ার্ড (দোহাজারী)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
-                <button type="submit" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow transition">রিকোয়েস্ট কনফার্ম করুন</button>
-            </form>
-        </div>
-    </div>
-
-    <!-- MODAL 3: BLOOD DONOR REGISTRATION -->
-    <div id="bloodModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl relative animate-fade-slide">
-            <button onclick="closeModal('bloodModal')" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600"><i class="fa-solid fa-xmark"></i></button>
-            <h3 class="text-lg font-bold text-slate-900 mb-3"><i class="fa-solid fa-droplet text-rose-600 mr-1.5"></i>রক্তদাতা হিসেবে যুক্ত হোন</h3>
-            <form id="bloodForm" class="space-y-3">
-                <input type="text" id="bdName" required placeholder="আপনার নাম *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-rose-500 focus:outline-none">
-                <div class="grid grid-cols-2 gap-2.5">
-                    <select id="bdGroup" class="px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-en font-bold">
-                        <option>O+</option><option>O-</option><option>A+</option><option>A-</option>
-                        <option>B+</option><option>B-</option><option>AB+</option><option>AB-</option>
-                    </select>
-                    <input type="tel" id="bdPhone" required placeholder="মোবাইল নম্বর *" class="px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-en focus:ring-2 focus:ring-rose-500 focus:outline-none">
-                </div>
-                <input type="text" id="bdArea" required placeholder="এলাকা / ওয়ার্ড (যেমন: জামিরজুরি, চাগাচর) *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-rose-500 focus:outline-none">
-                <button type="submit" class="w-full py-3 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm shadow transition">তালিকায় যুক্ত হোন</button>
-            </form>
-        </div>
-    </div>
-
-    <!-- MODAL 4: ADD / UPDATE NEW LISTING -->
-    <div id="addModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl relative animate-fade-slide">
-            <button onclick="closeModal('addModal')" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600"><i class="fa-solid fa-xmark"></i></button>
-            <h3 class="text-lg font-bold text-slate-900 mb-1">+ তথ্য যুক্ত করুন / আপডেট করুন</h3>
-            <p class="text-xs text-slate-500 mb-4">নতুন ডাক্তার, দোকান, টেকনিশিয়ান বা জরুরি নম্বর যোগ করলে সাথে সাথেই সার্চে পাওয়া যাবে।</p>
-            <form id="addForm" class="space-y-3">
-                <select id="addCat" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold">
-                    <option value="doctor">বিশেষজ্ঞ ডাক্তার</option>
-                    <option value="local">স্থানীয় সার্ভিস / টেকনিশিয়ান / দোকান</option>
-                </select>
-                <input type="text" id="addName" required placeholder="নাম / প্রতিষ্ঠানের নাম *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
-                <input type="text" id="addArea" required placeholder="এলাকা / ওয়ার্ড (দোহাজারী) *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
-                <input type="tel" id="addPhone" required placeholder="মোবাইল নম্বর *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-en focus:ring-2 focus:ring-emerald-500 focus:outline-none">
-                <input type="text" id="addDesc" required placeholder="বিবরণ (বিভাগ / কাজের ধরন / সময়) *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
-                <button type="submit" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow transition">সংরক্ষণ করুন</button>
-            </form>
-        </div>
-    </div>
-
-    <!-- SAVED / BOOKMARKED DRAWER -->
-    <div id="savedBackdrop" onclick="closeSavedDrawer()" class="hidden fixed inset-0 z-50 bg-slate-900/50"></div>
-    <aside id="savedDrawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-sm bg-white shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
-        <div class="p-4 bg-teal-800 text-white flex items-center justify-between">
-            <h3 class="font-bold text-base"><i class="fa-solid fa-bookmark mr-2"></i>সংরক্ষিত তথ্য</h3>
-            <button onclick="closeSavedDrawer()" class="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
-        </div>
-        <div id="savedListBody" class="p-4 flex-1 overflow-y-auto custom-scroll space-y-2.5"></div>
-    </aside>
-
-    <!-- TOAST NOTIFICATION -->
-    <div id="toastBox" class="fixed bottom-20 lg:bottom-5 right-4 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
-        <div class="bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 flex items-center gap-2 text-xs sm:text-sm">
-            <i class="fa-solid fa-circle-check text-emerald-400"></i>
-            <span id="toastMsg">সফল হয়েছে</span>
-        </div>
-    </div>
-
-    <script>
-        // ==========================================================
-        // 1. MASTER A-TO-Z DATA FOR AMAR DOHAZARI
-        // ==========================================================
-        const wardsData = [
-            { no: "ওয়ার্ড ০১", areas: "লালুটিয়া ও সংলগ্ন এলাকা" },
-            { no: "ওয়ার্ড ০২", areas: "দিয়াকুল ও আশেপাশের মহল্লা" },
-            { no: "ওয়ার্ড ০৩", areas: "জামিরজুরি (স্কুল ও মাদ্রাসা এলাকা)" },
-            { no: "ওয়ার্ড ০৪", areas: "রায়জোয়ারা ও পূর্ব পাড়া" },
-            { no: "ওয়ার্ড ০৫", areas: "চাগাচর ও কৃষি এলাকা" },
-            { no: "ওয়ার্ড ০৬", areas: "দোহাজারী বাজার ও হাজারী টাওয়ার এলাকা" },
-            { no: "ওয়ার্ড ০৭", areas: "দোহাজারী রেলস্টেশন ও হাসপাতাল এলাকা" },
-            { no: "ওয়ার্ড ০৮", areas: "কিল্লাপাড়া ও বার্মা কলোনি এলাকা" },
-            { no: "ওয়ার্ড ০৯", areas: "ঈদপুকুরিয়া ও শঙ্খ তীরবর্তী এলাকা" }
-        ];
-
-        const safeHealthTests = [
-            { name: "CBC (Complete Blood Count)", bn: "রক্তের পূর্ণাঙ্গ পরীক্ষা", fee: "৪৫০ ৳", prep: "খালি পেটে থাকার প্রয়োজন নেই", time: "২-৩ ঘণ্টা" },
-            { name: "RBS / FBS (Blood Sugar)", bn: "ডায়াবেটিস পরীক্ষা", fee: "২০০ ৳", prep: "FBS-এর জন্য ৮-১০ ঘণ্টা খালি পেট", time: "১ ঘণ্টা" },
-            { name: "Lipid Profile", bn: "কোলেস্টেরল ও রক্তের চর্বি", fee: "১,০০০ ৳", prep: "১০-১২ ঘণ্টা খালি পেটে থাকতে হবে", time: "৪ ঘণ্টা" },
-            { name: "Serum Creatinine", bn: "কিডনির কার্যকারিতা", fee: "৪০০ ৳", prep: "বিশেষ প্রস্তুতি নেই", time: "২ ঘণ্টা" },
-            { name: "SGPT (ALT)", bn: "লিভার ফাংশন পরীক্ষা", fee: "৪৫০ ৳", prep: "বিশেষ প্রস্তুতি নেই", time: "২ ঘণ্টা" },
-            { name: "TSH / Thyroid Profile", bn: "থাইরয়েড হরমোন", fee: "৮০০ ৳", prep: "যেকোনো সময় দেওয়া যায়", time: "সেইম ডে" },
-            { name: "HBsAg (Screening)", bn: "হেপাটাইটিস-বি ভাইরাস", fee: "৫০০ ৳", prep: "বিশেষ প্রস্তুতি নেই", time: "২ ঘণ্টা" },
-            { name: "Urine R/E", bn: "প্রস্রাবের রুটিন পরীক্ষা", fee: "২৫০ ৳", prep: "সকালের প্রথম প্রস্রাব উত্তম", time: "১ ঘণ্টা" },
-            { name: "12-Lead Digital ECG", bn: "হার্টের ইসিজি পরীক্ষা", fee: "৩৫০ ৳", prep: "কোনো প্রস্তুতি নেই", time: "১৫ মিনিট" },
-            { name: "USG (Whole Abdomen / Pregnancy)", bn: "আল্ট্রাসনোগ্রাম", fee: "১,১০০ ৳", prep: "১ ঘণ্টা আগে ৩-৪ গ্লাস পানি পান করুন", time: "৩০ মিনিট" },
-            { name: "Digital X-Ray (Chest/Others)", bn: "ডিজিটাল এক্স-রে", fee: "৫০০ ৳", prep: "ধাতব অলংকার খুলে রাখতে হবে", time: "৩০ মিনিট" }
-        ];
-
-        const defaultDoctors = [
-            { id: "doc-1", name: "ডাঃ মোঃ তানভীরুল ইসলাম", deg: "MBBS, FCPS (Medicine)", dept: "মেডিসিন", chamber: "সেইফ হেলথ ডায়াগনস্টিক সেন্টার", time: "বিকাল ৪:৩০ – রাত ৮:৩০", today: true, phone: "01800-000101" },
-            { id: "doc-2", name: "ডাঃ ফারজানা আক্তার চৌধুরী", deg: "MBBS, DGO, FCPS (Gynae)", dept: "গাইনি ও প্রসূতি", chamber: "সেইফ হেলথ ডায়াগনস্টিক সেন্টার", time: "বিকাল ৪:০০ – রাত ৮:০০", today: true, phone: "01800-000101" },
-            { id: "doc-3", name: "ডাঃ সাইফুল ইসলাম", deg: "MBBS, DCH (শিশু রোগ)", dept: "শিশু", chamber: "দোহাজারী হাসপাতাল রোড চেম্বার", time: "বিকাল ৫:০০ – রাত ৮:৩০", today: true, phone: "01800-000203" },
-            { id: "doc-4", name: "ডাঃ মাহমুদুল হক", deg: "MBBS, MD (Cardiology)", dept: "হৃদরোগ", chamber: "সেইফ হেলথ ডায়াগনস্টিক সেন্টার", time: "সকাল ১০:০০ – দুপুর ২:০০", today: false, phone: "01800-000101" },
-            { id: "doc-5", name: "ডাঃ তাসনিম সুলতানা", deg: "MBBS, DDV (চর্ম ও অ্যালার্জি)", dept: "চর্ম ও যৌন", chamber: "সেইফ হেলথ ডায়াগনস্টিক সেন্টার", time: "বিকাল ৪:০০ – রাত ৮:০০", today: true, phone: "01800-000101" },
-            { id: "doc-6", name: "ডাঃ কামরুল হাসান", deg: "MBBS, MS (Orthopedics)", dept: "অর্থোপেডিক", chamber: "হাজারী টাওয়ার, দোহাজারী", time: "বিকাল ৫:০০ – রাত ৯:০০", today: false, phone: "01800-000205" },
-            { id: "doc-7", name: "ডাঃ নাজমুল হুদা", deg: "MBBS, DLO (ENT)", dept: "নাক-কান-গলা", chamber: "দোহাজারী বাজার চেম্বার", time: "বিকাল ৪:০০ – সন্ধ্যা ৭:৩০", today: false, phone: "01800-000206" },
-            { id: "doc-8", name: "ডাঃ রাকিবুল ইসলাম", deg: "BDS (ডেন্টাল সার্জন)", dept: "ডেন্টাল", chamber: "হাজারী শপিং সেন্টার, দোহাজারী", time: "সকাল ১০:০০ – রাত ৮:০০", today: true, phone: "01800-000208" }
-        ];
-
-        const defaultDonors = [
-            { id: "bd-1", name: "মোঃ ইমরান হোসেন", group: "O+", area: "হাজারী বাজার", phone: "01800-000301" },
-            { id: "bd-2", name: "তানভীর আহমেদ", group: "B+", area: "চাগাচর", phone: "01800-000302" },
-            { id: "bd-3", name: "মোঃ রাশেদ উদ্দিন", group: "A+", area: "জামিরজুরি", phone: "01800-000303" },
-            { id: "bd-4", name: "সাজ্জাদুল করিম", group: "AB+", area: "লালুটিয়া", phone: "01800-000304" },
-            { id: "bd-5", name: "আরিফুল ইসলাম", group: "O-", area: "কিল্লাপাড়া", phone: "01800-000305" },
-            { id: "bd-6", name: "মোঃ নাজিম উদ্দিন", group: "B-", area: "রায়জোয়ারা", phone: "01800-000306" },
-            { id: "bd-7", name: "ফয়সাল মাহমুদ", group: "A-", area: "দিয়াকুল", phone: "01800-000307" },
-            { id: "bd-8", name: "মোঃ জসিম উদ্দিন", group: "AB-", area: "ঈদপুকুরিয়া", phone: "01800-000308" }
-        ];
-
-        const defaultLocalServices = [
-            { id: "lc-1", name: "হোম সার্ভিস: ইলেকট্রিশিয়ান ও প্লাম্বার", area: "হাজারী বাজার ও পৌরসভা", desc: "ওয়্যারিং, আইপিএস, মোটর, পানির লাইন ও স্যানিটারি মেরামত", phone: "01800-000901" },
-            { id: "lc-2", name: "এসি, ফ্রিজ মেকানিক ও রাজমিস্ত্রি", area: "স্টেশন রোড, দোহাজারী", desc: "এসি সার্ভিসিং, ফ্রিজ গ্যাস রিফিল ও নির্মাণ মিস্ত্রি", phone: "01800-000902" },
-            { id: "lc-3", name: "কম্পিউটার ও অনলাইন আবেদন কেন্দ্র", area: "পৌরসভা ও বাজার এলাকা", desc: "জন্ম নিবন্ধন, পাসপোর্ট, এনআইডি, ভর্তি ও চাকরির আবেদন", phone: "01800-000903" },
-            { id: "lc-4", name: "দোহাজারী রেলওয়ে মাঠ ও স্কুল মাঠ", area: "রেলস্টেশন ও জামিরজুরি", desc: "স্থানীয় ফুটবল, ক্রিকেট টুর্নামেন্ট ও বিকেলের খেলাধুলা", phone: "" },
-            { id: "lc-5", name: "দোহাজারী সামাজিক ও স্বেচ্ছাসেবী যুব সংগঠন", area: "দোহাজারী পৌরসভা", desc: "রক্তদান, শীতবস্ত্র বিতরণ, পরিচ্ছন্নতা ও মানবিক সহায়তা", phone: "01800-000905" }
-        ];
-
-        // Storage Helpers
-        const loadLS = (k, fb) => { try { const r = localStorage.getItem(k); return r ? JSON.parse(r) : fb; } catch { return fb; } };
-        const saveLS = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
-
-        let doctors = loadLS("ad2_doctors", defaultDoctors);
-        let donors = loadLS("ad2_donors", defaultDonors);
-        let localServices = loadLS("ad2_local", defaultLocalServices);
-        let savedItems = loadLS("ad2_saved", []);
-
-        let activeDocDept = "সব";
-        let onlyTodayDocs = false;
-        let activeBloodGroup = "সব";
-
-        // ==========================================================
-        // 2. RENDER FUNCTIONS
-        // ==========================================================
-        function renderWards() {
-            document.getElementById("wardsGrid").innerHTML = wardsData.map(w => `
-                <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center gap-3">
-                    <span class="px-2.5 py-1 rounded-xl bg-teal-700 text-white text-xs font-bold shrink-0">${w.no}</span>
-                    <span class="text-xs sm:text-sm font-medium text-slate-700">${w.areas}</span>
-                </div>
-            `).join("");
-        }
-
-        function renderDoctorTabs() {
-            const depts = ["সব", "মেডিসিন", "গাইনি ও প্রসূতি", "শিশু", "হৃদরোগ", "চর্ম ও যৌন", "অর্থোপেডিক", "নাক-কান-গলা", "ডেন্টাল"];
-            document.getElementById("doctorDeptTabs").innerHTML = depts.map(d => `
-                <button onclick="setDocDept('${d}')" class="px-3 py-1.5 rounded-xl text-xs font-bold shrink-0 transition ${activeDocDept === d ? 'bg-teal-700 text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-teal-50'}">${d}</button>
-            `).join("");
-        }
-
-        function setDocDept(d) { activeDocDept = d; renderDoctorTabs(); renderDoctors(); }
-
-        function toggleTodayDoctors() {
-            onlyTodayDocs = !onlyTodayDocs;
-            const btn = document.getElementById("todayDoctorsBtn");
-            btn.className = onlyTodayDocs
-                ? "self-start sm:self-auto px-3.5 py-2 rounded-xl border border-amber-500 bg-amber-500 text-white text-xs sm:text-sm font-bold transition flex items-center gap-2"
-                : "self-start sm:self-auto px-3.5 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-800 text-xs sm:text-sm font-bold transition flex items-center gap-2";
-            renderDoctors();
-        }
-
-        function renderDoctors() {
-            const list = doctors.filter(d => (activeDocDept === "সব" || d.dept === activeDocDept) && (!onlyTodayDocs || d.today));
-            document.getElementById("doctorsGrid").innerHTML = list.length ? list.map(d => {
-                const saved = savedItems.some(s => s.id === d.id);
-                return `
-                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-start justify-between gap-2">
-                            <div class="flex flex-wrap gap-1">
-                                <span class="px-2 py-0.5 rounded-md bg-teal-100 text-teal-800 text-[11px] font-bold">${d.dept}</span>
-                                ${d.today ? '<span class="px-2 py-0.5 rounded-md bg-amber-100 text-amber-800 text-[11px] font-bold">আজ বসবেন</span>' : ''}
-                            </div>
-                            <button onclick="toggleSave('${d.id}','${d.name}','${d.phone}','${d.dept} • ${d.chamber}')" class="text-sm ${saved ? 'text-emerald-600' : 'text-slate-400 hover:text-emerald-600'}"><i class="fa-${saved ? 'solid' : 'regular'} fa-bookmark"></i></button>
-                        </div>
-                        <h4 class="font-bold text-slate-900 text-base mt-1.5">${d.name}</h4>
-                        <p class="text-[11px] text-slate-500 font-en">${d.deg}</p>
-                        <p class="text-xs text-slate-700 mt-2"><i class="fa-solid fa-hospital text-emerald-600 mr-1"></i>${d.chamber}</p>
-                        <p class="text-xs text-slate-600 mt-0.5"><i class="fa-regular fa-clock text-teal-600 mr-1"></i>${d.time}</p>
-                    </div>
-                    <div class="mt-3 pt-2.5 border-t border-slate-200/70 flex gap-2">
-                        <a href="tel:${d.phone.replace(/[^0-9+]/g,'')}" class="flex-1 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold text-center">কল</a>
-                        <button onclick="openBookingModal('ডাক্তার সিরিয়াল: ${d.name}')" class="flex-1 py-1.5 rounded-xl bg-white border border-emerald-300 text-emerald-700 hover:bg-emerald-50 text-xs font-bold">সিরিয়াল</button>
-                    </div>
-                </div>`;
-            }).join("") : `<p class="col-span-full text-center text-sm text-slate-500 py-6">এই ফিল্টারে কোনো ডাক্তার পাওয়া যায়নি।</p>`;
-        }
-
-        function renderBloodTabs() {
-            const groups = ["সব", "A+", "A-", "B+", "B-", "O+", "O-", "AB+", "AB-"];
-            document.getElementById("bloodGroupTabs").innerHTML = groups.map(g => `
-                <button onclick="setBloodGroup('${g}')" class="px-3 py-1 rounded-xl text-xs font-bold font-en transition ${activeBloodGroup === g ? 'bg-rose-600 text-white' : 'bg-rose-50 text-rose-700 hover:bg-rose-100'}">${g}</button>
-            `).join("");
-        }
-
-        function setBloodGroup(g) { activeBloodGroup = g; renderBloodTabs(); renderDonors(); }
-
-        function renderDonors() {
-            const list = donors.filter(d => activeBloodGroup === "সব" || d.group === activeBloodGroup);
-            document.getElementById("bloodDonorsGrid").innerHTML = list.map(d => `
-                <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center justify-between gap-2">
-                    <div>
-                        <h4 class="font-bold text-slate-900 text-sm">${d.name}</h4>
-                        <p class="text-xs text-slate-500">${d.area}</p>
-                        <a href="tel:${d.phone.replace(/[^0-9+]/g,'')}" class="text-xs font-bold text-rose-600 font-en mt-1 inline-block"><i class="fa-solid fa-phone mr-1"></i>${d.phone}</a>
-                    </div>
-                    <span class="w-9 h-9 rounded-xl bg-rose-600 text-white font-bold font-en text-xs flex items-center justify-center shrink-0">${d.group}</span>
-                </div>
-            `).join("");
-        }
-
-        function renderLocalServices() {
-            document.getElementById("localServicesGrid").innerHTML = localServices.map(s => `
-                <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <h4 class="font-bold text-slate-900 text-sm sm:text-base">${s.name}</h4>
-                        <p class="text-xs text-slate-500 mt-0.5"><i class="fa-solid fa-location-dot text-emerald-600 mr-1"></i>${s.area}</p>
-                        <p class="text-xs text-slate-600 mt-1.5">${s.desc}</p>
-                    </div>
-                    ${s.phone ? `<div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between"><span class="text-[11px] text-amber-700">নম্বর আপডেটযোগ্য</span><a href="tel:${s.phone.replace(/[^0-9+]/g,'')}" class="px-3 py-1 rounded-xl bg-emerald-600 text-white text-xs font-bold">কল করুন</a></div>` : ''}
-                </div>
-            `).join("");
-        }
-
-        // ==========================================================
-        // 3. GLOBAL INSTANT LIVE SEARCH (ALL 9 A-TO-Z CATEGORIES)
-        // ==========================================================
-        function getGlobalIndex() {
-            const idx = [
-                { cat: "পরিচিতি ও ইতিহাস", name: "দোহাজারী পৌরসভা (প্রতিষ্ঠা ২০১৭, ৯টি ওয়ার্ড, পোস্ট কোড ৪৩৮২)", sub: "চন্দনাইশ, চট্টগ্রাম • চট্টগ্রাম-১৪ আসন", target: "#overview-section", keys: "পৌরসভা ইতিহাস ওয়ার্ড 4382 ৪৩৮২ চন্দনাইশ চট্টগ্রাম" },
-                { cat: "দর্শনীয় স্থান ও নদী", name: "শঙ্খ নদী (সাঙ্গু নদী) ও শঙ্খ সেতু (৬-লেন ব্রিজ)", sub: "সূর্যাস্ত, নৌকা ভ্রমণ ও দক্ষিণ চট্টগ্রামের প্রবেশদ্বার", target: "#tourism-section", keys: "শঙ্খ নদী সাঙ্গু ব্রিজ সেতু sangu river bridge" },
-                { cat: "মেডিকেল (Featured)", name: "Safe Health Diagnostic Centre (সেইফ হেলথ ডায়াগনস্টিক সেন্টার)", sub: "দোহাজারী সদর • টেস্ট, USG, X-Ray, ECG ও হোম স্যাম্পল", action: "safeHealth", phone: "01800-000101", keys: "safe health diagnostic সেইফ হেলথ ডায়াগনস্টিক ল্যাব" },
-                { cat: "সরকারি হাসপাতাল", name: "দোহাজারী ৩১ শয্যা বিশিষ্ট হাসপাতাল", sub: "২৪ ঘণ্টা জরুরি বিভাগ, বহির্বিভাগ ও মাতৃস্বাস্থ্য", target: "#medical-section", phone: "01730-324411", keys: "হাসপাতাল hospital 31 bed সরকারি" },
-                { cat: "যাতায়াত (রেলপথ)", name: "দোহাজারী রেলওয়ে স্টেশন (১৯৩১ – চট্টগ্রাম-কক্সবাজার রেলপথ)", sub: "সৈকত ও প্রবাল এক্সপ্রেস • eticket.railway.gov.bd", target: "#transport-section", keys: "রেলস্টেশন ট্রেন railway station train কক্সবাজার" },
-                { cat: "অর্থনীতি ও বাজার", name: "দোহাজারী কাঁচাবাজার (দক্ষিণ চট্টগ্রামের বৃহত্তম সবজি আড়ত)", sub: "শঙ্খের চরের সবজি, পেয়ারা, লেবু ও হাজারী টাওয়ার", target: "#economy-section", keys: "সবজি বাজার আড়ত কাঁচাবাজার পেয়ারা হাজারী টাওয়ার" },
-                { cat: "শিল্প ও বিদ্যুৎ", name: "দোহাজারী-কালিয়াইশ ১০০ মেগাওয়াট পিকিং পাওয়ার প্ল্যান্ট", sub: "জাতীয় গ্রিডে বিদ্যুৎ উৎপাদন কেন্দ্র", target: "#economy-section", keys: "বিদ্যুৎ power plant 100 mw পাওয়ার প্ল্যান্ট" },
-                { cat: "শিক্ষাপ্রতিষ্ঠান", name: "জামিজুরী আ. রহমান উচ্চ বিদ্যালয়, বালিকা বিদ্যালয় ও মাদ্রাসা", sub: "নিকটবর্তী: গাছবাড়িয়া সরকারি কলেজ ও বিজিসি ট্রাস্ট ইউনিভার্সিটি", target: "#education-section", keys: "স্কুল কলেজ মাদ্রাসা school college bgc university" },
-                { cat: "ব্যাংক ও ডাকঘর", name: "দোহাজারী ডাকঘর (৪৩৮২), সোনালী, ইসলামী, পূবালী ও ডাচ-বাংলা ব্যাংক", sub: "এটিএম, বিকাশ-নগদ, সুন্দরবন ও এসএ পরিবহন কুরিয়ার", target: "#finance-section", keys: "ব্যাংক bank atm ডাকঘর post office 4382 ৪৩৮২ কুরিয়ার" },
-                { cat: "জরুরি হটলাইন", name: "জাতীয় জরুরি সেবা (৯৯৯), স্বাস্থ্য (১৬২৬৩), দুদক (১০৬), নারী (১০৯)", sub: "দোহাজারী পৌরসভা, হাইওয়ে থানা, চন্দনাইশ থানা ও পল্লী বিদ্যুৎ", target: "#emergency-section", phone: "999", keys: "999 ৯৯৯ 16263 থানা পুলিশ ফায়ার বিদ্যুৎ জরুরি" }
-            ];
-            wardsData.forEach(w => idx.push({ cat: "পৌরসভা ওয়ার্ড", name: `${w.no} — ${w.areas}`, sub: "দোহাজারী পৌরসভা", target: "#overview-section", keys: `ওয়ার্ড ward ${w.no} ${w.areas}` }));
-            safeHealthTests.forEach(t => idx.push({ cat: "টেস্ট ও ফি (Safe Health)", name: `${t.name} (${t.fee})`, sub: `${t.bn} • রিপোর্ট: ${t.time}`, action: "safeHealth", phone: "01800-000101", keys: `${t.name} ${t.bn} cbc test fee` }));
-            doctors.forEach(d => idx.push({ cat: `ডাক্তার (${d.dept})`, name: d.name, sub: `${d.chamber} • ${d.time}`, target: "#doctors-box", phone: d.phone, keys: `${d.name} ${d.dept} ${d.deg} doctor ডাক্তার` }));
-            donors.forEach(b => idx.push({ cat: `রক্তদাতা (${b.group})`, name: `${b.name} (${b.group})`, sub: b.area, target: "#blood-box", phone: b.phone, keys: `${b.name} ${b.group} ${b.area} blood রক্তদাতা` }));
-            localServices.forEach(s => idx.push({ cat: "স্থানীয় সার্ভিস", name: s.name, sub: `${s.area} • ${s.desc}`, target: "#community-section", phone: s.phone, keys: `${s.name} ${s.area} ${s.desc}` }));
-            return idx;
-        }
-
-        const gInput = document.getElementById("globalSearchInput");
-        const gDrop = document.getElementById("globalSearchDropdown");
-        const gClear = document.getElementById("clearGlobalBtn");
-
-        function runGlobalSearch(qRaw) {
-            const q = qRaw.toLowerCase().trim();
-            if (!q) { gDrop.classList.add("hidden"); gClear.classList.add("hidden"); return; }
-            gClear.classList.remove("hidden");
-
-            const matches = getGlobalIndex().filter(i =>
-                i.name.toLowerCase().includes(q) || i.sub.toLowerCase().includes(q) || i.cat.toLowerCase().includes(q) || i.keys.toLowerCase().includes(q)
-            ).slice(0, 12);
-
-            if (!matches.length) {
-                gDrop.innerHTML = `<div class="p-5 text-center text-sm text-slate-500">"${qRaw}" দিয়ে কোনো তথ্য পাওয়া যায়নি।</div>`;
-            } else {
-                gDrop.innerHTML = `<div class="p-2 divide-y divide-slate-100">${matches.map(m => `
-                    <div class="p-2.5 hover:bg-emerald-50 rounded-xl flex items-center justify-between gap-2 transition">
-                        <div class="cursor-pointer flex-1" onclick="${m.action === 'safeHealth' ? 'openSafeHealthModal()' : `jumpTo('${m.target}')`}">
-                            <span class="text-[10px] font-bold text-teal-700 bg-teal-50 px-2 py-0.5 rounded">${m.cat}</span>
-                            <p class="font-bold text-sm text-slate-900 mt-0.5">${m.name}</p>
-                            <p class="text-xs text-slate-500 line-clamp-1">${m.sub}</p>
-                        </div>
-                        ${m.phone ? `<a href="tel:${m.phone.replace(/[^0-9+]/g,'')}" class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-bold shrink-0">কল</a>` : ''}
-                    </div>
-                `).join("")}</div>`;
-            }
-            gDrop.classList.remove("hidden");
-        }
-
-        gInput.addEventListener("input", e => runGlobalSearch(e.target.value));
-        gClear.addEventListener("click", () => { gInput.value = ""; gDrop.classList.add("hidden"); gClear.classList.add("hidden"); gInput.focus(); });
-        document.addEventListener("click", e => { if (!document.getElementById("globalSearchWrapper").contains(e.target)) gDrop.classList.add("hidden"); });
-
-        function quickSearch(term) { gInput.value = term; runGlobalSearch(term); gInput.focus(); }
-        function triggerGlobalSearch() { gInput.value.trim() ? runGlobalSearch(gInput.value) : gInput.focus(); }
-        function scrollToSearch() { window.scrollTo({ top: 0, behavior: "smooth" }); setTimeout(() => gInput.focus(), 350); }
-        function jumpTo(sel) { gDrop.classList.add("hidden"); const el = document.querySelector(sel); if (el) el.scrollIntoView({ behavior: "smooth" }); }
-
-        // ==========================================================
-        // 4. MODALS, BOOKMARKS & FORMS
-        // ==========================================================
-        function openSafeHealthModal() {
-            gDrop.classList.add("hidden");
-            document.getElementById("safeTestSearch").value = "";
-            renderSafeTests("");
-            document.getElementById("safeHealthModal").classList.remove("hidden");
-        }
-        function renderSafeTests(q) {
-            const term = q.toLowerCase().trim();
-            const list = safeHealthTests.filter(t => t.name.toLowerCase().includes(term) || t.bn.toLowerCase().includes(term));
-            document.getElementById("safeTestList").innerHTML = list.map(t => `
-                <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                    <div>
-                        <p class="font-bold text-sm text-slate-900 font-en">${t.name}</p>
-                        <p class="text-xs text-slate-600">${t.bn} • রিপোর্ট: ${t.time}</p>
-                        <p class="text-[11px] text-amber-700 mt-0.5"><i class="fa-solid fa-circle-info mr-1"></i>প্রস্তুতি: ${t.prep}</p>
-                    </div>
-                    <div class="flex items-center gap-2 shrink-0">
-                        <span class="px-3 py-1 rounded-xl bg-emerald-100 text-emerald-800 font-bold text-sm">${t.fee}</span>
-                        <button onclick="closeModal('safeHealthModal'); openBookingModal('টেস্ট বুকিং: ${t.name}')" class="px-3 py-1.5 rounded-xl bg-teal-700 text-white text-xs font-bold">বুক</button>
-                    </div>
-                </div>
-            `).join("") || `<p class="text-center text-sm text-slate-500 py-6">কোনো টেস্ট পাওয়া যায়নি।</p>`;
-        }
-        document.getElementById("safeTestSearch").addEventListener("input", e => renderSafeTests(e.target.value));
-
-        function openBookingModal(title) {
-            document.getElementById("bookingSubtitle").textContent = title;
-            document.getElementById("bookingModal").classList.remove("hidden");
-        }
-        function openBloodModal() { document.getElementById("bloodModal").classList.remove("hidden"); }
-        function openAddModal(cat = "doctor") { document.getElementById("addCat").value = cat; document.getElementById("addModal").classList.remove("hidden"); }
-        function closeModal(id) { document.getElementById(id).classList.add("hidden"); }
-
-        document.getElementById("bookingForm").addEventListener("submit", e => {
-            e.preventDefault();
-            e.target.reset();
-            closeModal("bookingModal");
-            showToast("আপনার রিকোয়েস্ট গ্রহণ করা হয়েছে! শীঘ্রই কল করা হবে।");
+          `;
+          body.appendChild(div);
         });
+      }
 
-        document.getElementById("bloodForm").addEventListener("submit", e => {
-            e.preventDefault();
-            donors.unshift({
-                id: "bd-" + Date.now(),
-                name: document.getElementById("bdName").value.trim(),
-                group: document.getElementById("bdGroup").value,
-                phone: document.getElementById("bdPhone").value.trim(),
-                area: document.getElementById("bdArea").value.trim()
-            });
-            saveLS("ad2_donors", donors);
-            renderDonors();
-            e.target.reset();
-            closeModal("bloodModal");
-            showToast("ধন্যবাদ! আপনি দোহাজারী রক্তদাতা তালিকায় যুক্ত হয়েছেন।");
-        });
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
 
-        document.getElementById("addForm").addEventListener("submit", e => {
-            e.preventDefault();
-            const cat = document.getElementById("addCat").value;
-            const name = document.getElementById("addName").value.trim();
-            const area = document.getElementById("addArea").value.trim();
-            const phone = document.getElementById("addPhone").value.trim();
-            const desc = document.getElementById("addDesc").value.trim();
+    function openSubmitModal(defaultCat = '') {
+      document.getElementById('modalIcon').textContent = '➕';
+      document.getElementById('modalTitle').textContent = 'নতুন তথ্য যুক্ত করুন';
+      document.getElementById('modalSubtitle').textContent = 'দোহাজারীর যেকোনো সেবা বা প্রতিষ্ঠানের তথ্য পাঠান';
 
-            if (cat === "doctor") {
-                doctors.unshift({ id: "doc-" + Date.now(), name, deg: desc, dept: "মেডিসিন", chamber: area, time: "কল করে জানুন", today: true, phone });
-                saveLS("ad2_doctors", doctors);
-                renderDoctors();
-            } else {
-                localServices.unshift({ id: "lc-" + Date.now(), name, area, desc, phone });
-                saveLS("ad2_local", localServices);
-                renderLocalServices();
-            }
-            e.target.reset();
-            closeModal("addModal");
-            showToast("নতুন তথ্য যুক্ত হয়েছে এবং এখন সার্চে পাওয়া যাবে!");
-        });
+      const options = SERVICES_DATA.map(s =>
+        `<option value="${s.title}" ${s.title === defaultCat ? 'selected' : ''}>${s.title}</option>`
+      ).join('');
 
-        // Bookmarks
-        function toggleSave(id, name, phone, sub) {
-            const i = savedItems.findIndex(x => x.id === id);
-            if (i >= 0) { savedItems.splice(i, 1); showToast("সংরক্ষিত তালিকা থেকে সরানো হয়েছে"); }
-            else { savedItems.push({ id, name, phone, sub }); showToast("সংরক্ষিত তালিকায় যুক্ত হয়েছে"); }
-            saveLS("ad2_saved", savedItems);
-            document.getElementById("savedCountBadge").textContent = savedItems.length;
-            renderDoctors();
-            renderSavedDrawer();
-        }
-        function openSavedDrawer() {
-            renderSavedDrawer();
-            document.getElementById("savedBackdrop").classList.remove("hidden");
-            document.getElementById("savedDrawer").classList.remove("translate-x-full");
-        }
-        function closeSavedDrawer() {
-            document.getElementById("savedBackdrop").classList.add("hidden");
-            document.getElementById("savedDrawer").classList.add("translate-x-full");
-        }
-        function renderSavedDrawer() {
-            const body = document.getElementById("savedListBody");
-            body.innerHTML = savedItems.length ? savedItems.map(s => `
-                <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2">
-                    <div>
-                        <p class="font-bold text-sm text-slate-900">${s.name}</p>
-                        <p class="text-xs text-slate-500">${s.sub}</p>
-                    </div>
-                    <div class="flex gap-1.5 shrink-0">
-                        <a href="tel:${s.phone.replace(/[^0-9+]/g,'')}" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-bold">কল</a>
-                        <button onclick="toggleSave('${s.id}')" class="p-1.5 rounded-lg bg-slate-200 text-slate-600"><i class="fa-solid fa-trash text-xs"></i></button>
-                    </div>
-                </div>
-            `).join("") : `<p class="text-center text-sm text-slate-400 py-10">এখনও কোনো তথ্য সংরক্ষিত নেই।</p>`;
-        }
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="submitNewInfo(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <div class="form-group">
+            <label>সেবার ক্যাটাগরি নির্বাচন করুন</label>
+            <select id="subCat" required>${options}</select>
+          </div>
+          <div class="form-group">
+            <label>প্রতিষ্ঠান / ডাক্তার / ব্যক্তির নাম *</label>
+            <input type="text" id="subName" placeholder="যেমন: সেইফ হেলথ ডায়াগনস্টিক সেন্টার" required />
+          </div>
+          <div class="form-group">
+            <label>মোবাইল নম্বর *</label>
+            <input type="tel" id="subPhone" placeholder="যেমন: 01XXXXXXXXX" required />
+          </div>
+          <div class="form-group">
+            <label>ঠিকানা ও বিস্তারিত সময়সূচী</label>
+            <textarea id="subDesc" rows="3" placeholder="যেমন: দোহাজারী বাজার, প্রতিদিন সকাল ৯টা - রাত ৯টা"></textarea>
+          </div>
+          <button type="submit" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            হোয়াটসঅ্যাপে তথ্য পাঠান 📤
+          </button>
+        </form>
+      `;
 
-        let toastTimer;
-        function showToast(msg) {
-            const box = document.getElementById("toastBox");
-            document.getElementById("toastMsg").textContent = msg;
-            box.classList.remove("translate-y-24", "opacity-0");
-            clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => box.classList.add("translate-y-24", "opacity-0"), 3000);
-        }
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
 
-        // Init
-        window.addEventListener("DOMContentLoaded", () => {
-            renderWards();
-            renderDoctorTabs();
-            renderDoctors();
-            renderBloodTabs();
-            renderDonors();
-            renderLocalServices();
-            document.getElementById("savedCountBadge").textContent = savedItems.length;
-        });
-    </script>
+    function submitNewInfo(e) {
+      e.preventDefault();
+      const cat = document.getElementById('subCat').value;
+      const name = document.getElementById('subName').value.trim();
+      const phone = document.getElementById('subPhone').value.trim();
+      const desc = document.getElementById('subDesc').value.trim();
+
+      const msg = `*আমার দোহাজারী — নতুন তথ্য সংযোজন*%0A• ক্যাটাগরি: ${encodeURIComponent(cat)}%0A• নাম: ${encodeURIComponent(name)}%0A• মোবাইল: ${encodeURIComponent(phone)}%0A• বিবরণ: ${encodeURIComponent(desc || 'প্রযোজ্য নয়')}`;
+      window.open(`https://wa.me/?text=${msg}`, '_blank');
+      showToast('হোয়াটসঅ্যাপ শেয়ার পেজ খোলা হচ্ছে...');
+      closeModal();
+    }
+
+    function toggleSave(key, category, name, desc, phone, btn) {
+      const idx = savedItems.findIndex(s => s.key === key);
+      if (idx > -1) {
+        savedItems.splice(idx, 1);
+        btn.classList.remove('saved');
+        btn.textContent = '☆ সংরক্ষণ করুন';
+        showToast('সংরক্ষিত তালিকা থেকে সরানো হয়েছে');
+      } else {
+        savedItems.push({ key, category, name, desc, phone });
+        btn.classList.add('saved');
+        btn.textContent = '★ সংরক্ষিত';
+        showToast('তথ্যটি সংরক্ষণ করা হয়েছে!');
+      }
+      localStorage.setItem('amarDohazariSaved', JSON.stringify(savedItems));
+      updateSavedBadge();
+    }
+
+    function removeSaved(key) {
+      savedItems = savedItems.filter(s => s.key !== key);
+      localStorage.setItem('amarDohazariSaved', JSON.stringify(savedItems));
+      updateSavedBadge();
+      openSavedModal();
+      showToast('মুছে ফেলা হয়েছে');
+    }
+
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast(`কপি হয়েছে: ${text}`);
+      }).catch(() => {
+        showToast(`নম্বর: ${text}`);
+      });
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2400);
+    }
+
+    function closeModal() {
+      document.getElementById('modalBackdrop').classList.remove('open');
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === 'modalBackdrop') closeModal();
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/'/g, "\'").replace(/"/g, '&quot;');
+    }
+
+    // Initial Render
+    updateSavedBadge();
+    renderServices(SERVICES_DATA);
+  </script>
 </body>
 </html>
