@@ -887,15 +887,25 @@
     .creator-pill {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 10px;
       background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(250, 204, 21, 0.5);
+      border: 1px solid rgba(250, 204, 21, 0.55);
       color: #fde047;
       font-size: 14px;
       font-weight: 700;
-      padding: 6px 18px;
+      padding: 5px 16px 5px 6px;
       border-radius: 999px;
       letter-spacing: 0.3px;
+    }
+    .creator-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      object-fit: cover;
+      object-position: top center;
+      border: 2px solid #fde047;
+      background: #ffffff;
+      flex-shrink: 0;
     }
     .footer-admin-btn {
       background: rgba(15, 23, 42, 0.35);
@@ -1684,7 +1694,7 @@
       <div class="footer-title">আমার দোহাজারী (Amar Dohazari)</div>
       <div class="footer-sub">দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম • পোস্ট কোড: ৪৩৮২</div>
       <div class="footer-actions">
-        <div class="creator-pill">Created by Tazim Ullah</div>
+        <div class="creator-pill"><img src="tazim.jpg" alt="Tazim Ullah" class="creator-avatar" onerror="this.style.display='none'" /><span>Developed By Tazim Ullah</span></div>
         <button class="footer-admin-btn" id="footerAdminBtn" onclick="handleAdminButtonClick()">🔐 Admin Login</button>
       </div>
     </footer>
