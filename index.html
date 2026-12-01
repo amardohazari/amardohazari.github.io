@@ -639,6 +639,54 @@
       border-radius: 999px;
     }
 
+    /* Blood Group Filter Tabs inside Blood Donor Modal */
+    .blood-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 8px 10px;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 12px;
+    }
+    .blood-tab-btn {
+      background: #ffffff;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .blood-tab-btn.active {
+      background: #dc2626;
+      color: #ffffff;
+      border-color: #dc2626;
+    }
+    .blood-group-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(90deg, #fee2e2, #fef2f2);
+      border-left: 4px solid #dc2626;
+      color: #7f1d1d;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    .blood-group-count {
+      background: #dc2626;
+      color: #fff;
+      font-size: 11px;
+      padding: 1px 8px;
+      border-radius: 999px;
+    }
+
     /* Detailed A-to-Z Accordion Sections (Collapsible Title Cards) */
     .atoz-wrapper {
       display: flex;
@@ -991,6 +1039,11 @@
       border-radius: 6px;
       white-space: nowrap;
     }
+    .listing-tag.blood-badge {
+      background: #fee2e2;
+      color: #b91c1c;
+      font-size: 12px;
+    }
     .listing-desc {
       font-size: 13px;
       color: var(--muted);
@@ -1241,7 +1294,7 @@
 
     <div class="search-wrap">
       <span>🔍</span>
-      <input type="text" id="searchInput" placeholder="যেকোনো কিছু সার্চ করুন: Safe Health, CBC, শঙ্খ নদী, সবজি আড়ত, ট্রেন..." oninput="filterAll()" />
+      <input type="text" id="searchInput" placeholder="যেকোনো কিছু সার্চ করুন: Safe Health, CBC, রক্তদাতা, শঙ্খ নদী, ট্রেন..." oninput="filterAll()" />
       <button class="clear-search" id="clearSearchBtn" onclick="clearSearch()">✕</button>
       <button class="search-submit" onclick="filterAll()">খুঁজুন</button>
     </div>
@@ -1694,6 +1747,43 @@
     const LISTINGS_COL = "dohazari_listings";
     const CATEGORIES_COL = "dohazari_categories";
 
+    const BLOOD_DONORS_LIST = [
+      // B+
+      { name: 'মোঃ আসাদ', bloodGroup: 'B+', phone: '01875526607', phoneDisplay: '01875-526607', role: 'রক্তদাতা' },
+      { name: 'নোমান', bloodGroup: 'B+', phone: '018433956765', phoneDisplay: '01843-3956765', role: 'রক্তদাতা' },
+      { name: 'শফিক', bloodGroup: 'B+', phone: '01811814771', phoneDisplay: '01811-814771', role: 'রক্তদাতা' },
+      { name: 'সিফাত তুহিন', bloodGroup: 'B+', phone: '01530184779', phoneDisplay: '01530-184779', role: 'রক্তদাতা' },
+      { name: 'শামীম', bloodGroup: 'B+', phone: '01404519775', phoneDisplay: '01404-519775', role: 'রক্তদাতা' },
+      // O+
+      { name: 'রাফি', bloodGroup: 'O+', phone: '01823903613', phoneDisplay: '01823-903613', role: 'রক্তদাতা' },
+      { name: 'জুয়েল', bloodGroup: 'O+', phone: '01910176560', phoneDisplay: '01910-176560', role: 'রক্তদাতা' },
+      { name: 'ইসফাত', bloodGroup: 'O+', phone: '01870698342', phoneDisplay: '01870-698342', role: 'রক্তদাতা' },
+      { name: 'শাহাবুদ্দিন', bloodGroup: 'O+', phone: '01890640219', phoneDisplay: '01890-640219', role: 'রক্তদাতা' },
+      // A+
+      { name: 'জসিম', bloodGroup: 'A+', phone: '01866331211', phoneDisplay: '01866-331211', role: 'রক্তদাতা' },
+      { name: 'মিযান', bloodGroup: 'A+', phone: '01601454124', phoneDisplay: '01601-454124', role: 'রক্তদাতা' },
+      // AB+
+      { name: 'সুজন', bloodGroup: 'AB+', phone: '01973072087', phoneDisplay: '01973-072087', role: 'রক্তদাতা' },
+      // B-
+      { name: 'জাবের', bloodGroup: 'B-', phone: '01858577604', phoneDisplay: '01858-577604', role: 'রক্তদাতা' },
+      // O-
+      { name: 'শাহেদ', bloodGroup: 'O-', phone: '01856190438', phoneDisplay: '01856-190438', role: 'রক্তদাতা' },
+      // A-
+      { name: 'আরমান', bloodGroup: 'A-', phone: '01940089295', phoneDisplay: '01940-089295', role: 'রক্তদাতা' },
+      // প্রতিনিধি
+      { name: 'প্রতিনিধি', bloodGroup: 'প্রতিনিধি', phone: '01825283255', phoneDisplay: '01825-283255', role: 'প্রতিনিধি' },
+      { name: 'গিয়াস উদ্দিন', bloodGroup: 'প্রতিনিধি', phone: '01828752021', phoneDisplay: '01828-752021', role: 'প্রতিনিধি' },
+      { name: 'মামুনুর রশীদ', bloodGroup: 'প্রতিনিধি', phone: '01316768639', phoneDisplay: '01316-768639', role: 'প্রতিনিধি' },
+      { name: 'খোরশেদ আলী', bloodGroup: 'প্রতিনিধি', phone: '01874244423', phoneDisplay: '01874-244423', role: 'প্রতিনিধি' },
+      { name: 'কাজী রাহাত', bloodGroup: 'প্রতিনিধি', phone: '01955620117', phoneDisplay: '01955-620117', role: 'প্রতিনিধি' },
+      { name: 'এস.এম ইদ্রিস', bloodGroup: 'প্রতিনিধি', phone: '01737266563', phoneDisplay: '01737-266563', role: 'প্রতিনিধি' },
+      { name: 'আজিম উদ্দিন', bloodGroup: 'প্রতিনিধি', phone: '01859584778', phoneDisplay: '01859-584778', role: 'প্রতিনিধি' },
+      { name: 'মোঃ জুয়েল', bloodGroup: 'প্রতিনিধি', phone: '01537699232', phoneDisplay: '01537-699232', role: 'প্রতিনিধি' },
+      { name: 'হানিফ সুজন', bloodGroup: 'প্রতিনিধি', phone: '01855550333', phoneDisplay: '01855-550333', role: 'প্রতিনিধি' }
+    ];
+
+    const BLOOD_GROUP_ORDER = ['B+', 'O+', 'A+', 'AB+', 'B-', 'O-', 'A-', 'A-', 'AB-', 'প্রতিনিধি'].filter((v, i, a) => a.indexOf(v) === i);
+
     const DEFAULT_SERVICES = [
       {
         id: 'dohazari',
@@ -1770,24 +1860,23 @@
       {
         id: 'blood',
         title: 'রক্তদাতা',
-        sub: 'স্বেচ্ছায় রক্তদান ও ব্লাড ব্যাংক',
+        sub: 'গ্রুপভিত্তিক রক্তদাতা ও প্রতিনিধি',
         icon: '🩸',
-        keywords: 'রক্তদাতা রক্ত blood donor ব্লাড ব্যাংক জরুরি রক্ত',
-        items: [
-          {
-            name: 'দোহাজারী স্বেচ্ছায় রক্তদান ফোরাম',
-            tag: 'A+, B+, O+, AB+',
-            desc: 'দোহাজারী ও চন্দনাইশের যেকোনো হাসপাতালে জরুরি রোগীর জন্য স্বেচ্ছায় রক্তদাতা খুঁজতে গ্রুপ ও তারিখ উল্লেখ করে "+ যুক্ত" বাটনে রিকোয়েস্ট পাঠান।',
-            phone: '16263',
-            highlight: true
-          },
-          {
-            name: 'রক্তদাতা হিসেবে নাম যুক্ত করুন',
-            tag: 'নিবন্ধন',
-            desc: 'আপনার নাম, রক্তের গ্রুপ (A+, A-, B+, B-, O+, O-, AB+, AB-) এবং মোবাইল নম্বর আমাদের পোর্টালে যুক্ত করে মানুষের জীবন বাঁচাতে সাহায্য করুন।',
-            phone: ''
-          }
-        ]
+        keywords: 'রক্তদাতা রক্ত blood donor ব্লাড ব্যাংক জরুরি রক্ত B+ O+ A+ AB+ B- O- A- প্রতিনিধি আসাদ রাফি জাবের জুয়েল ইসফাত সুজন জসিম শাহাবুদ্দিন মিযান নোমান শফিক সিফাত তুহিন শাহেদ শামীম আরমান গিয়াস মামুন খোরশেদ রাহাত ইদ্রিস আজিম হানিফ',
+        items: BLOOD_DONORS_LIST.map((d, idx) => {
+          const isDonor = d.role === 'রক্তদাতা';
+          return {
+            name: d.name,
+            tag: isDonor ? `ব্লাড গ্রুপ ${d.bloodGroup}` : 'প্রতিনিধি',
+            bloodGroup: d.bloodGroup,
+            desc: isDonor
+              ? `ব্লাড গ্রুপ: ${d.bloodGroup} • যোগাযোগ: ${d.phoneDisplay} • দোহাজারী স্বেচ্ছায় রক্তদান তালিকা`
+              : `পদবি: প্রতিনিধি • যোগাযোগ: ${d.phoneDisplay} • দোহাজারী রক্তদান সমন্বয়`,
+            phone: d.phone,
+            phoneDisplay: d.phoneDisplay,
+            highlight: idx === 0
+          };
+        })
       },
       {
         id: 'doctor',
@@ -2157,6 +2246,7 @@
     let firestoreDocs = [];
     let firestoreCategories = [];
     let activeModalServiceId = null;
+    let activeBloodGroupFilter = 'ALL';
     let savedItems = JSON.parse(localStorage.getItem('amarDohazariSaved') || '[]');
 
     function escapeHtml(str) {
@@ -2166,6 +2256,32 @@
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;')
         .replace(/'/g, '&#39;');
+    }
+
+    function normalizeDialNumber(raw) {
+      const bnDigits = '০১২৩৪৫৬৭৮৯';
+      let converted = String(raw || '').replace(/[০-৯]/g, d => bnDigits.indexOf(d));
+      return converted.replace(/[^0-9+]/g, '');
+    }
+
+    function formatDisplayPhone(raw) {
+      const clean = normalizeDialNumber(raw);
+      if (!clean) return '';
+      if (clean.length === 11 && clean.startsWith('01')) {
+        return `${clean.slice(0, 5)}-${clean.slice(5)}`;
+      }
+      return String(raw || '').trim();
+    }
+
+    function detectBloodGroup(item) {
+      if (item.bloodGroup) return item.bloodGroup;
+      const combined = `${item.tag || ''} ${item.name || ''} ${item.desc || ''}`.toUpperCase();
+      if (combined.includes('প্রতিনিধি')) return 'প্রতিনিধি';
+      const groups = ['AB+', 'AB-', 'A+', 'A-', 'B+', 'B-', 'O+', 'O-'];
+      for (const g of groups) {
+        if (combined.includes(g)) return g;
+      }
+      return 'অন্যান্য';
     }
 
     function toBanglaNum(num) {
@@ -2271,6 +2387,7 @@
             serviceId: d.serviceId,
             name: d.name || '',
             tag: d.tag || 'তথ্য',
+            bloodGroup: d.bloodGroup || '',
             desc: d.desc || '',
             phone: d.phone || '',
             highlight: !!d.highlight
@@ -2291,6 +2408,7 @@
               serviceId: serviceId,
               name: ov.name || item.name,
               tag: ov.tag || item.tag,
+              bloodGroup: ov.bloodGroup || item.bloodGroup || '',
               desc: ov.desc || item.desc,
               phone: ov.phone !== undefined ? ov.phone : item.phone,
               highlight: ov.highlight !== undefined ? !!ov.highlight : !!item.highlight
@@ -2304,6 +2422,7 @@
             serviceId: serviceId,
             name: item.name,
             tag: item.tag,
+            bloodGroup: item.bloodGroup || '',
             desc: item.desc,
             phone: item.phone || '',
             highlight: !!item.highlight
@@ -2418,7 +2537,79 @@
       setTimeout(() => input.focus(), 250);
     }
 
+    function setBloodGroupFilter(grp) {
+      activeBloodGroupFilter = grp;
+      if (activeModalServiceId === 'blood') {
+        openServiceModal('blood');
+      }
+    }
+
+    function buildListingCardElement(service, item, isBloodCategory = false) {
+      const key = `${service.id}_${item.id}`;
+      const isSaved = savedItems.some(s => s.key === key);
+      const dialNum = normalizeDialNumber(item.phone);
+      const dispPhone = item.phoneDisplay || formatDisplayPhone(item.phone);
+
+      const div = document.createElement('div');
+      div.className = `listing-item ${item.highlight ? 'highlight' : ''}`;
+
+      const actionsDiv = document.createElement('div');
+      actionsDiv.className = 'listing-actions';
+
+      if (dialNum) {
+        const callA = document.createElement('a');
+        callA.href = `tel:${dialNum}`;
+        callA.className = 'btn-call';
+        callA.textContent = `📞 কল করুন (${dispPhone})`;
+        actionsDiv.appendChild(callA);
+
+        const copyBtn = document.createElement('button');
+        copyBtn.className = 'btn-copy';
+        copyBtn.type = 'button';
+        copyBtn.textContent = '📋 নম্বর কপি';
+        copyBtn.onclick = () => copyText(dispPhone);
+        actionsDiv.appendChild(copyBtn);
+      }
+
+      const saveBtn = document.createElement('button');
+      saveBtn.className = `btn-save ${isSaved ? 'saved' : ''}`;
+      saveBtn.type = 'button';
+      saveBtn.textContent = isSaved ? '★ সংরক্ষিত' : '☆ সংরক্ষণ করুন';
+      saveBtn.onclick = () => toggleSave(key, service.title, item.name, item.desc, dialNum, saveBtn);
+      actionsDiv.appendChild(saveBtn);
+
+      if (isAdmin) {
+        const editBtn = document.createElement('button');
+        editBtn.className = 'btn-edit-admin';
+        editBtn.type = 'button';
+        editBtn.textContent = '✏️ Edit';
+        editBtn.onclick = () => openAdminEditModal(item);
+        actionsDiv.appendChild(editBtn);
+
+        const delBtn = document.createElement('button');
+        delBtn.className = 'btn-del-admin';
+        delBtn.type = 'button';
+        delBtn.textContent = '🗑️ Delete';
+        delBtn.onclick = () => deleteAdminListing(item);
+        actionsDiv.appendChild(delBtn);
+      }
+
+      const tagClass = isBloodCategory ? 'listing-tag blood-badge' : 'listing-tag';
+      div.innerHTML = `
+        <div class="listing-top">
+          <div class="listing-name">${escapeHtml(item.name)}</div>
+          <span class="${tagClass}">${escapeHtml(item.tag)}</span>
+        </div>
+        <div class="listing-desc">${escapeHtml(item.desc)}</div>
+      `;
+      div.appendChild(actionsDiv);
+      return div;
+    }
+
     function openServiceModal(id) {
+      if (id !== 'blood') {
+        activeBloodGroupFilter = 'ALL';
+      }
       const allServices = getAllServices();
       const service = allServices.find(s => s.id === id);
       if (!service) return;
@@ -2447,69 +2638,73 @@
 
       const items = getMergedServiceItems(id);
 
-      if (items.length === 0) {
-        const emptyMsg = document.createElement('div');
-        emptyMsg.style.cssText = 'text-align:center; padding:24px 10px; color:var(--muted); font-size:13.5px;';
-        emptyMsg.textContent = isAdmin
-          ? 'এই ক্যাটাগরিতে এখনো কোনো তথ্য নেই। উপরের "+ নতুন তথ্য যোগ" বাটনে চাপুন।'
-          : 'এই বিভাগে এখনো কোনো তথ্য যুক্ত করা হয়নি।';
-        body.appendChild(emptyMsg);
+      if (id === 'blood' && items.length > 0) {
+        const groupedMap = {};
+        items.forEach(item => {
+          const grp = detectBloodGroup(item);
+          if (!groupedMap[grp]) groupedMap[grp] = [];
+          groupedMap[grp].push(item);
+        });
+
+        const presentGroups = [
+          ...BLOOD_GROUP_ORDER.filter(g => groupedMap[g] && groupedMap[g].length > 0),
+          ...Object.keys(groupedMap).filter(g => !BLOOD_GROUP_ORDER.includes(g))
+        ];
+
+        const filterBar = document.createElement('div');
+        filterBar.className = 'blood-filter-bar';
+
+        const allBtn = document.createElement('button');
+        allBtn.type = 'button';
+        allBtn.className = `blood-tab-btn ${activeBloodGroupFilter === 'ALL' ? 'active' : ''}`;
+        allBtn.textContent = `সব (${toBanglaNum(items.length)})`;
+        allBtn.onclick = () => setBloodGroupFilter('ALL');
+        filterBar.appendChild(allBtn);
+
+        presentGroups.forEach(grp => {
+          const gBtn = document.createElement('button');
+          gBtn.type = 'button';
+          gBtn.className = `blood-tab-btn ${activeBloodGroupFilter === grp ? 'active' : ''}`;
+          const labelText = grp === 'প্রতিনিধি' ? 'প্রতিনিধি' : grp;
+          gBtn.textContent = `${labelText} (${toBanglaNum(groupedMap[grp].length)})`;
+          gBtn.onclick = () => setBloodGroupFilter(grp);
+          filterBar.appendChild(gBtn);
+        });
+
+        body.appendChild(filterBar);
+
+        const groupsToShow = activeBloodGroupFilter === 'ALL'
+          ? presentGroups
+          : presentGroups.filter(g => g === activeBloodGroupFilter);
+
+        groupsToShow.forEach(grp => {
+          const heading = document.createElement('div');
+          heading.className = 'blood-group-heading';
+          const headingTitle = grp === 'প্রতিনিধি' ? '👥 প্রতিনিধিগণ' : `🩸 ব্লাড গ্রুপ: ${grp}`;
+          heading.innerHTML = `
+            <span>${escapeHtml(headingTitle)}</span>
+            <span class="blood-group-count">${toBanglaNum(groupedMap[grp].length)} জন</span>
+          `;
+          body.appendChild(heading);
+
+          groupedMap[grp].forEach(item => {
+            body.appendChild(buildListingCardElement(service, item, true));
+          });
+        });
+      } else {
+        if (items.length === 0) {
+          const emptyMsg = document.createElement('div');
+          emptyMsg.style.cssText = 'text-align:center; padding:24px 10px; color:var(--muted); font-size:13.5px;';
+          emptyMsg.textContent = isAdmin
+            ? 'এই ক্যাটাগরিতে এখনো কোনো তথ্য নেই। উপরের "+ নতুন তথ্য যোগ" বাটনে চাপুন।'
+            : 'এই বিভাগে এখনো কোনো তথ্য যুক্ত করা হয়নি।';
+          body.appendChild(emptyMsg);
+        }
+
+        items.forEach(item => {
+          body.appendChild(buildListingCardElement(service, item, false));
+        });
       }
-
-      items.forEach(item => {
-        const key = `${service.id}_${item.id}`;
-        const isSaved = savedItems.some(s => s.key === key);
-
-        const div = document.createElement('div');
-        div.className = `listing-item ${item.highlight ? 'highlight' : ''}`;
-
-        const actionsDiv = document.createElement('div');
-        actionsDiv.className = 'listing-actions';
-
-        if (item.phone) {
-          const callA = document.createElement('a');
-          callA.href = `tel:${item.phone}`;
-          callA.className = 'btn-call';
-          callA.textContent = `📞 কল করুন (${item.phone})`;
-          actionsDiv.appendChild(callA);
-
-          const copyBtn = document.createElement('button');
-          copyBtn.className = 'btn-copy';
-          copyBtn.textContent = '📋 নম্বর কপি';
-          copyBtn.onclick = () => copyText(item.phone);
-          actionsDiv.appendChild(copyBtn);
-        }
-
-        const saveBtn = document.createElement('button');
-        saveBtn.className = `btn-save ${isSaved ? 'saved' : ''}`;
-        saveBtn.textContent = isSaved ? '★ সংরক্ষিত' : '☆ সংরক্ষণ করুন';
-        saveBtn.onclick = () => toggleSave(key, service.title, item.name, item.desc, item.phone, saveBtn);
-        actionsDiv.appendChild(saveBtn);
-
-        if (isAdmin) {
-          const editBtn = document.createElement('button');
-          editBtn.className = 'btn-edit-admin';
-          editBtn.textContent = '✏️ Edit';
-          editBtn.onclick = () => openAdminEditModal(item);
-          actionsDiv.appendChild(editBtn);
-
-          const delBtn = document.createElement('button');
-          delBtn.className = 'btn-del-admin';
-          delBtn.textContent = '🗑️ Delete';
-          delBtn.onclick = () => deleteAdminListing(item);
-          actionsDiv.appendChild(delBtn);
-        }
-
-        div.innerHTML = `
-          <div class="listing-top">
-            <div class="listing-name">${escapeHtml(item.name)}</div>
-            <span class="listing-tag">${escapeHtml(item.tag)}</span>
-          </div>
-          <div class="listing-desc">${escapeHtml(item.desc)}</div>
-        `;
-        div.appendChild(actionsDiv);
-        body.appendChild(div);
-      });
 
       if (!isAdmin) {
         const addMoreBox = document.createElement('div');
@@ -2543,6 +2738,7 @@
         `;
       } else {
         savedItems.forEach(item => {
+          const dialNum = normalizeDialNumber(item.phone);
           const div = document.createElement('div');
           div.className = 'listing-item';
           div.innerHTML = `
@@ -2552,7 +2748,7 @@
             </div>
             <div class="listing-desc">${escapeHtml(item.desc)}</div>
             <div class="listing-actions">
-              ${item.phone ? `<a href="tel:${escapeHtml(item.phone)}" class="btn-call">📞 কল করুন (${escapeHtml(item.phone)})</a>` : ''}
+              ${dialNum ? `<a href="tel:${escapeHtml(dialNum)}" class="btn-call">📞 কল করুন (${escapeHtml(formatDisplayPhone(dialNum))})</a>` : ''}
               <button class="btn-save saved" onclick="removeSaved('${escapeHtml(item.key)}')">✕ মুছে ফেলুন</button>
             </div>
           `;
@@ -3126,6 +3322,7 @@
 
     function closeModal() {
       activeModalServiceId = null;
+      activeBloodGroupFilter = 'ALL';
       document.getElementById('modalBackdrop').classList.remove('open');
     }
 
@@ -3208,6 +3405,7 @@
     window.resetAll = resetAll;
     window.focusSearch = focusSearch;
     window.openServiceModal = openServiceModal;
+    window.setBloodGroupFilter = setBloodGroupFilter;
     window.openSavedModal = openSavedModal;
     window.openPublicSubmitModal = openPublicSubmitModal;
     window.submitPublicInfo = submitPublicInfo;
