@@ -84,10 +84,11 @@
       display: none;
       background: linear-gradient(90deg, #064e3b, #047857);
       color: #fff;
-      padding: 8px 14px;
+      padding: 8px 12px;
       font-size: 13px;
       align-items: center;
       justify-content: space-between;
+      flex-wrap: wrap;
       gap: 8px;
       border-bottom: 2px solid #facc15;
     }
@@ -97,13 +98,15 @@
     .admin-status-left {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       font-weight: 700;
       color: #fde047;
+      font-size: 12.5px;
     }
     .admin-bar-actions {
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 6px;
     }
     .btn-admin-add {
@@ -111,9 +114,20 @@
       color: #0f172a;
       border: none;
       border-radius: 8px;
-      padding: 4px 10px;
+      padding: 5px 9px;
       font-family: inherit;
-      font-size: 12px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-admin-cat {
+      background: #ffffff;
+      color: #064e3b;
+      border: none;
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-family: inherit;
+      font-size: 11.5px;
       font-weight: 700;
       cursor: pointer;
     }
@@ -122,9 +136,9 @@
       color: #fff;
       border: 1px solid rgba(255, 255, 255, 0.3);
       border-radius: 8px;
-      padding: 4px 9px;
+      padding: 4px 8px;
       font-family: inherit;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       cursor: pointer;
     }
@@ -478,16 +492,23 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 8px;
       margin-bottom: 14px;
       margin-top: 8px;
     }
     .section-head h2 {
-      font-size: 18px;
+      font-size: 17.5px;
       font-weight: 700;
       color: var(--primary-dark);
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
+    }
+    .section-head-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
     }
     .count-pill {
       background: #d1fae5;
@@ -497,8 +518,25 @@
       padding: 2px 10px;
       border-radius: 999px;
     }
+    .inline-new-cat-btn {
+      display: none;
+      background: #065f46;
+      color: #fde047;
+      border: 1px solid #10b981;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .inline-new-cat-btn.visible {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
 
-    /* 25 Services Grid */
+    /* Services Grid */
     .services-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -903,6 +941,25 @@
       flex-direction: column;
       gap: 12px;
     }
+    .admin-modal-bar {
+      background: #ecfdf5;
+      border: 1.5px dashed #10b981;
+      padding: 10px 12px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .admin-modal-bar-top {
+      font-size: 13px;
+      font-weight: 700;
+      color: #065f46;
+    }
+    .admin-modal-bar-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
     .listing-item {
       border: 1px solid var(--border);
       border-radius: 14px;
@@ -1001,10 +1058,27 @@
       flex-direction: column;
       gap: 5px;
     }
+    .form-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
     .form-group label {
       font-size: 13px;
       font-weight: 600;
       color: var(--text);
+    }
+    .link-mini-btn {
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #6ee7b7;
+      border-radius: 7px;
+      padding: 2px 8px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
     }
     .form-group input, .form-group select, .form-group textarea {
       padding: 10px 12px;
@@ -1016,6 +1090,27 @@
     }
     .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
       border-color: var(--primary);
+    }
+    .emoji-picker-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+    .emoji-chip {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+    .emoji-chip:active {
+      background: #d1fae5;
+      border-color: #10b981;
     }
     .checkbox-row {
       display: flex;
@@ -1102,6 +1197,7 @@
       <span>🛡️ Admin Mode</span>
     </div>
     <div class="admin-bar-actions">
+      <button class="btn-admin-cat" onclick="openAdminAddCategoryModal()">📂 + নতুন ক্যাটাগরি</button>
       <button class="btn-admin-add" onclick="openAdminAddModal()">+ নতুন তথ্য যোগ</button>
       <button class="btn-admin-logout" onclick="adminLogout()">লগআউট</button>
     </div>
@@ -1225,11 +1321,14 @@
       <button class="add-btn" onclick="resetAll()">সব তথ্য ও সেবা দেখুন</button>
     </div>
 
-    <!-- Part 1: 25 Quick Service Cards -->
+    <!-- Part 1: Quick Service Cards (25 Default + Unlimited Admin Custom Categories) -->
     <div id="servicesSection">
       <div class="section-head">
-        <h2>🗂️ দোহাজারীর ২৫টি জরুরি ও দৈনন্দিন সেবা</h2>
-        <span class="count-pill" id="visibleServiceCount">২৫টি সেবা</span>
+        <h2>🗂️ দোহাজারীর জরুরি ও দৈনন্দিন সেবা</h2>
+        <div class="section-head-right">
+          <button class="inline-new-cat-btn" id="inlineNewCatBtn" onclick="openAdminAddCategoryModal()">+ নতুন ক্যাটাগরি</button>
+          <span class="count-pill" id="visibleServiceCount">২৫টি সেবা</span>
+        </div>
       </div>
       <div class="services-grid" id="servicesGrid"></div>
     </div>
@@ -1593,6 +1692,7 @@
     const auth = getAuth(app);
     const db = getFirestore(app);
     const LISTINGS_COL = "dohazari_listings";
+    const CATEGORIES_COL = "dohazari_categories";
 
     const DEFAULT_SERVICES = [
       {
@@ -2051,8 +2151,11 @@
       }
     ];
 
+    const QUICK_EMOJIS = ['🔌', '✂️', '🛋️', '🏪', '🏗️', '📷', '🕌', '🏋️', '🌾', '🧵', '💻', '🔧', '🎂', '📱', '🧺', '📌'];
+
     let isAdmin = false;
     let firestoreDocs = [];
+    let firestoreCategories = [];
     let activeModalServiceId = null;
     let savedItems = JSON.parse(localStorage.getItem('amarDohazariSaved') || '[]');
 
@@ -2100,9 +2203,59 @@
       card.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
+    // Merge Default Categories with live Firestore Categories
+    function getAllServices() {
+      const overrideMap = {};
+      const customCats = [];
+
+      firestoreCategories.forEach(c => {
+        if (c.replacesDefaultCatId) {
+          overrideMap[c.replacesDefaultCatId] = c;
+        } else {
+          customCats.push({
+            id: c.id,
+            isDefaultCat: false,
+            title: c.title || 'নতুন সেবা',
+            sub: c.sub || 'স্থানীয় সেবা ও তথ্য',
+            icon: c.icon || '📌',
+            keywords: c.keywords || c.title || '',
+            items: []
+          });
+        }
+      });
+
+      const mergedDefaults = [];
+      DEFAULT_SERVICES.forEach(defCat => {
+        const ov = overrideMap[defCat.id];
+        if (ov) {
+          if (!ov.deletedDefaultCat) {
+            mergedDefaults.push({
+              id: defCat.id,
+              isDefaultCat: true,
+              hasOverride: true,
+              title: ov.title || defCat.title,
+              sub: ov.sub || defCat.sub,
+              icon: ov.icon || defCat.icon,
+              keywords: ov.keywords || defCat.keywords,
+              items: defCat.items
+            });
+          }
+        } else {
+          mergedDefaults.push({
+            ...defCat,
+            isDefaultCat: true,
+            hasOverride: false
+          });
+        }
+      });
+
+      return [...mergedDefaults, ...customCats];
+    }
+
     // Merge Default items with live Firestore items
     function getMergedServiceItems(serviceId) {
-      const service = DEFAULT_SERVICES.find(s => s.id === serviceId);
+      const allServices = getAllServices();
+      const service = allServices.find(s => s.id === serviceId);
       if (!service) return [];
 
       const overrideMap = {};
@@ -2126,7 +2279,7 @@
       });
 
       const mergedDefaults = [];
-      service.items.forEach((item, idx) => {
+      (service.items || []).forEach((item, idx) => {
         const defId = `def_${serviceId}_${idx}`;
         const ov = overrideMap[defId];
         if (ov) {
@@ -2182,7 +2335,7 @@
         card.onclick = () => openServiceModal(service.id);
         card.innerHTML = `
           <span class="item-count-tag">${toBanglaNum(mergedItems.length)}</span>
-          <div class="service-icon-box">${service.icon}</div>
+          <div class="service-icon-box">${escapeHtml(service.icon)}</div>
           <div>
             <div class="service-title">${escapeHtml(service.title)}</div>
             <div class="service-sub">${escapeHtml(service.sub)}</div>
@@ -2199,7 +2352,8 @@
       const q = document.getElementById('searchInput').value.trim().toLowerCase();
       document.getElementById('clearSearchBtn').style.display = q ? 'block' : 'none';
 
-      const filteredServices = !q ? DEFAULT_SERVICES : DEFAULT_SERVICES.filter(s => {
+      const allServices = getAllServices();
+      const filteredServices = !q ? allServices : allServices.filter(s => {
         const inTitle = s.title.toLowerCase().includes(q);
         const inSub = s.sub.toLowerCase().includes(q);
         const inKeys = s.keywords.toLowerCase().includes(q);
@@ -2265,7 +2419,8 @@
     }
 
     function openServiceModal(id) {
-      const service = DEFAULT_SERVICES.find(s => s.id === id);
+      const allServices = getAllServices();
+      const service = allServices.find(s => s.id === id);
       if (!service) return;
       activeModalServiceId = id;
 
@@ -2278,10 +2433,14 @@
 
       if (isAdmin) {
         const adminTop = document.createElement('div');
-        adminTop.style.cssText = 'background:#ecfdf5; border:1.5px dashed #10b981; padding:10px 12px; border-radius:12px; display:flex; align-items:center; justify-content:space-between; gap:8px;';
+        adminTop.className = 'admin-modal-bar';
         adminTop.innerHTML = `
-          <span style="font-size:13px; font-weight:700; color:#065f46;">🛡️ Admin: এই বিভাগে তথ্য যোগ বা এডিট করুন</span>
-          <button class="add-btn" onclick="openAdminAddModal('${escapeHtml(service.id)}')">+ নতুন যোগ করুন</button>
+          <div class="admin-modal-bar-top">🛡️ Admin: "${escapeHtml(service.title)}" বিভাগ নিয়ন্ত্রণ</div>
+          <div class="admin-modal-bar-btns">
+            <button class="add-btn" onclick="openAdminAddModal('${escapeHtml(service.id)}')">+ নতুন তথ্য যোগ</button>
+            <button class="btn-edit-admin" onclick="openAdminEditCategoryModal('${escapeHtml(service.id)}')">✏️ ক্যাটাগরি এডিট</button>
+            <button class="btn-del-admin" onclick="deleteAdminCategory('${escapeHtml(service.id)}')">🗑️ ক্যাটাগরি ডিলিট</button>
+          </div>
         `;
         body.appendChild(adminTop);
       }
@@ -2291,7 +2450,9 @@
       if (items.length === 0) {
         const emptyMsg = document.createElement('div');
         emptyMsg.style.cssText = 'text-align:center; padding:24px 10px; color:var(--muted); font-size:13.5px;';
-        emptyMsg.textContent = 'এই বিভাগে এখনো কোনো তথ্য যুক্ত করা হয়নি।';
+        emptyMsg.textContent = isAdmin
+          ? 'এই ক্যাটাগরিতে এখনো কোনো তথ্য নেই। উপরের "+ নতুন তথ্য যোগ" বাটনে চাপুন।'
+          : 'এই বিভাগে এখনো কোনো তথ্য যুক্ত করা হয়নি।';
         body.appendChild(emptyMsg);
       }
 
@@ -2409,7 +2570,8 @@
       document.getElementById('modalTitle').textContent = 'নতুন তথ্য পাঠান';
       document.getElementById('modalSubtitle').textContent = 'দোহাজারীর যেকোনো সেবা বা প্রতিষ্ঠানের তথ্য পাঠান';
 
-      const options = DEFAULT_SERVICES.map(s =>
+      const allServices = getAllServices();
+      const options = allServices.map(s =>
         `<option value="${escapeHtml(s.title)}" ${s.title === defaultCat ? 'selected' : ''}>${escapeHtml(s.title)}</option>`
       ).join('');
 
@@ -2532,25 +2694,227 @@
       }
     }
 
+    // ==================== CATEGORY ADD / EDIT / DELETE ====================
+
+    function setEmojiInput(targetId, emoji) {
+      const inp = document.getElementById(targetId);
+      if (inp) inp.value = emoji;
+    }
+
+    function openAdminAddCategoryModal() {
+      if (!isAdmin) {
+        openAdminLoginModal();
+        return;
+      }
+      activeModalServiceId = null;
+
+      document.getElementById('modalIcon').textContent = '📂';
+      document.getElementById('modalTitle').textContent = 'নতুন ক্যাটাগরি তৈরি করুন';
+      document.getElementById('modalSubtitle').textContent = 'সেভ করার সাথে সাথে হোমপেজে নতুন সার্ভিস কার্ড যুক্ত হবে';
+
+      const emojiChipsHtml = QUICK_EMOJIS.map(em =>
+        `<button type="button" class="emoji-chip" onclick="setEmojiInput('catIcon', '${em}')">${em}</button>`
+      ).join('');
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="saveAdminNewCategory(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <div class="form-group">
+            <label>ক্যাটাগরির নাম *</label>
+            <input type="text" id="catTitle" placeholder="যেমন: ইলেকট্রিশিয়ান / সেলুন ও পার্লার / ফার্নিচার" required />
+          </div>
+          <div class="form-group">
+            <label>সংক্ষিপ্ত বিবরণ (সাব-টাইটেল) *</label>
+            <input type="text" id="catSub" placeholder="যেমন: বাসাবাড়ির ওয়্যারিং ও মেরামত সেবা" required />
+          </div>
+          <div class="form-group">
+            <label>আইকন (ইমোজি বেছে নিন বা কীবোর্ড থেকে দিন) *</label>
+            <input type="text" id="catIcon" value="📌" maxlength="6" required />
+            <div class="emoji-picker-row">${emojiChipsHtml}</div>
+          </div>
+          <div class="form-group">
+            <label>সার্চ কীওয়ার্ড (ঐচ্ছিক)</label>
+            <input type="text" id="catKeywords" placeholder="যেমন: ইলেকট্রিশিয়ান মিস্ত্রি কারেন্ট ফ্যান লাইট" />
+          </div>
+          <button type="submit" id="catSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            📂 নতুন ক্যাটাগরি সেভ করুন
+          </button>
+        </form>
+      `;
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    async function saveAdminNewCategory(e) {
+      e.preventDefault();
+      const btn = document.getElementById('catSaveBtn');
+      btn.disabled = true;
+      btn.textContent = 'তৈরি হচ্ছে...';
+
+      const title = document.getElementById('catTitle').value.trim();
+      const sub = document.getElementById('catSub').value.trim();
+      const icon = document.getElementById('catIcon').value.trim() || '📌';
+      const rawKeys = document.getElementById('catKeywords').value.trim();
+      const keywords = `${title} ${sub} ${rawKeys}`.trim();
+
+      try {
+        const docRef = await addDoc(collection(db, CATEGORIES_COL), {
+          title,
+          sub,
+          icon,
+          keywords,
+          createdAt: serverTimestamp()
+        });
+        showToast(`✅ "${title}" ক্যাটাগরি যুক্ত হয়েছে!`);
+        openServiceModal(docRef.id);
+      } catch (err) {
+        console.error(err);
+        showToast('❌ ক্যাটাগরি তৈরি হয়নি! আবার চেষ্টা করুন।');
+        btn.disabled = false;
+        btn.textContent = '📂 নতুন ক্যাটাগরি সেভ করুন';
+      }
+    }
+
+    function openAdminEditCategoryModal(serviceId) {
+      if (!isAdmin) return;
+      const allServices = getAllServices();
+      const service = allServices.find(s => s.id === serviceId);
+      if (!service) return;
+
+      document.getElementById('modalIcon').textContent = '✏️';
+      document.getElementById('modalTitle').textContent = 'ক্যাটাগরি এডিট করুন';
+      document.getElementById('modalSubtitle').textContent = `বর্তমান নাম: ${service.title}`;
+
+      const emojiChipsHtml = QUICK_EMOJIS.map(em =>
+        `<button type="button" class="emoji-chip" onclick="setEmojiInput('editCatIcon', '${em}')">${em}</button>`
+      ).join('');
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="saveAdminEditedCategory(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <input type="hidden" id="editCatId" value="${escapeHtml(service.id)}" />
+          <input type="hidden" id="editCatIsDefault" value="${service.isDefaultCat ? '1' : '0'}" />
+
+          <div class="form-group">
+            <label>ক্যাটাগরির নাম *</label>
+            <input type="text" id="editCatTitle" value="${escapeHtml(service.title)}" required />
+          </div>
+          <div class="form-group">
+            <label>সংক্ষিপ্ত বিবরণ (সাব-টাইটেল) *</label>
+            <input type="text" id="editCatSub" value="${escapeHtml(service.sub)}" required />
+          </div>
+          <div class="form-group">
+            <label>আইকন (ইমোজি) *</label>
+            <input type="text" id="editCatIcon" value="${escapeHtml(service.icon)}" maxlength="6" required />
+            <div class="emoji-picker-row">${emojiChipsHtml}</div>
+          </div>
+          <div class="form-group">
+            <label>সার্চ কীওয়ার্ড</label>
+            <input type="text" id="editCatKeywords" value="${escapeHtml(service.keywords || '')}" />
+          </div>
+          <button type="submit" id="editCatSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            ✅ ক্যাটাগরি আপডেট করুন
+          </button>
+        </form>
+      `;
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    async function saveAdminEditedCategory(e) {
+      e.preventDefault();
+      const btn = document.getElementById('editCatSaveBtn');
+      btn.disabled = true;
+      btn.textContent = 'আপডেট হচ্ছে...';
+
+      const catId = document.getElementById('editCatId').value;
+      const isDefaultCat = document.getElementById('editCatIsDefault').value === '1';
+      const title = document.getElementById('editCatTitle').value.trim();
+      const sub = document.getElementById('editCatSub').value.trim();
+      const icon = document.getElementById('editCatIcon').value.trim() || '📌';
+      const keywords = document.getElementById('editCatKeywords').value.trim();
+
+      const payload = {
+        title,
+        sub,
+        icon,
+        keywords,
+        updatedAt: serverTimestamp()
+      };
+
+      try {
+        if (isDefaultCat) {
+          payload.replacesDefaultCatId = catId;
+          payload.deletedDefaultCat = false;
+          await setDoc(doc(db, CATEGORIES_COL, catId), payload);
+        } else {
+          await setDoc(doc(db, CATEGORIES_COL, catId), payload, { merge: true });
+        }
+        showToast('✅ ক্যাটাগরি আপডেট হয়েছে!');
+        openServiceModal(catId);
+      } catch (err) {
+        console.error(err);
+        showToast('❌ ক্যাটাগরি আপডেট করতে সমস্যা হয়েছে');
+        btn.disabled = false;
+        btn.textContent = '✅ ক্যাটাগরি আপডেট করুন';
+      }
+    }
+
+    async function deleteAdminCategory(serviceId) {
+      if (!isAdmin) return;
+      const allServices = getAllServices();
+      const service = allServices.find(s => s.id === serviceId);
+      if (!service) return;
+
+      if (!confirm(`আপনি কি নিশ্চিতভাবে "${service.title}" ক্যাটাগরিটি মুছে ফেলতে চান?`)) return;
+
+      try {
+        if (service.isDefaultCat) {
+          await setDoc(doc(db, CATEGORIES_COL, service.id), {
+            replacesDefaultCatId: service.id,
+            deletedDefaultCat: true,
+            updatedAt: serverTimestamp()
+          });
+        } else {
+          await deleteDoc(doc(db, CATEGORIES_COL, service.id));
+        }
+        showToast('🗑️ ক্যাটাগরি মুছে ফেলা হয়েছে');
+        closeModal();
+      } catch (err) {
+        console.error(err);
+        showToast('❌ ক্যাটাগরি মুছতে সমস্যা হয়েছে');
+      }
+    }
+
+    // ==================== LISTING ADD / EDIT / DELETE ====================
+
     function openAdminAddModal(defaultServiceId = 'hospital') {
       if (!isAdmin) {
         openAdminLoginModal();
         return;
       }
 
+      const allServices = getAllServices();
+      const validDefault = allServices.some(s => s.id === defaultServiceId)
+        ? defaultServiceId
+        : (allServices[0] ? allServices[0].id : '');
+
       document.getElementById('modalIcon').textContent = '➕';
       document.getElementById('modalTitle').textContent = 'নতুন তথ্য যোগ করুন (Live)';
       document.getElementById('modalSubtitle').textContent = 'সেভ করার সাথে সাথে ওয়েবসাইটে লাইভ হয়ে যাবে';
 
-      const options = DEFAULT_SERVICES.map(s =>
-        `<option value="${escapeHtml(s.id)}" ${s.id === defaultServiceId ? 'selected' : ''}>${escapeHtml(s.title)}</option>`
+      const options = allServices.map(s =>
+        `<option value="${escapeHtml(s.id)}" ${s.id === validDefault ? 'selected' : ''}>${escapeHtml(s.icon)} ${escapeHtml(s.title)}</option>`
       ).join('');
 
       const body = document.getElementById('modalBody');
       body.innerHTML = `
         <form onsubmit="saveAdminNewListing(event)" style="display:flex; flex-direction:column; gap:11px;">
           <div class="form-group">
-            <label>ক্যাটাগরি নির্বাচন করুন *</label>
+            <div class="form-label-row">
+              <label>ক্যাটাগরি নির্বাচন করুন *</label>
+              <button type="button" class="link-mini-btn" onclick="openAdminAddCategoryModal()">+ নতুন ক্যাটাগরি তৈরি</button>
+            </div>
             <select id="admServiceId" required>${options}</select>
           </div>
           <div class="form-group">
@@ -2776,22 +3140,44 @@
       const bar = document.getElementById('adminStatusBar');
       const navBtn = document.getElementById('navAdminBtn');
       const footerBtn = document.getElementById('footerAdminBtn');
+      const inlineCatBtn = document.getElementById('inlineNewCatBtn');
 
       if (isAdmin) {
         bar.classList.add('active');
         navBtn.classList.add('admin-logged');
         navBtn.textContent = '🛡️';
         footerBtn.textContent = '🛡️ Admin Panel Active';
+        inlineCatBtn.classList.add('visible');
       } else {
         bar.classList.remove('active');
         navBtn.classList.remove('admin-logged');
         navBtn.textContent = '🔐';
         footerBtn.textContent = '🔐 Admin Login';
+        inlineCatBtn.classList.remove('visible');
       }
 
       if (activeModalServiceId) {
         openServiceModal(activeModalServiceId);
       }
+    });
+
+    onSnapshot(collection(db, CATEGORIES_COL), snapshot => {
+      const cats = [];
+      snapshot.forEach(docSnap => {
+        cats.push({ id: docSnap.id, ...docSnap.data() });
+      });
+      cats.sort((a, b) => {
+        const ta = a.createdAt && a.createdAt.seconds ? a.createdAt.seconds : 0;
+        const tb = b.createdAt && b.createdAt.seconds ? b.createdAt.seconds : 0;
+        return ta - tb;
+      });
+      firestoreCategories = cats;
+      filterAll();
+      if (activeModalServiceId) {
+        openServiceModal(activeModalServiceId);
+      }
+    }, err => {
+      console.warn("Firestore categories listener notice:", err.message);
     });
 
     onSnapshot(collection(db, LISTINGS_COL), snapshot => {
@@ -2830,6 +3216,12 @@
     window.openAdminLoginModal = openAdminLoginModal;
     window.adminLogin = adminLogin;
     window.adminLogout = adminLogout;
+    window.setEmojiInput = setEmojiInput;
+    window.openAdminAddCategoryModal = openAdminAddCategoryModal;
+    window.saveAdminNewCategory = saveAdminNewCategory;
+    window.openAdminEditCategoryModal = openAdminEditCategoryModal;
+    window.saveAdminEditedCategory = saveAdminEditedCategory;
+    window.deleteAdminCategory = deleteAdminCategory;
     window.openAdminAddModal = openAdminAddModal;
     window.saveAdminNewListing = saveAdminNewListing;
     window.openAdminEditModal = openAdminEditModal;
@@ -2842,7 +3234,7 @@
 
     // Initial Render
     updateSavedBadge();
-    renderServices(DEFAULT_SERVICES);
+    renderServices(getAllServices());
   </script>
 </body>
 </html>
