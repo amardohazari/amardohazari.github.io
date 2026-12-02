@@ -10,11 +10,19 @@
   <meta name="theme-color" content="#064e3b" />
   <link rel="canonical" href="https://amardohazari.github.io/" />
 
+  <!-- Site Name & Static Favicon (for Google Search & Browsers) -->
+  <meta name="application-name" content="amardohazari" />
+  <link rel="icon" type="image/png" sizes="480x480" href="https://amardohazari.github.io/logo.png" />
+  <link rel="shortcut icon" type="image/png" href="https://amardohazari.github.io/logo.png" />
+  <link rel="apple-touch-icon" href="https://amardohazari.github.io/logo.png" />
+
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="amardohazari" />
   <meta property="og:url" content="https://amardohazari.github.io/" />
   <meta property="og:title" content="আমার দোহাজারী — দোহাজারীর A to Z পূর্ণাঙ্গ তথ্যভাণ্ডার" />
   <meta property="og:description" content="ইতিহাস, ৯টি ওয়ার্ড, সেইফ হেলথ ডায়াগনস্টিক, শঙ্খ সেতু, সবজি আড়ত, দর্শনীয় স্থানসহ ২৫+ জরুরি ও নাগরিক সেবা এক জায়গায়।" />
+  <meta property="og:image" content="https://amardohazari.github.io/logo.png" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -26,7 +34,8 @@
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "আমার দোহাজারী (Amar Dohazari)",
+    "name": "amardohazari",
+    "alternateName": ["আমার দোহাজারী", "Amar Dohazari", "আমার দোহাজারী (Amar Dohazari)"],
     "url": "https://amardohazari.github.io/",
     "author": {
       "@type": "Person",
@@ -1470,7 +1479,7 @@
   <!-- Top Navigation -->
   <header class="navbar">
     <a href="#" class="brand" onclick="resetAll(); return false;">
-      <div class="brand-icon" id="siteBrandIcon">📍</div>
+      <div class="brand-icon" id="siteBrandIcon"><img src="logo.png" alt="আমার দোহাজারী" onerror="this.parentElement.textContent='📍'" /></div>
       <div>
         <div class="brand-title" id="siteBrandTitle">আমার দোহাজারী</div>
         <div class="brand-sub" id="siteBrandSub">Amar Dohazari • A to Z পোর্টাল</div>
@@ -3858,11 +3867,10 @@
       const creatorTextEl = document.getElementById('creatorNameText');
 
       if (brandIconEl) {
+        const logoSrc = siteProfile.logoImg || 'logo.png';
+        brandIconEl.innerHTML = `<img src="${escapeHtml(logoSrc)}" alt="আমার দোহাজারী" onerror="this.parentElement.textContent='📍'" />`;
         if (siteProfile.logoImg) {
-          brandIconEl.innerHTML = `<img src="${escapeHtml(siteProfile.logoImg)}" alt="Logo" onerror="this.parentElement.textContent='📍'" />`;
           updateFavicon(siteProfile.logoImg);
-        } else {
-          brandIconEl.textContent = '📍';
         }
       }
 
@@ -3954,10 +3962,10 @@
               <button type="button" class="btn-mini-danger" onclick="clearProfileImage('logoImg')">মুছুন</button>
             </div>
             <div class="profile-preview-row">
-              <img id="prev_logoImg" class="profile-thumb" src="${escapeHtml(window._draftProfile.logoImg)}" style="display:${window._draftProfile.logoImg ? 'block' : 'none'};" />
+              <img id="prev_logoImg" class="profile-thumb" src="${escapeHtml(window._draftProfile.logoImg || 'logo.png')}" style="display:block;" onerror="this.style.display='none'" />
               <div style="flex:1;">
                 <input type="file" accept="image/*" onchange="handleProfileImageSelect('logoImg', this, 240, 0.8)" style="width:100%; font-size:12.5px;" />
-                <div style="font-size:11.5px; color:var(--muted); margin-top:4px;">ছোট স্কয়ার বা লোগো ছবি দিলে ভালো দেখাবে</div>
+                <div style="font-size:11.5px; color:var(--muted); margin-top:4px;">নতুন ছবি না দিলে ডিফল্ট logo.png দেখাবে</div>
               </div>
             </div>
           </div>
@@ -4032,6 +4040,9 @@
         if (field === 'creatorImg') {
           prev.style.display = 'block';
           prev.src = 'tazim.jpg';
+        } else if (field === 'logoImg') {
+          prev.style.display = 'block';
+          prev.src = 'logo.png';
         } else {
           prev.src = '';
           prev.style.display = 'none';
