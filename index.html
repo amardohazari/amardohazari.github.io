@@ -1372,6 +1372,70 @@
       opacity: 0.65;
       cursor: not-allowed;
     }
+    .comments-toggle-bar {
+      width: 100%;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+      box-shadow: var(--shadow-xs);
+      transition: all 0.18s ease;
+    }
+    .comments-toggle-bar:hover {
+      border-color: var(--primary-border);
+      background: var(--surface-subtle);
+    }
+    .comments-toggle-bar.open {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      margin-bottom: 12px;
+    }
+    .comments-toggle-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      min-width: 0;
+    }
+    .comments-toggle-label {
+      font-size: 14.8px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+    .comments-toggle-chevron {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--primary-dark);
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+      transition: transform 0.22s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+    .comments-toggle-bar.open .comments-toggle-chevron {
+      transform: rotate(180deg);
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
+      color: #ffffff;
+    }
+    .comments-list-wrap {
+      display: none;
+      animation: fadeDown 0.22s ease-out;
+    }
+    .comments-list-wrap.open {
+      display: block;
+    }
     .comments-list {
       display: grid;
       grid-template-columns: 1fr;
@@ -3027,7 +3091,17 @@
         </form>
       </div>
 
-      <div class="comments-list" id="publicCommentsList"></div>
+      <button type="button" class="comments-toggle-bar" id="commentsToggleBtn" onclick="toggleCommentsList()" aria-expanded="false">
+        <div class="comments-toggle-left">
+          <span class="comments-toggle-label" id="commentsToggleLabel">💬 সকল কমেন্ট দেখুন</span>
+          <span class="count-pill" id="commentsToggleCount">৭টি কমেন্ট</span>
+        </div>
+        <span class="comments-toggle-chevron" aria-hidden="true">▼</span>
+      </button>
+
+      <div class="comments-list-wrap" id="commentsListWrap">
+        <div class="comments-list" id="publicCommentsList"></div>
+      </div>
     </section>
 
     <!-- Footer Credit -->
@@ -7285,8 +7359,13 @@
       if (!listEl) return;
 
       const allComments = getMergedPublicComments();
+      const countText = `${toBanglaNum(allComments.length)}টি কমেন্ট`;
       if (countPill) {
-        countPill.textContent = `${toBanglaNum(allComments.length)}টি কমেন্ট`;
+        countPill.textContent = countText;
+      }
+      const toggleCountEl = document.getElementById('commentsToggleCount');
+      if (toggleCountEl) {
+        toggleCountEl.textContent = countText;
       }
 
       listEl.innerHTML = '';
@@ -7390,6 +7469,25 @@
       textEl.value = '';
       btn.disabled = false;
       btn.textContent = '💬 কমেন্ট পোস্ট করুন';
+      toggleCommentsList(true);
+    }
+
+    function toggleCommentsList(forceOpen = null) {
+      const btn = document.getElementById('commentsToggleBtn');
+      const wrap = document.getElementById('commentsListWrap');
+      const label = document.getElementById('commentsToggleLabel');
+      if (!btn || !wrap) return;
+
+      const shouldOpen = (forceOpen === true)
+        ? true
+        : (forceOpen === false ? false : !wrap.classList.contains('open'));
+
+      wrap.classList.toggle('open', shouldOpen);
+      btn.classList.toggle('open', shouldOpen);
+      btn.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
+      if (label) {
+        label.textContent = shouldOpen ? '💬 কমেন্টগুলো লুকান' : '💬 সকল কমেন্ট দেখুন';
+      }
     }
 
     function toggleCommentLike(commentId) {
@@ -7844,6 +7942,7 @@
     window.submitPublicComment = submitPublicComment;
     window.toggleCommentLike = toggleCommentLike;
     window.deletePublicComment = deletePublicComment;
+    window.toggleCommentsList = toggleCommentsList;
 
     // Initial Render
     initHeroSliderTouch();
