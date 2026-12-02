@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>আমার দোহাজারী (Amar Dohazari) — দোহাজারীর A to Z পূর্ণাঙ্গ তথ্যভাণ্ডার</title>
-  <meta name="description" content="আমার দোহাজারী (Amar Dohazari) — দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম (পোস্ট কোড: ৪৩৮২)-এর সম্পূর্ণ ডিজিটাল তথ্যভাণ্ডার। সেইফ হেলথ ডায়াগনস্টিক সেন্টার, ইতিহাস, ৯টি ওয়ার্ড, শঙ্খ সেতু, সবজি আড়ত, বিশেষজ্ঞ ডাক্তার, অ্যাম্বুলেন্স, রক্তদাতা, রেলওয়ে সময়সূচী, বিদ্যুৎ অফিস, কুরিয়ার ও বাসা ভাড়া এক ক্লিকে।" />
-  <meta name="keywords" content="আমার দোহাজারী, Amar Dohazari, Dohazari, দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম, ৪৩৮২, Safe Health Diagnostic Centre, সেইফ হেলথ ডায়াগনস্টিক সেন্টার, শঙ্খ নদী, শঙ্খ সেতু, দোহাজারী সবজি আড়ত, দোহাজারী রেলস্টেশন, দোহাজারী ডাক্তার, দোহাজারী হাসপাতাল" />
+  <meta name="description" content="আমার দোহাজারী (Amar Dohazari) — দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম (পোস্ট কোড: ৪৩৮২)-এর সম্পূর্ণ ডিজিটাল তথ্যভাণ্ডার। ইতিহাস, ৯টি ওয়ার্ড, শঙ্খ সেতু, সবজি আড়ত, হাসপাতাল, বিশেষজ্ঞ ডাক্তার, অ্যাম্বুলেন্স, রক্তদাতা, রেলওয়ে সময়সূচী, বিদ্যুৎ অফিস, কুরিয়ার ও বাসা ভাড়া এক ক্লিকে।" />
+  <meta name="keywords" content="আমার দোহাজারী, Amar Dohazari, Dohazari, দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম, ৪৩৮২, শঙ্খ নদী, শঙ্খ সেতু, দোহাজারী সবজি আড়ত, দোহাজারী রেলস্টেশন, দোহাজারী ডাক্তার, দোহাজারী হাসপাতাল" />
   <meta name="author" content="Tazim Ullah" />
   <meta name="theme-color" content="#064e3b" />
   <link rel="canonical" href="https://amardohazari.github.io/" />
@@ -21,7 +21,7 @@
   <meta property="og:site_name" content="amardohazari" />
   <meta property="og:url" content="https://amardohazari.github.io/" />
   <meta property="og:title" content="আমার দোহাজারী — দোহাজারীর A to Z পূর্ণাঙ্গ তথ্যভাণ্ডার" />
-  <meta property="og:description" content="ইতিহাস, ৯টি ওয়ার্ড, সেইফ হেলথ ডায়াগনস্টিক, শঙ্খ সেতু, সবজি আড়ত, দর্শনীয় স্থানসহ ২৫+ জরুরি ও নাগরিক সেবা এক জায়গায়।" />
+  <meta property="og:description" content="ইতিহাস, ৯টি ওয়ার্ড, শঙ্খ সেতু, সবজি আড়ত, হাসপাতাল ও দর্শনীয় স্থানসহ ২৫+ জরুরি ও নাগরিক সেবা এক জায়গায়।" />
   <meta property="og:image" content="https://amardohazari.github.io/logo.png" />
 
   <!-- Google Fonts -->
@@ -240,20 +240,317 @@
       font-weight: 700;
       cursor: pointer;
     }
-    .hero-profile-wrap {
-      max-width: 460px;
-      margin: 0 auto 14px;
-      border-radius: 16px;
-      overflow: hidden;
-      border: 2px solid rgba(250, 204, 21, 0.65);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.24);
-      background: rgba(255, 255, 255, 0.08);
+    .btn-admin-slide {
+      background: #fef08a;
+      color: #713f12;
+      border: none;
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
     }
-    .hero-profile-img {
+
+    /* Hero Banner Slideshow (Frame Mode) */
+    .hero-profile-wrap {
+      max-width: 720px;
+      margin: 0 auto 16px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 2px solid rgba(250, 204, 21, 0.68);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+      background: rgba(15, 23, 42, 0.28);
+      position: relative;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .hero-slider-viewport {
       width: 100%;
+      overflow: hidden;
+      position: relative;
       aspect-ratio: 16 / 9;
+      max-height: 360px;
+    }
+    .hero-slider-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      will-change: transform;
+    }
+    .hero-slide-item {
+      min-width: 100%;
+      width: 100%;
+      height: 100%;
+      position: relative;
+      flex-shrink: 0;
+    }
+    .hero-slide-item img {
+      width: 100%;
+      height: 100%;
       object-fit: cover;
       display: block;
+    }
+    .hero-slide-caption {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 30px;
+      display: flex;
+      justify-content: flex-start;
+      pointer-events: none;
+    }
+    .hero-slide-caption span {
+      background: rgba(6, 78, 59, 0.78);
+      backdrop-filter: blur(6px);
+      color: #fef08a;
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 11px;
+      border-radius: 999px;
+      max-width: 92%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .hero-slide-counter {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(15, 23, 42, 0.62);
+      color: #f8fafc;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .hero-slide-admin-btn {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(250, 204, 21, 0.94);
+      color: #0f172a;
+      border: none;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      z-index: 5;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+    .hero-slider-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(15, 23, 42, 0.48);
+      color: #fff;
+      font-size: 15px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      z-index: 4;
+      transition: background 0.15s ease;
+    }
+    .hero-slider-arrow:hover {
+      background: rgba(6, 78, 59, 0.85);
+    }
+    .hero-slider-arrow.prev { left: 8px; }
+    .hero-slider-arrow.next { right: 8px; }
+    .hero-slider-dots {
+      position: absolute;
+      bottom: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      z-index: 4;
+      background: rgba(15, 23, 42, 0.38);
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+    .hero-slider-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(255, 255, 255, 0.55);
+      cursor: pointer;
+      padding: 0;
+      transition: width 0.22s ease, background-color 0.22s ease;
+    }
+    .hero-slider-dot.active {
+      width: 20px;
+      background: #facc15;
+    }
+
+    /* Admin Empty Banner Placeholder */
+    .hero-empty-admin-box {
+      max-width: 720px;
+      margin: 0 auto 14px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1.5px dashed rgba(250, 204, 21, 0.65);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fef08a;
+      font-size: 13px;
+      font-weight: 600;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+    .hero-empty-admin-box:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    /* Hero Background Slideshow Mode */
+    .hero-bg-slider {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      display: none;
+      pointer-events: none;
+    }
+    .hero-bg-slider.active {
+      display: block;
+    }
+    .hero-bg-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transform: scale(1.04);
+      transition: opacity 0.9s ease, transform 4.5s ease;
+    }
+    .hero-bg-slide.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .hero-bg-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(160deg, rgba(6, 78, 59, 0.78) 0%, rgba(6, 95, 70, 0.72) 55%, rgba(4, 120, 87, 0.80) 100%);
+      z-index: 1;
+    }
+    .hero-bg-controls {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .hero-bg-controls.active {
+      display: flex;
+    }
+    .hero-bg-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.42);
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .hero-bg-nav-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(15, 23, 42, 0.45);
+      color: #fff;
+      font-size: 12px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+    .hero-bg-caption-pill {
+      font-size: 11.5px;
+      color: #fef08a;
+      background: rgba(15, 23, 42, 0.45);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    /* Slide Manager List inside Modal */
+    .slide-mgr-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .slide-mgr-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 10px;
+    }
+    .slide-mgr-thumb {
+      width: 86px;
+      height: 52px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1.5px solid #10b981;
+      flex-shrink: 0;
+      background: #e2e8f0;
+    }
+    .slide-mgr-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .slide-mgr-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .slide-mgr-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 5px;
+    }
+    .btn-slide-mini {
+      background: #ffffff;
+      color: var(--text);
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      padding: 2px 8px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-slide-mini.del {
+      background: #fee2e2;
+      color: #b91c1c;
+      border-color: #fca5a5;
+    }
+    .btn-slide-mini.edit {
+      background: #e0f2fe;
+      color: #0369a1;
+      border-color: #7dd3fc;
     }
     .profile-box {
       background: #f8fafc;
@@ -386,6 +683,11 @@
       inset: 0;
       background: radial-gradient(circle at top right, rgba(250, 204, 21, 0.14), transparent 55%);
       pointer-events: none;
+      z-index: 1;
+    }
+    .hero > *:not(.hero-bg-slider) {
+      position: relative;
+      z-index: 2;
     }
     .location-chip {
       display: inline-flex;
@@ -532,50 +834,6 @@
       max-width: 1120px;
       margin: 0 auto;
       padding: 18px 14px;
-    }
-
-    /* Featured Safe Health Banner */
-    .featured-banner {
-      background: linear-gradient(135deg, #ffffff 0%, #ecfdf5 100%);
-      border: 1.5px solid #6ee7b7;
-      border-radius: var(--radius);
-      padding: 14px 16px;
-      margin-bottom: 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      box-shadow: var(--shadow-sm);
-      cursor: pointer;
-    }
-    .featured-badge {
-      display: inline-block;
-      background: #059669;
-      color: #fff;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 6px;
-      margin-bottom: 4px;
-    }
-    .featured-banner h2 {
-      font-size: 16.5px;
-      color: var(--primary-dark);
-      line-height: 1.3;
-    }
-    .featured-banner p {
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-    .featured-cta {
-      background: var(--accent);
-      color: var(--accent-text);
-      font-weight: 700;
-      font-size: 12.5px;
-      padding: 8px 12px;
-      border-radius: 10px;
-      white-space: nowrap;
-      flex-shrink: 0;
     }
 
     /* Section Header */
@@ -1429,6 +1687,412 @@
       box-shadow: 0 6px 14px rgba(6, 95, 70, 0.32);
     }
 
+    /* Photo Gallery Grid inside Modal */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    @media (min-width: 560px) {
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 11px;
+      }
+    }
+    .gallery-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .gallery-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(6, 78, 59, 0.14);
+    }
+    .gallery-thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #e2e8f0;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .gallery-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .gallery-thumb-wrap:hover img {
+      transform: scale(1.04);
+    }
+    .gallery-album-badge {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      background: rgba(6, 78, 59, 0.82);
+      color: #fef08a;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      max-width: calc(100% - 12px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+    .gallery-zoom-chip {
+      position: absolute;
+      bottom: 6px;
+      right: 6px;
+      background: rgba(15, 23, 42, 0.62);
+      color: #fff;
+      font-size: 11px;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      pointer-events: none;
+    }
+    .gallery-card-body {
+      padding: 7px 8px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      justify-content: space-between;
+    }
+    .gallery-caption {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .gallery-admin-row {
+      display: flex;
+      gap: 5px;
+    }
+    .gallery-admin-row button {
+      flex: 1;
+      padding: 4px 6px;
+      font-size: 11px;
+      border-radius: 7px;
+    }
+    .gallery-upload-preview {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .gallery-upload-preview img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1.5px solid #10b981;
+      background: #e2e8f0;
+    }
+
+    /* Heritage / Historical Places & History Cards */
+    .heritage-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+    .heritage-card.highlight {
+      border-color: #6ee7b7;
+      background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%);
+    }
+    .heritage-cover-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #e2e8f0;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .heritage-cover-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .heritage-cover-wrap:hover img {
+      transform: scale(1.03);
+    }
+    .heritage-era-overlay {
+      position: absolute;
+      top: 9px;
+      left: 9px;
+      background: rgba(6, 78, 59, 0.86);
+      color: #fef08a;
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+    .heritage-photo-count {
+      position: absolute;
+      bottom: 9px;
+      right: 9px;
+      background: rgba(15, 23, 42, 0.72);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+    .heritage-extra-strip {
+      display: flex;
+      gap: 6px;
+      padding: 8px 12px 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .heritage-extra-strip::-webkit-scrollbar { display: none; }
+    .heritage-extra-thumb {
+      width: 68px;
+      height: 48px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1.5px solid #10b981;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .heritage-body {
+      padding: 13px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .heritage-title-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .heritage-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.35;
+    }
+    .heritage-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .heritage-loc-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .heritage-desc {
+      font-size: 13.5px;
+      color: #334155;
+      line-height: 1.7;
+      white-space: pre-line;
+    }
+    .heritage-desc.clamped {
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .heritage-read-more {
+      align-self: flex-start;
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 0;
+    }
+    .heritage-draft-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .heritage-draft-tile {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1.5px solid #10b981;
+      aspect-ratio: 4 / 3;
+      background: #e2e8f0;
+    }
+    .heritage-draft-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .heritage-draft-remove {
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(220, 38, 38, 0.92);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    /* Full-Screen Lightbox Viewer */
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.94);
+      backdrop-filter: blur(6px);
+      z-index: 95;
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 12px;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .lightbox-backdrop.open {
+      display: flex;
+    }
+    .lightbox-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      color: #fff;
+    }
+    .lightbox-meta-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .lightbox-counter {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fde047;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+    .lightbox-album-tag {
+      background: rgba(16, 185, 129, 0.25);
+      border: 1px solid rgba(16, 185, 129, 0.55);
+      color: #a7f3d0;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .lightbox-top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .lightbox-btn {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lightbox-close {
+      width: 36px;
+      height: 36px;
+      padding: 0;
+      display: grid;
+      place-items: center;
+      font-size: 17px;
+    }
+    .lightbox-stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      min-height: 0;
+      margin: 10px 0;
+    }
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: 76vh;
+      object-fit: contain;
+      border-radius: 12px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
+    }
+    .lightbox-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      background: rgba(15, 23, 42, 0.65);
+      color: #fff;
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+    .lightbox-arrow.prev { left: 4px; }
+    .lightbox-arrow.next { right: 4px; }
+    .lightbox-caption {
+      text-align: center;
+      color: #f8fafc;
+      font-size: 14px;
+      font-weight: 600;
+      max-width: 680px;
+      margin: 0 auto 4px;
+      line-height: 1.45;
+    }
+
     /* Toast */
     .toast {
       position: fixed;
@@ -1461,6 +2125,7 @@
     <div class="admin-bar-actions">
       <button class="btn-admin-cat" onclick="openAdminAddCategoryModal()">📂 + নতুন ক্যাটাগরি</button>
       <button class="btn-admin-add" onclick="openAdminAddModal()">+ নতুন তথ্য যোগ</button>
+      <button class="btn-admin-slide" onclick="openAdminSlidesModal()">🎞️ ব্যানার স্লাইড</button>
       <button class="btn-admin-profile" onclick="openAdminProfileModal()">🖼️ প্রোফাইল</button>
       <button class="btn-admin-logout" onclick="adminLogout()">লগআউট</button>
     </div>
@@ -1497,24 +2162,43 @@
   </header>
 
   <!-- Hero Section -->
-  <section class="hero">
+  <section class="hero" id="heroSection">
+    <!-- Background Slideshow Layer (Active in Background Mode) -->
+    <div class="hero-bg-slider" id="heroBgSlider" aria-hidden="true"></div>
+
+    <!-- Frame Slideshow Banner (Active in Frame Mode) -->
     <div class="hero-profile-wrap" id="heroProfileWrap" style="display:none;">
-      <img id="heroProfileImg" src="" alt="আমার দোহাজারী" class="hero-profile-img" />
+      <div class="hero-slider-viewport" id="heroSliderViewport">
+        <div class="hero-slider-track" id="heroSliderTrack"></div>
+        <button type="button" class="hero-slide-admin-btn" id="heroSlideAdminBtn" style="display:none;" onclick="openAdminSlidesModal()">🎞️ স্লাইড ম্যানেজ</button>
+        <div class="hero-slide-counter" id="heroSlideCounter" style="display:none;"></div>
+        <button type="button" class="hero-slider-arrow prev" id="heroPrevBtn" style="display:none;" onclick="moveHeroSlide(-1)" aria-label="আগের ছবি">❮</button>
+        <button type="button" class="hero-slider-arrow next" id="heroNextBtn" style="display:none;" onclick="moveHeroSlide(1)" aria-label="পরের ছবি">❯</button>
+        <div class="hero-slider-dots" id="heroSliderDots" style="display:none;"></div>
+      </div>
     </div>
+
+    <!-- Background Mode Mini Controls -->
+    <div class="hero-bg-controls" id="heroBgControls"></div>
+
+    <!-- Admin-only Placeholder when no banner slides exist yet -->
+    <div class="hero-empty-admin-box" id="heroEmptyAdminBox" onclick="openAdminSlidesModal()">
+      <span>🎞️ + দোহাজারী ব্যানারে একাধিক ছবি স্লাইড আকারে যুক্ত করুন</span>
+    </div>
+
     <div class="location-chip">📍 দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম • পোস্ট কোড: ৪৩৮২</div>
     <h1>আমার দোহাজারী — <span>দোহাজারীর A to Z</span> পূর্ণাঙ্গ তথ্যভাণ্ডার</h1>
-    <p>ইতিহাস, ৯টি ওয়ার্ড, সেইফ হেলথ ডায়াগনস্টিক ও মেডিকেল হব, রেলস্টেশন ও শঙ্খ সেতু, সবজি আড়ত, শিক্ষাপ্রতিষ্ঠান, ব্যাংক, জরুরি হটলাইন এবং ২৫+ স্থানীয় সেবা—সবকিছু এক ক্লিকে।</p>
+    <p>ইতিহাস, ৯টি ওয়ার্ড, মেডিকেল হব, রেলস্টেশন ও শঙ্খ সেতু, সবজি আড়ত, শিক্ষাপ্রতিষ্ঠান, ব্যাংক, জরুরি হটলাইন এবং ২৫+ স্থানীয় সেবা—সবকিছু এক ক্লিকে।</p>
 
     <div class="search-wrap">
       <span>🔍</span>
-      <input type="text" id="searchInput" placeholder="যেকোনো কিছু সার্চ করুন: Safe Health, CBC, রক্তদাতা, শঙ্খ নদী, ট্রেন..." oninput="filterAll()" />
+      <input type="text" id="searchInput" placeholder="যেকোনো কিছু সার্চ করুন: হাসপাতাল, ডাক্তার, রক্তদাতা, শঙ্খ নদী, ট্রেন..." oninput="filterAll()" />
       <button class="clear-search" id="clearSearchBtn" onclick="clearSearch()">✕</button>
       <button class="search-submit" onclick="filterAll()">খুঁজুন</button>
     </div>
 
     <div class="quick-tags" id="quickTags">
       <button class="q-tag active" onclick="quickFilter('all', this)">সব তথ্য ও সেবা</button>
-      <button class="q-tag" onclick="quickFilter('Safe Health', this)">Safe Health</button>
       <button class="q-tag" onclick="quickFilter('শঙ্খ', this)">শঙ্খ নদী</button>
       <button class="q-tag" onclick="quickFilter('রেলস্টেশন', this)">রেলস্টেশন</button>
       <button class="q-tag" onclick="quickFilter('পৌরসভা', this)">পৌরসভা</button>
@@ -1523,6 +2207,8 @@
       <button class="q-tag" onclick="quickFilter('অ্যাম্বুলেন্স', this)">অ্যাম্বুলেন্স</button>
       <button class="q-tag" onclick="quickFilter('বিদ্যুৎ', this)">বিদ্যুৎ অফিস</button>
       <button class="q-tag" onclick="quickFilter('বাসা ভাড়া', this)">বাসা ভাড়া</button>
+      <button class="q-tag" onclick="quickFilter('ছবি/গ্যালারী', this)">ছবি/গ্যালারী</button>
+      <button class="q-tag" onclick="quickFilter('ঐতিহাসিক', this)">ঐতিহাসিক স্থাপনা</button>
     </div>
 
     <!-- Original 9 Core Category Boxes (3x3 Grid inside Hero) -->
@@ -1569,16 +2255,6 @@
   <!-- Main Content -->
   <main class="container">
 
-    <!-- Featured Diagnostic Banner -->
-    <div class="featured-banner" onclick="openServiceModal('hospital')">
-      <div>
-        <span class="featured-badge">⭐ প্রধান স্বাস্থ্যসেবা ও ডায়াগনস্টিক কেন্দ্র</span>
-        <h2>সেইফ হেলথ ডায়াগনস্টিক সেন্টার (Safe Health Diagnostic Centre)</h2>
-        <p>আধুনিক প্যাথলজি ল্যাব, রক্ত পরীক্ষা (CBC, ডায়াবেটিস, লিপিড প্রোফাইল, হরমোন), ডিজিটাল রিপোর্ট ও বিশেষজ্ঞ ডাক্তার চেম্বার • দোহাজারী</p>
-      </div>
-      <div class="featured-cta">বিস্তারিত →</div>
-    </div>
-
     <!-- Empty Search State -->
     <div class="empty-state" id="emptyState">
       <div style="font-size: 36px; margin-bottom: 8px;">🔎</div>
@@ -1593,7 +2269,7 @@
         <h2>🗂️ দোহাজারীর জরুরি ও দৈনন্দিন সেবা</h2>
         <div class="section-head-right">
           <button class="inline-new-cat-btn" id="inlineNewCatBtn" onclick="openAdminAddCategoryModal()">+ নতুন ক্যাটাগরি</button>
-          <span class="count-pill" id="visibleServiceCount">২৫টি সেবা</span>
+          <span class="count-pill" id="visibleServiceCount">২৭টি সেবা</span>
         </div>
       </div>
       <div class="services-grid" id="servicesGrid"></div>
@@ -1642,11 +2318,11 @@
         </article>
 
         <!-- 2. Medical Hub -->
-        <article class="atoz-card" id="sec-medical" data-search="মেডিকেল হব সেইফ হেলথ ডায়াগনস্টিক সেন্টার safe health diagnostic centre রক্ত পরীক্ষা cbc প্যাথলজি ৩১ শয্যা হাসপাতাল ডাক্তার চেম্বার">
+        <article class="atoz-card" id="sec-medical" data-search="মেডিকেল হব ডায়াগনস্টিক সেন্টার রক্ত পরীক্ষা cbc প্যাথলজি ৩১ শয্যা হাসপাতাল ডাক্তার চেম্বার স্বাস্থ্যসেবা">
           <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
             <div class="atoz-header-left">
               <span class="atoz-badge">২. মেডিকেল হব ও ডায়াগনস্টিক</span>
-              <h3>সেইফ হেলথ ডায়াগনস্টিক সেন্টার ও দোহাজারী স্বাস্থ্যসেবা</h3>
+              <h3>দোহাজারীর হাসপাতাল, ডায়াগনস্টিক ও স্বাস্থ্যসেবা</h3>
             </div>
             <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-medical')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
@@ -1654,19 +2330,19 @@
             <p>দোহাজারী ও পার্শ্ববর্তী সাতকানিয়া-লোহাগাড়া-বাঁশখালী অঞ্চলের মানুষের আধুনিক রোগ নির্ণয় ও চিকিৎসার অন্যতম প্রধান কেন্দ্র এখন দোহাজারী মেডিকেল হব।</p>
             <div class="detail-grid">
               <div class="detail-box featured">
-                <h4>সেইফ হেলথ ডায়াগনস্টিক সেন্টার (Safe Health)</h4>
-                <p>আধুনিক অটোমেটেড প্যাথলজি ল্যাব, সব ধরনের রক্ত পরীক্ষা (CBC, RBS, HbA1c, লিপিড প্রোফাইল, থাইরয়েড), ইউরিন টেস্ট, ডিজিটাল ইসিজি ও বিশেষজ্ঞ ডাক্তার চেম্বার।</p>
-                <div class="detail-meta">
-                  <span class="mini-chip">প্যাথলজি ও রিপোর্টিং</span>
-                  <span class="mini-chip">সকাল ৯টা – রাত ৯টা</span>
-                </div>
-              </div>
-              <div class="detail-box">
                 <h4>দোহাজারী ৩১ শয্যা বিশিষ্ট হাসপাতাল</h4>
                 <p>সরকারি স্বাস্থ্যসেবা কেন্দ্র। জরুরি বিভাগ, বহির্বিভাগ (আউটডোর), মাতৃ ও শিশু স্বাস্থ্য এবং বিনামূল্যে টিকাদান কর্মসূচি পরিচালিত হয়।</p>
                 <div class="detail-meta">
                   <span class="mini-chip">জরুরি: ৯৯৯</span>
                   <span class="mini-chip">স্বাস্থ্য বাতায়ন: ১৬২৬৩</span>
+                </div>
+              </div>
+              <div class="detail-box">
+                <h4>বেসরকারি ডায়াগনস্টিক ও বিশেষজ্ঞ চেম্বার</h4>
+                <p>দোহাজারী এলাকায় আধুনিক প্যাথলজি ল্যাব, রক্ত ও ইউরিন পরীক্ষা, ইসিজি, আল্ট্রাসনোগ্রাফি ও বিভিন্ন বিভাগের বিশেষজ্ঞ ডাক্তারদের নিয়মিত চেম্বার রয়েছে।</p>
+                <div class="detail-meta">
+                  <span class="mini-chip">প্যাথলজি ও ডায়াগনস্টিক</span>
+                  <span class="mini-chip">বিশেষজ্ঞ চেম্বার</span>
                 </div>
               </div>
             </div>
@@ -1925,6 +2601,26 @@
     </div>
   </div>
 
+  <!-- Full-Screen Photo Lightbox -->
+  <div class="lightbox-backdrop" id="galleryLightbox" onclick="closeLightboxOnBackdrop(event)">
+    <div class="lightbox-top">
+      <div class="lightbox-meta-left">
+        <span class="lightbox-counter" id="lightboxCounter">১ / ১</span>
+        <span class="lightbox-album-tag" id="lightboxAlbumTag" style="display:none;"></span>
+      </div>
+      <div class="lightbox-top-actions">
+        <button type="button" class="lightbox-btn" onclick="downloadCurrentGalleryPhoto()">⬇️ সেভ</button>
+        <button type="button" class="lightbox-btn lightbox-close" onclick="closeGalleryLightbox()" aria-label="বন্ধ করুন">✕</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightboxStage">
+      <button type="button" class="lightbox-arrow prev" id="lightboxPrevBtn" onclick="moveGalleryLightbox(-1)" aria-label="আগের ছবি">❮</button>
+      <img id="lightboxImg" src="" alt="ছবি/গ্যালারী" />
+      <button type="button" class="lightbox-arrow next" id="lightboxNextBtn" onclick="moveGalleryLightbox(1)" aria-label="পরের ছবি">❯</button>
+    </div>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
   <!-- Toast Notification -->
   <div class="toast" id="toast">কপি করা হয়েছে!</div>
 
@@ -1966,6 +2662,16 @@
     const SETTINGS_COL = "dohazari_settings";
     const PROFILE_DOC_ID = "site_profile";
     let siteProfile = {};
+    let firestoreHeroSlides = [];
+    let heroSlideIndex = 0;
+    let heroSliderTimer = null;
+    let heroTouchStartX = 0;
+    let activeModalType = null;
+    let activeGalleryLightboxList = [];
+    let activeGalleryLightboxIndex = 0;
+    let lightboxTouchStartX = 0;
+    const GALLERY_DEFAULT_ALBUMS = ['শঙ্খ নদী', 'রেলস্টেশন', 'সবজি আড়ত', 'দোহাজারী বাজার', 'প্রকৃতি', 'অনুষ্ঠান'];
+    const HERITAGE_DEFAULT_SUBCATS = ['প্রাচীন স্থাপনা', 'ধর্মীয় ঐতিহ্য', 'ঐতিহাসিক ঘটনা', 'মুক্তিযুদ্ধ ও ইতিহাস', 'নদী ও জনপদ', 'বিশিষ্ট ব্যক্তিত্ব'];
 
     const BLOOD_DONORS_LIST = [
       // B+
@@ -2030,22 +2736,16 @@
       {
         id: 'hospital',
         title: 'হাসপাতাল',
-        sub: 'সেইফ হেলথ ও সরকারি হাসপাতাল',
+        sub: 'সরকারি ও বেসরকারি হাসপাতাল',
         icon: '🏥',
-        keywords: 'হাসপাতাল ডায়াগনস্টিক সেইফ হেলথ safe health pathology রক্ত পরীক্ষা cbc',
+        keywords: 'হাসপাতাল ডায়াগনস্টিক ক্লিনিক pathology রক্ত পরীক্ষা cbc',
         items: [
-          {
-            name: 'সেইফ হেলথ ডায়াগনস্টিক সেন্টার (Safe Health Diagnostic Centre)',
-            tag: 'ডায়াগনস্টিক ও প্যাথলজি',
-            desc: 'দোহাজারী। আধুনিক প্যাথলজি ল্যাব, রক্ত ও ইউরিন পরীক্ষা (CBC, RBS, HbA1c, লিপিড প্রোফাইল), ইসিজি, আল্ট্রাসনোগ্রাফি ও বিশেষজ্ঞ ডাক্তার চেম্বার।',
-            phone: '',
-            highlight: true
-          },
           {
             name: 'দোহাজারী ৩১ শয্যা বিশিষ্ট হাসপাতাল',
             tag: 'সরকারি হাসপাতাল',
             desc: 'দোহাজারী, চন্দনাইশ। জরুরি বিভাগ, বহির্বিভাগ (আউটডোর), মাতৃ ও শিশু স্বাস্থ্যসেবা এবং টিকাদান কর্মসূচি।',
-            phone: '16263'
+            phone: '16263',
+            highlight: true
           },
           {
             name: 'চন্দনাইশ উপজেলা স্বাস্থ্য কমপ্লেক্স',
@@ -2106,7 +2806,7 @@
         keywords: 'ডাক্তার doctor বিশেষজ্ঞ মেডিসিন গাইনি শিশু অর্থোপেডিক্স চেম্বার',
         items: [
           {
-            name: 'বিশেষজ্ঞ ডাক্তার চেম্বার — সেইফ হেলথ ডায়াগনস্টিক সেন্টার',
+            name: 'দোহাজারী বিশেষজ্ঞ ডাক্তার চেম্বারসমূহ',
             tag: 'নিয়মিত চেম্বার',
             desc: 'মেডিসিন, গাইনি ও প্রসূতি, শিশু রোগ, হৃদরোগ, ডায়াবেটিস, অর্থোপেডিক্স ও চর্মরোগ বিশেষজ্ঞ ডাক্তারদের নিয়মিত চেম্বার ও সিরিয়াল সুবিধা।',
             phone: '',
@@ -2210,7 +2910,7 @@
         keywords: 'ঔষধ ফার্মেসি pharmacy medicine দোকান',
         items: [
           {
-            name: 'হাসপাতাল গেট, সেইফ হেলথ সংলগ্ন ও বাজার ফার্মেসি মার্কেট',
+            name: 'হাসপাতাল গেট ও দোহাজারী বাজার ফার্মেসি মার্কেট',
             tag: 'দিন-রাত খোলা',
             desc: 'সকল প্রকার দেশি-বিদেশি জীবনরক্ষাকারী ঔষধ, ইনসুলিন ও সার্জিক্যাল সামগ্রী পাওয়া যায়।',
             phone: '',
@@ -2457,6 +3157,34 @@
             highlight: true
           }
         ]
+      },
+      {
+        id: 'gallery',
+        title: 'ছবি/গ্যালারী',
+        sub: 'দোহাজারীর বিভিন্ন স্থানের ছবি ও অ্যালবাম',
+        icon: '🖼️',
+        keywords: 'ছবি গ্যালারী গ্যালারি ফটো photo gallery image album দোহাজারী দৃশ্য শঙ্খ নদী রেলস্টেশন',
+        items: []
+      },
+      {
+        id: 'heritage',
+        title: 'ঐতিহাসিক স্থাপনা ও ইতিহাস',
+        sub: 'প্রাচীন স্থাপনা, ঐতিহ্য ও ছবি-সহ ইতিহাস',
+        icon: '🏰',
+        keywords: 'ঐতিহাসিক স্থাপনা ইতিহাস ঐতিহ্য প্রাচীন heritage history monument mosque মোগল ব্রিটিশ মুক্তিযুদ্ধ দোহাজারী পুরনো ছবি',
+        items: [
+          {
+            name: 'দোহাজারীর নামকরণ ও মোগল আমলের ইতিহাস',
+            tag: 'মোগল আমল',
+            subCategory: 'ঐতিহাসিক ঘটনা',
+            location: 'দোহাজারী পৌরসভা, চন্দনাইশ',
+            desc: 'ঐতিহাসিক সূত্র ও জনশ্রুতি অনুযায়ী, মোগল আমলে আরাকান ও পর্তুগিজ জলদস্যুদের আক্রমণ প্রতিরোধে শঙ্খ (সাঙ্গু) নদীর উত্তর তীরে দুই হাজার সৈন্যের একটি সামরিক ঘাঁটি স্থাপন করা হয়েছিল। সেই "দুই হাজার" সৈন্য বা হাজারী পদবির ইতিহাস থেকেই এই ঐতিহ্যবাহী জনপদের নামকরণ হয়েছে "দোহাজারী"।',
+            phone: '',
+            img: '',
+            imgs: [],
+            highlight: true
+          }
+        ]
       }
     ];
 
@@ -2614,6 +3342,9 @@
             bloodGroup: d.bloodGroup || '',
             desc: d.desc || '',
             phone: d.phone || '',
+            img: d.img || '',
+            imgs: Array.isArray(d.imgs) ? d.imgs : (d.img ? [d.img] : []),
+            location: d.location || '',
             highlight: !!d.highlight
           });
         }
@@ -2633,8 +3364,12 @@
               name: ov.name || item.name,
               tag: ov.tag || item.tag,
               bloodGroup: ov.bloodGroup || item.bloodGroup || '',
+              subCategory: ov.subCategory !== undefined ? ov.subCategory : (item.subCategory || ''),
               desc: ov.desc || item.desc,
               phone: ov.phone !== undefined ? ov.phone : item.phone,
+              img: ov.img !== undefined ? ov.img : (item.img || ''),
+              imgs: Array.isArray(ov.imgs) ? ov.imgs : (ov.img ? [ov.img] : (Array.isArray(item.imgs) ? item.imgs : (item.img ? [item.img] : []))),
+              location: ov.location !== undefined ? ov.location : (item.location || ''),
               highlight: ov.highlight !== undefined ? !!ov.highlight : !!item.highlight
             });
           }
@@ -2650,6 +3385,9 @@
             bloodGroup: item.bloodGroup || '',
             desc: item.desc,
             phone: item.phone || '',
+            img: item.img || '',
+            imgs: Array.isArray(item.imgs) ? item.imgs : (item.img ? [item.img] : []),
+            location: item.location || '',
             highlight: !!item.highlight
           });
         }
@@ -2975,8 +3713,12 @@
         adminTop.innerHTML = `
           <div class="admin-modal-bar-top">🛡️ Admin: "${escapeHtml(service.title)}" বিভাগ নিয়ন্ত্রণ</div>
           <div class="admin-modal-bar-btns">
-            <button class="add-btn" onclick="openAdminAddModal('${escapeHtml(service.id)}')">+ নতুন তথ্য যোগ</button>
-            ${service.id !== 'blood' ? `<button class="btn-admin-cat" onclick="openAdminAddSubCategoryModal('${escapeHtml(service.id)}')">🗂️ + সাব-ক্যাটাগরি</button>` : ''}
+            ${service.id === 'gallery'
+              ? `<button class="add-btn" onclick="openAdminGalleryUploadModal()">📤 + ছবি যুক্ত করুন</button>`
+              : service.id === 'heritage'
+                ? `<button class="add-btn" onclick="openAdminHeritageAddModal()">🏰 + ছবি ও ইতিহাস যোগ</button>`
+                : `<button class="add-btn" onclick="openAdminAddModal('${escapeHtml(service.id)}')">+ নতুন তথ্য যোগ</button>`}
+            ${service.id !== 'blood' ? `<button class="btn-admin-cat" onclick="openAdminAddSubCategoryModal('${escapeHtml(service.id)}')">🗂️ + ${service.id === 'gallery' ? 'অ্যালবাম' : 'সাব-ক্যাটাগরি'}</button>` : ''}
             <button class="btn-edit-admin" onclick="openAdminEditCategoryModal('${escapeHtml(service.id)}')">✏️ ক্যাটাগরি এডিট</button>
             <button class="btn-del-admin" onclick="deleteAdminCategory('${escapeHtml(service.id)}')">🗑️ ক্যাটাগরি ডিলিট</button>
           </div>
@@ -3039,6 +3781,10 @@
             body.appendChild(buildListingCardElement(service, item, true));
           });
         });
+      } else if (id === 'gallery') {
+        renderGalleryModalBody(body, service, items);
+      } else if (id === 'heritage') {
+        renderHeritageModalBody(body, service, items);
       } else {
         const subCats = getServiceSubCategories(id, items);
         if (subCats.length > 0) {
@@ -3128,10 +3874,20 @@
       if (!isAdmin) {
         const addMoreBox = document.createElement('div');
         addMoreBox.style.cssText = 'background:#f1f5f9; padding:12px; border-radius:12px; text-align:center; margin-top:4px;';
-        addMoreBox.innerHTML = `
-          <p style="font-size:12.5px; color:var(--muted); margin-bottom:8px;">এই ক্যাটাগরিতে নতুন কোনো নম্বর বা প্রতিষ্ঠান যুক্ত করতে চান?</p>
-          <button class="add-btn" onclick="openPublicSubmitModal('${escapeHtml(service.title)}')">+ নতুন তথ্য পাঠান</button>
-        `;
+        addMoreBox.innerHTML = id === 'gallery'
+          ? `
+            <p style="font-size:12.5px; color:var(--muted); margin-bottom:8px;">দোহাজারীর সুন্দর কোনো ছবি গ্যালারীতে যুক্ত করতে পাঠাতে চান?</p>
+            <button class="add-btn" onclick="openPublicSubmitModal('${escapeHtml(service.title)}')">📤 ছবি পাঠানোর জন্য যোগাযোগ</button>
+          `
+          : id === 'heritage'
+            ? `
+              <p style="font-size:12.5px; color:var(--muted); margin-bottom:8px;">দোহাজারীর কোনো ঐতিহাসিক স্থাপনা বা ইতিহাসের ছবি ও তথ্য পাঠাতে চান?</p>
+              <button class="add-btn" onclick="openPublicSubmitModal('${escapeHtml(service.title)}')">📜 ইতিহাস ও তথ্য পাঠান</button>
+            `
+            : `
+              <p style="font-size:12.5px; color:var(--muted); margin-bottom:8px;">এই ক্যাটাগরিতে নতুন কোনো নম্বর বা প্রতিষ্ঠান যুক্ত করতে চান?</p>
+              <button class="add-btn" onclick="openPublicSubmitModal('${escapeHtml(service.title)}')">+ নতুন তথ্য পাঠান</button>
+            `;
         body.appendChild(addMoreBox);
       }
 
@@ -3199,7 +3955,7 @@
           </div>
           <div class="form-group">
             <label>প্রতিষ্ঠান / ডাক্তার / ব্যক্তির নাম *</label>
-            <input type="text" id="pubName" placeholder="যেমন: সেইফ হেলথ ডায়াগনস্টিক সেন্টার" required />
+            <input type="text" id="pubName" placeholder="যেমন: দোহাজারী বাজার / প্রতিষ্ঠানের নাম" required />
           </div>
           <div class="form-group">
             <label>মোবাইল নম্বর *</label>
@@ -3508,6 +4264,14 @@
         openAdminLoginModal();
         return;
       }
+      if (defaultServiceId === 'gallery') {
+        openAdminGalleryUploadModal(presetSubCategory);
+        return;
+      }
+      if (defaultServiceId === 'heritage') {
+        openAdminHeritageAddModal(presetSubCategory);
+        return;
+      }
 
       const allServices = getAllServices();
       const validDefault = allServices.some(s => s.id === defaultServiceId)
@@ -3555,7 +4319,7 @@
           </div>
           <div class="form-group">
             <label>ঠিকানা, সময়সূচী ও বিস্তারিত বিবরণ *</label>
-            <textarea id="admDesc" rows="3" placeholder="যেমন: সেইফ হেলথ ডায়াগনস্টিক সেন্টার, দোহাজারী। প্রতিদিন বিকাল ৪টা - রাত ৮টা।" required></textarea>
+            <textarea id="admDesc" rows="3" placeholder="যেমন: দোহাজারী বাজার, চন্দনাইশ। প্রতিদিন বিকাল ৪টা - রাত ৮টা।" required></textarea>
           </div>
           <label class="checkbox-row">
             <input type="checkbox" id="admHighlight" checked />
@@ -3620,7 +4384,17 @@
         syncChipSelection();
       };
 
-      selEl.addEventListener('change', () => refreshSubSuggestions(true));
+      selEl.addEventListener('change', () => {
+        if (selEl.value === 'gallery') {
+          openAdminGalleryUploadModal();
+          return;
+        }
+        if (selEl.value === 'heritage') {
+          openAdminHeritageAddModal();
+          return;
+        }
+        refreshSubSuggestions(true);
+      });
       subInputEl.addEventListener('input', syncChipSelection);
       refreshSubSuggestions(true);
 
@@ -3836,6 +4610,7 @@
 
     function closeModal() {
       activeModalServiceId = null;
+      activeModalType = null;
       activeBloodGroupFilter = 'ALL';
       document.getElementById('modalBackdrop').classList.remove('open');
     }
@@ -3844,7 +4619,1187 @@
       if (e.target.id === 'modalBackdrop') closeModal();
     }
 
-    // ==================== SITE PROFILE ADMIN PANEL ====================
+    // ==================== PHOTO GALLERY CATEGORY & LIGHTBOX ====================
+
+    function buildGalleryCardElement(item, lightboxList, lightboxIdx) {
+      const card = document.createElement('div');
+      card.className = 'gallery-card';
+
+      const thumbWrap = document.createElement('div');
+      thumbWrap.className = 'gallery-thumb-wrap';
+      thumbWrap.onclick = () => openGalleryLightbox(lightboxList, lightboxIdx);
+
+      const albumLabel = (item.subCategory && item.subCategory.trim()) ? item.subCategory.trim() : '';
+      const captionText = (item.desc && item.desc.trim()) ? item.desc.trim() : (item.name && item.name.trim() ? item.name.trim() : '');
+
+      thumbWrap.innerHTML = `
+        <img src="${escapeHtml(item.img)}" alt="${escapeHtml(captionText || 'দোহাজারী ছবি')}" loading="lazy" />
+        ${albumLabel ? `<span class="gallery-album-badge">${escapeHtml(albumLabel)}</span>` : ''}
+        <span class="gallery-zoom-chip">🔍</span>
+      `;
+      card.appendChild(thumbWrap);
+
+      if (captionText || isAdmin) {
+        const bodyDiv = document.createElement('div');
+        bodyDiv.className = 'gallery-card-body';
+
+        if (captionText) {
+          const capEl = document.createElement('div');
+          capEl.className = 'gallery-caption';
+          capEl.textContent = captionText;
+          bodyDiv.appendChild(capEl);
+        }
+
+        if (isAdmin) {
+          const adminRow = document.createElement('div');
+          adminRow.className = 'gallery-admin-row';
+
+          const editBtn = document.createElement('button');
+          editBtn.type = 'button';
+          editBtn.className = 'btn-edit-admin';
+          editBtn.textContent = '✏️ Edit';
+          editBtn.onclick = e => {
+            e.stopPropagation();
+            openAdminEditGalleryPhotoModal(item);
+          };
+          adminRow.appendChild(editBtn);
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'btn-del-admin';
+          delBtn.textContent = '🗑️ Delete';
+          delBtn.onclick = e => {
+            e.stopPropagation();
+            deleteAdminListing(item);
+          };
+          adminRow.appendChild(delBtn);
+
+          bodyDiv.appendChild(adminRow);
+        }
+
+        card.appendChild(bodyDiv);
+      }
+
+      return card;
+    }
+
+    function renderGalleryModalBody(body, service, items) {
+      const photoItems = items.filter(it => it.img);
+      const nonPhotoItems = items.filter(it => !it.img);
+
+      if (photoItems.length === 0 && nonPhotoItems.length === 0) {
+        const emptyMsg = document.createElement('div');
+        emptyMsg.style.cssText = 'text-align:center; padding:26px 12px; color:var(--muted); font-size:13.5px; background:#f8fafc; border-radius:14px; border:1px dashed #cbd5e1;';
+        emptyMsg.innerHTML = isAdmin
+          ? `<div style="font-size:34px; margin-bottom:6px;">🖼️</div>
+             <div style="font-weight:700; color:var(--text); margin-bottom:4px;">গ্যালারীতে এখনো কোনো ছবি নেই</div>
+             <div>উপরের <strong>"📤 + ছবি যুক্ত করুন"</strong> বাটনে চেপে একসাথে অনেকগুলো ছবি আপলোড করুন।</div>`
+          : `<div style="font-size:34px; margin-bottom:6px;">🖼️</div>
+             <div style="font-weight:700; color:var(--text); margin-bottom:4px;">গ্যালারীতে এখনো কোনো ছবি যুক্ত করা হয়নি</div>
+             <div>শীঘ্রই দোহাজারীর বিভিন্ন স্থানের ছবি এখানে যুক্ত করা হবে।</div>`;
+        body.appendChild(emptyMsg);
+        return;
+      }
+
+      const subCats = getServiceSubCategories('gallery', photoItems);
+
+      if (subCats.length > 0) {
+        const subBar = document.createElement('div');
+        subBar.className = 'subcat-filter-bar';
+
+        const allSubBtn = document.createElement('button');
+        allSubBtn.type = 'button';
+        allSubBtn.className = `subcat-tab-btn ${activeSubCategoryFilter === 'ALL' ? 'active' : ''}`;
+        allSubBtn.textContent = `সব ছবি (${toBanglaNum(photoItems.length)})`;
+        allSubBtn.onclick = () => setSubCategoryFilter('ALL');
+        subBar.appendChild(allSubBtn);
+
+        const groupedBySub = {};
+        photoItems.forEach(it => {
+          const keySub = (it.subCategory && it.subCategory.trim()) ? it.subCategory.trim() : 'সাধারণ';
+          if (!groupedBySub[keySub]) groupedBySub[keySub] = [];
+          groupedBySub[keySub].push(it);
+        });
+
+        const orderedSubKeys = [
+          ...subCats,
+          ...Object.keys(groupedBySub).filter(k => k !== 'সাধারণ' && !subCats.some(s => s.toLowerCase() === k.toLowerCase())),
+          ...(groupedBySub['সাধারণ'] ? ['সাধারণ'] : [])
+        ];
+
+        orderedSubKeys.forEach(sk => {
+          const cnt = (groupedBySub[sk] || []).length;
+          const sBtn = document.createElement('button');
+          sBtn.type = 'button';
+          sBtn.className = `subcat-tab-btn ${activeSubCategoryFilter === sk ? 'active' : ''}`;
+          sBtn.textContent = `${sk} (${toBanglaNum(cnt)})`;
+          sBtn.onclick = () => setSubCategoryFilter(sk);
+          subBar.appendChild(sBtn);
+        });
+
+        body.appendChild(subBar);
+
+        const keysToRender = activeSubCategoryFilter === 'ALL'
+          ? orderedSubKeys
+          : orderedSubKeys.filter(k => k === activeSubCategoryFilter);
+
+        const visibleFlatPhotos = [];
+        keysToRender.forEach(sk => {
+          (groupedBySub[sk] || []).forEach(p => visibleFlatPhotos.push(p));
+        });
+
+        let runningIdx = 0;
+        keysToRender.forEach(sk => {
+          const groupPhotos = groupedBySub[sk] || [];
+          if (groupPhotos.length === 0 && !isAdmin) return;
+
+          const headDiv = document.createElement('div');
+          headDiv.className = 'subcat-group-heading';
+          const quickAddBtnHtml = (isAdmin && sk !== 'সাধারণ')
+            ? `<button type="button" class="btn-subcat-quick-add" onclick="openAdminGalleryUploadModal('${escapeHtml(sk)}')">+ ছবি যোগ</button>`
+            : '';
+          headDiv.innerHTML = `
+            <span>🖼️ ${escapeHtml(sk)}</span>
+            <div class="subcat-group-right">
+              ${quickAddBtnHtml}
+              <span class="subcat-group-count">${toBanglaNum(groupPhotos.length)}টি</span>
+            </div>
+          `;
+          body.appendChild(headDiv);
+
+          if (groupPhotos.length === 0 && isAdmin) {
+            const emptySub = document.createElement('div');
+            emptySub.style.cssText = 'text-align:center; padding:12px; color:var(--muted); font-size:13px;';
+            emptySub.textContent = 'এই অ্যালবামে এখনো কোনো ছবি নেই।';
+            body.appendChild(emptySub);
+          } else {
+            const grid = document.createElement('div');
+            grid.className = 'gallery-grid';
+            groupPhotos.forEach(photo => {
+              grid.appendChild(buildGalleryCardElement(photo, visibleFlatPhotos, runningIdx));
+              runningIdx++;
+            });
+            body.appendChild(grid);
+          }
+        });
+      } else if (photoItems.length > 0) {
+        const grid = document.createElement('div');
+        grid.className = 'gallery-grid';
+        photoItems.forEach((photo, idx) => {
+          grid.appendChild(buildGalleryCardElement(photo, photoItems, idx));
+        });
+        body.appendChild(grid);
+      }
+
+      nonPhotoItems.forEach(item => {
+        body.appendChild(buildListingCardElement(service, item, false));
+      });
+    }
+
+    function openAdminGalleryUploadModal(presetAlbum = '') {
+      if (!isAdmin) {
+        openAdminLoginModal();
+        return;
+      }
+      activeModalServiceId = null;
+      activeModalType = 'gallery_upload';
+
+      const existingAlbums = getServiceSubCategories('gallery');
+      const suggestedAlbums = [...existingAlbums];
+      GALLERY_DEFAULT_ALBUMS.forEach(a => {
+        if (!suggestedAlbums.some(x => x.toLowerCase() === a.toLowerCase())) {
+          suggestedAlbums.push(a);
+        }
+      });
+
+      const initialAlbum = presetAlbum || (activeSubCategoryFilter !== 'ALL' && activeSubCategoryFilter !== 'সাধারণ' ? activeSubCategoryFilter : '');
+
+      document.getElementById('modalIcon').textContent = '🖼️';
+      document.getElementById('modalTitle').textContent = 'ছবি/গ্যালারীতে ছবি যুক্ত করুন';
+      document.getElementById('modalSubtitle').textContent = 'একসাথে ১টি বা অনেকগুলো ছবি বাছাই করে আপলোড করুন';
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="uploadAdminGalleryPhotos(event)" style="display:flex; flex-direction:column; gap:12px;">
+          <div class="profile-box" style="background:#ecfdf5; border-color:#6ee7b7;">
+            <div class="profile-box-head">
+              <span>📸 গ্যালারি থেকে ছবি নির্বাচন করুন (একাধিক সিলেক্ট করা যাবে) *</span>
+            </div>
+            <input type="file" id="galFilesInput" accept="image/*" multiple required onchange="previewSelectedGalleryFiles(this)" style="background:#fff; padding:9px; border-radius:10px; border:1px solid #cbd5e1; font-size:13px;" />
+            <div id="galSelectedCountText" style="font-size:12px; color:var(--primary-dark); font-weight:600;">কোনো ছবি সিলেক্ট করা হয়নি</div>
+            <div class="gallery-upload-preview" id="galSelectedPreview" style="display:none;"></div>
+          </div>
+
+          <div class="form-group">
+            <label>অ্যালবাম / স্থানের নাম (ঐচ্ছিক)</label>
+            <input type="text" id="galAlbumInput" list="galAlbumSuggestions" value="${escapeHtml(initialAlbum)}" placeholder="যেমন: শঙ্খ নদী / রেলস্টেশন / সবজি আড়ত / অনুষ্ঠান" />
+            <datalist id="galAlbumSuggestions">${suggestedAlbums.map(a => `<option value="${escapeHtml(a)}"></option>`).join('')}</datalist>
+            <div class="subcat-chip-selector" id="galAlbumChips"></div>
+          </div>
+
+          <div class="form-group">
+            <label>ছবির ক্যাপশন / বিবরণ (ঐচ্ছিক)</label>
+            <input type="text" id="galCaptionInput" placeholder="যেমন: দোহাজারী রেলওয়ে স্টেশনের বিকেলের দৃশ্য" />
+          </div>
+
+          <button type="submit" id="galUploadSubmitBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            📤 গ্যালারীতে সেভ করুন (Live)
+          </button>
+          <button type="button" class="btn-copy" style="text-align:center;" onclick="openServiceModal('gallery')">
+            ← ছবি/গ্যালারীতে ফিরে যান
+          </button>
+        </form>
+      `;
+
+      const albumInputEl = document.getElementById('galAlbumInput');
+      const chipsWrap = document.getElementById('galAlbumChips');
+
+      const syncAlbumChips = () => {
+        const cur = albumInputEl.value.trim().toLowerCase();
+        chipsWrap.querySelectorAll('.subcat-pick-pill').forEach(p => {
+          p.classList.toggle('selected', p.dataset.val.toLowerCase() === cur && cur !== '');
+        });
+      };
+
+      const clearBtn = document.createElement('button');
+      clearBtn.type = 'button';
+      clearBtn.className = 'subcat-pick-pill';
+      clearBtn.dataset.val = '';
+      clearBtn.textContent = 'সাধারণ';
+      clearBtn.onclick = () => {
+        albumInputEl.value = '';
+        syncAlbumChips();
+      };
+      chipsWrap.appendChild(clearBtn);
+
+      suggestedAlbums.forEach(alb => {
+        const pill = document.createElement('button');
+        pill.type = 'button';
+        pill.className = 'subcat-pick-pill';
+        pill.dataset.val = alb;
+        pill.textContent = alb;
+        pill.onclick = () => {
+          albumInputEl.value = alb;
+          syncAlbumChips();
+        };
+        chipsWrap.appendChild(pill);
+      });
+
+      albumInputEl.addEventListener('input', syncAlbumChips);
+      syncAlbumChips();
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function previewSelectedGalleryFiles(inputEl) {
+      const files = inputEl && inputEl.files ? Array.from(inputEl.files) : [];
+      const countEl = document.getElementById('galSelectedCountText');
+      const prevWrap = document.getElementById('galSelectedPreview');
+      if (!countEl || !prevWrap) return;
+
+      if (files.length === 0) {
+        countEl.textContent = 'কোনো ছবি সিলেক্ট করা হয়নি';
+        prevWrap.style.display = 'none';
+        prevWrap.innerHTML = '';
+        return;
+      }
+
+      countEl.textContent = `✅ ${toBanglaNum(files.length)}টি ছবি নির্বাচিত হয়েছে`;
+      prevWrap.innerHTML = '';
+      prevWrap.style.display = 'grid';
+
+      const maxPreview = Math.min(files.length, 12);
+      for (let i = 0; i < maxPreview; i++) {
+        const url = URL.createObjectURL(files[i]);
+        const img = document.createElement('img');
+        img.src = url;
+        img.alt = `Preview ${i + 1}`;
+        img.onload = () => URL.revokeObjectURL(url);
+        prevWrap.appendChild(img);
+      }
+    }
+
+    async function uploadAdminGalleryPhotos(e) {
+      e.preventDefault();
+      const inputEl = document.getElementById('galFilesInput');
+      const album = (document.getElementById('galAlbumInput') ? document.getElementById('galAlbumInput').value.trim() : '');
+      const caption = (document.getElementById('galCaptionInput') ? document.getElementById('galCaptionInput').value.trim() : '');
+      const btn = document.getElementById('galUploadSubmitBtn');
+      const files = inputEl && inputEl.files ? Array.from(inputEl.files) : [];
+
+      if (files.length === 0) {
+        showToast('অন্তত একটি ছবি বাছাই করুন');
+        return;
+      }
+
+      btn.disabled = true;
+      let uploadedCount = 0;
+
+      try {
+        if (album && album !== 'সাধারণ') {
+          const curSubs = getServiceSubCategories('gallery');
+          if (!curSubs.some(s => s.toLowerCase() === album.toLowerCase())) {
+            const allSrv = getAllServices();
+            const galSrv = allSrv.find(s => s.id === 'gallery');
+            const updatedSubs = [...curSubs, album];
+            const catPayload = {
+              subCategories: updatedSubs,
+              updatedAt: serverTimestamp()
+            };
+            if (galSrv && galSrv.isDefaultCat) {
+              catPayload.replacesDefaultCatId = 'gallery';
+              catPayload.deletedDefaultCat = false;
+              catPayload.title = galSrv.title;
+              catPayload.sub = galSrv.sub;
+              catPayload.icon = galSrv.icon;
+              catPayload.keywords = galSrv.keywords || '';
+            }
+            await setDoc(doc(db, CATEGORIES_COL, 'gallery'), catPayload, { merge: true });
+          }
+          activeSubCategoryFilter = album;
+        }
+
+        for (let i = 0; i < files.length; i++) {
+          btn.textContent = `আপলোড হচ্ছে (${toBanglaNum(i + 1)}/${toBanglaNum(files.length)})...`;
+          let compressed = await compressImageFile(files[i], 1000, 0.78);
+          if (compressed.length > 820000) {
+            compressed = await compressImageFile(files[i], 760, 0.64);
+          }
+
+          const itemCaption = files.length === 1
+            ? caption
+            : (caption ? `${caption} (${toBanglaNum(i + 1)})` : '');
+
+          const itemName = itemCaption || album || 'দোহাজারী গ্যালারী ছবি';
+
+          await addDoc(collection(db, LISTINGS_COL), {
+            serviceId: 'gallery',
+            subCategory: album,
+            name: itemName,
+            tag: album || 'ছবি/গ্যালারী',
+            phone: '',
+            desc: itemCaption,
+            img: compressed,
+            highlight: false,
+            createdAt: serverTimestamp()
+          });
+          uploadedCount++;
+        }
+
+        activeModalType = null;
+        showToast(`✅ ${toBanglaNum(uploadedCount)}টি ছবি গ্যালারীতে যুক্ত হয়েছে!`);
+        openServiceModal('gallery');
+      } catch (err) {
+        console.error(err);
+        showToast('❌ ছবি আপলোড করতে সমস্যা হয়েছে! আবার চেষ্টা করুন।');
+        btn.disabled = false;
+        btn.textContent = '📤 গ্যালারীতে সেভ করুন (Live)';
+      }
+    }
+
+    function openAdminEditGalleryPhotoModal(item) {
+      if (!isAdmin) return;
+      activeModalServiceId = null;
+      activeModalType = 'gallery_edit';
+      window._draftEditGalleryImg = item.img || '';
+
+      const existingAlbums = getServiceSubCategories('gallery');
+      const suggestedAlbums = [...existingAlbums];
+      GALLERY_DEFAULT_ALBUMS.forEach(a => {
+        if (!suggestedAlbums.some(x => x.toLowerCase() === a.toLowerCase())) {
+          suggestedAlbums.push(a);
+        }
+      });
+
+      document.getElementById('modalIcon').textContent = '✏️';
+      document.getElementById('modalTitle').textContent = 'গ্যালারী ছবি এডিট করুন';
+      document.getElementById('modalSubtitle').textContent = 'ছবির ক্যাপশন, অ্যালবাম বা ছবি পরিবর্তন করুন';
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="saveAdminEditedGalleryPhoto(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <input type="hidden" id="editGalId" value="${escapeHtml(item.id)}" />
+
+          <div class="profile-box">
+            <div class="profile-box-head">
+              <span>বর্তমান ছবি (চাইলে নতুন ছবি দিয়ে বদলাতে পারেন)</span>
+            </div>
+            <div class="profile-preview-row">
+              <img id="editGalPreviewImg" class="profile-thumb wide" src="${escapeHtml(item.img || '')}" />
+              <div style="flex:1;">
+                <input type="file" accept="image/*" onchange="handleEditGalleryPhotoSelect(this)" style="width:100%; font-size:12.5px;" />
+                <div style="font-size:11.5px; color:var(--muted); margin-top:4px;">নতুন ছবি না দিলে আগের ছবিই থাকবে</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>অ্যালবাম / স্থানের নাম (ঐচ্ছিক)</label>
+            <input type="text" id="editGalAlbum" list="editGalAlbumList" value="${escapeHtml(item.subCategory || '')}" placeholder="যেমন: শঙ্খ নদী / রেলস্টেশন" />
+            <datalist id="editGalAlbumList">${suggestedAlbums.map(a => `<option value="${escapeHtml(a)}"></option>`).join('')}</datalist>
+          </div>
+
+          <div class="form-group">
+            <label>ছবির ক্যাপশন / বিবরণ (ঐচ্ছিক)</label>
+            <input type="text" id="editGalCaption" value="${escapeHtml(item.desc || '')}" placeholder="ছবির ক্যাপশন লিখুন" />
+          </div>
+
+          <button type="submit" id="editGalSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            ✅ পরিবর্তন সেভ করুন
+          </button>
+          <button type="button" class="btn-copy" style="text-align:center;" onclick="openServiceModal('gallery')">
+            ← বাতিল করুন
+          </button>
+        </form>
+      `;
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    async function handleEditGalleryPhotoSelect(inputEl) {
+      const file = inputEl && inputEl.files && inputEl.files[0];
+      if (!file) return;
+      showToast('ছবি প্রসেস হচ্ছে...');
+      try {
+        let compressed = await compressImageFile(file, 1000, 0.78);
+        if (compressed.length > 820000) {
+          compressed = await compressImageFile(file, 760, 0.64);
+        }
+        window._draftEditGalleryImg = compressed;
+        const prev = document.getElementById('editGalPreviewImg');
+        if (prev) prev.src = compressed;
+        showToast('✅ নতুন ছবি প্রস্তুত!');
+      } catch (err) {
+        console.error(err);
+        showToast('❌ ছবিটি লোড করা যায়নি');
+      }
+    }
+
+    async function saveAdminEditedGalleryPhoto(e) {
+      e.preventDefault();
+      const btn = document.getElementById('editGalSaveBtn');
+      btn.disabled = true;
+      btn.textContent = 'আপডেট হচ্ছে...';
+
+      const id = document.getElementById('editGalId').value;
+      const album = document.getElementById('editGalAlbum').value.trim();
+      const caption = document.getElementById('editGalCaption').value.trim();
+      const imgData = window._draftEditGalleryImg || '';
+
+      try {
+        await setDoc(doc(db, LISTINGS_COL, id), {
+          serviceId: 'gallery',
+          subCategory: album,
+          name: caption || album || 'দোহাজারী গ্যালারী ছবি',
+          tag: album || 'ছবি/গ্যালারী',
+          desc: caption,
+          img: imgData,
+          updatedAt: serverTimestamp()
+        }, { merge: true });
+
+        activeModalType = null;
+        showToast('✅ ছবিটি আপডেট হয়েছে!');
+        openServiceModal('gallery');
+      } catch (err) {
+        console.error(err);
+        showToast('❌ আপডেট করতে সমস্যা হয়েছে');
+        btn.disabled = false;
+        btn.textContent = '✅ পরিবর্তন সেভ করুন';
+      }
+    }
+
+    // ==================== HERITAGE / HISTORICAL PLACES & HISTORY ====================
+
+    function getHeritagePhotoList(item) {
+      const arr = [];
+      if (Array.isArray(item.imgs) && item.imgs.length > 0) {
+        item.imgs.forEach(src => { if (src) arr.push(src); });
+      } else if (item.img) {
+        arr.push(item.img);
+      }
+      return arr;
+    }
+
+    function toggleHeritageReadMore(btn) {
+      const bodyEl = btn.closest('.heritage-body');
+      const descEl = bodyEl ? bodyEl.querySelector('.heritage-desc') : null;
+      if (!descEl) return;
+      const isClamped = descEl.classList.toggle('clamped');
+      btn.textContent = isClamped ? 'বিস্তারিত পড়ুন ▾' : 'সংক্ষিপ্ত করুন ▴';
+    }
+
+    function buildHeritageCardElement(service, item) {
+      const key = `${service.id}_${item.id}`;
+      const isSaved = savedItems.some(s => s.key === key);
+      const photos = getHeritagePhotoList(item);
+      const lightboxEntries = photos.map((pSrc, pIdx) => ({
+        img: pSrc,
+        subCategory: item.subCategory || item.tag || 'ঐতিহাসিক স্থাপনা ও ইতিহাস',
+        desc: photos.length > 1 ? `${item.name} (${toBanglaNum(pIdx + 1)}/${toBanglaNum(photos.length)})` : item.name
+      }));
+
+      const card = document.createElement('article');
+      card.className = `heritage-card ${item.highlight ? 'highlight' : ''}`;
+
+      if (photos.length > 0) {
+        const coverWrap = document.createElement('div');
+        coverWrap.className = 'heritage-cover-wrap';
+        coverWrap.onclick = () => openGalleryLightbox(lightboxEntries, 0);
+        coverWrap.innerHTML = `
+          <img src="${escapeHtml(photos[0])}" alt="${escapeHtml(item.name)}" loading="lazy" />
+          ${item.tag ? `<span class="heritage-era-overlay">${escapeHtml(item.tag)}</span>` : ''}
+          <span class="heritage-photo-count">${photos.length > 1 ? `🖼️ ${toBanglaNum(photos.length)}টি ছবি • বড় করে দেখুন` : '🔍 বড় করে দেখুন'}</span>
+        `;
+        card.appendChild(coverWrap);
+
+        if (photos.length > 1) {
+          const strip = document.createElement('div');
+          strip.className = 'heritage-extra-strip';
+          photos.forEach((pSrc, idx) => {
+            const thumb = document.createElement('img');
+            thumb.src = pSrc;
+            thumb.alt = `${item.name} — ছবি ${idx + 1}`;
+            thumb.className = 'heritage-extra-thumb';
+            thumb.onclick = () => openGalleryLightbox(lightboxEntries, idx);
+            strip.appendChild(thumb);
+          });
+          card.appendChild(strip);
+        }
+      }
+
+      const bodyDiv = document.createElement('div');
+      bodyDiv.className = 'heritage-body';
+
+      const titleRow = document.createElement('div');
+      titleRow.className = 'heritage-title-row';
+      titleRow.innerHTML = `
+        <div class="heritage-title">${escapeHtml(item.name)}</div>
+        ${photos.length === 0 && item.tag ? `<span class="listing-tag">${escapeHtml(item.tag)}</span>` : ''}
+      `;
+      bodyDiv.appendChild(titleRow);
+
+      if (item.location || item.subCategory) {
+        const metaRow = document.createElement('div');
+        metaRow.className = 'heritage-meta-row';
+        if (item.location) {
+          metaRow.innerHTML += `<span class="heritage-loc-chip">📍 ${escapeHtml(item.location)}</span>`;
+        }
+        if (item.subCategory) {
+          metaRow.innerHTML += `<span class="heritage-loc-chip">🗂️ ${escapeHtml(item.subCategory)}</span>`;
+        }
+        bodyDiv.appendChild(metaRow);
+      }
+
+      const descText = String(item.desc || '').trim();
+      if (descText) {
+        const isLong = descText.length > 260 || descText.split('\n').length > 4;
+        const descEl = document.createElement('div');
+        descEl.className = `heritage-desc ${isLong ? 'clamped' : ''}`;
+        descEl.textContent = descText;
+        bodyDiv.appendChild(descEl);
+
+        if (isLong) {
+          const moreBtn = document.createElement('button');
+          moreBtn.type = 'button';
+          moreBtn.className = 'heritage-read-more';
+          moreBtn.textContent = 'বিস্তারিত পড়ুন ▾';
+          moreBtn.onclick = () => toggleHeritageReadMore(moreBtn);
+          bodyDiv.appendChild(moreBtn);
+        }
+      }
+
+      const actionsDiv = document.createElement('div');
+      actionsDiv.className = 'listing-actions';
+
+      const copyBtn = document.createElement('button');
+      copyBtn.type = 'button';
+      copyBtn.className = 'btn-copy';
+      copyBtn.textContent = '📋 লেখা কপি';
+      copyBtn.onclick = () => copyText(`${item.name}${item.location ? ' (' + item.location + ')' : ''}\n\n${descText}`);
+      actionsDiv.appendChild(copyBtn);
+
+      const saveBtn = document.createElement('button');
+      saveBtn.type = 'button';
+      saveBtn.className = `btn-save ${isSaved ? 'saved' : ''}`;
+      saveBtn.textContent = isSaved ? '★ সংরক্ষিত' : '☆ সংরক্ষণ করুন';
+      saveBtn.onclick = () => toggleSave(key, service.title, item.name, descText, '', saveBtn);
+      actionsDiv.appendChild(saveBtn);
+
+      if (isAdmin) {
+        const editBtn = document.createElement('button');
+        editBtn.type = 'button';
+        editBtn.className = 'btn-edit-admin';
+        editBtn.textContent = '✏️ Edit';
+        editBtn.onclick = () => openAdminHeritageEditModal(item);
+        actionsDiv.appendChild(editBtn);
+
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'btn-del-admin';
+        delBtn.textContent = '🗑️ Delete';
+        delBtn.onclick = () => deleteAdminListing(item);
+        actionsDiv.appendChild(delBtn);
+      }
+
+      bodyDiv.appendChild(actionsDiv);
+      card.appendChild(bodyDiv);
+      return card;
+    }
+
+    function renderHeritageModalBody(body, service, items) {
+      if (items.length === 0) {
+        const emptyMsg = document.createElement('div');
+        emptyMsg.style.cssText = 'text-align:center; padding:26px 12px; color:var(--muted); font-size:13.5px; background:#f8fafc; border-radius:14px; border:1px dashed #cbd5e1;';
+        emptyMsg.innerHTML = isAdmin
+          ? `<div style="font-size:34px; margin-bottom:6px;">🏰</div>
+             <div style="font-weight:700; color:var(--text); margin-bottom:4px;">এখনো কোনো ঐতিহাসিক স্থাপনা বা ইতিহাস যুক্ত করা হয়নি</div>
+             <div>উপরের <strong>"🏰 + ছবি ও ইতিহাস যোগ"</strong> বাটনে চেপে ছবি ও বর্ণনা যুক্ত করুন।</div>`
+          : `<div style="font-size:34px; margin-bottom:6px;">🏰</div>
+             <div style="font-weight:700; color:var(--text); margin-bottom:4px;">এই বিভাগে এখনো কোনো তথ্য যুক্ত করা হয়নি</div>
+             <div>শীঘ্রই দোহাজারীর ঐতিহাসিক স্থাপনা ও ইতিহাসের বিবরণ যুক্ত করা হবে।</div>`;
+        body.appendChild(emptyMsg);
+        return;
+      }
+
+      const subCats = getServiceSubCategories('heritage', items);
+
+      if (subCats.length > 0) {
+        const subBar = document.createElement('div');
+        subBar.className = 'subcat-filter-bar';
+
+        const allSubBtn = document.createElement('button');
+        allSubBtn.type = 'button';
+        allSubBtn.className = `subcat-tab-btn ${activeSubCategoryFilter === 'ALL' ? 'active' : ''}`;
+        allSubBtn.textContent = `সব (${toBanglaNum(items.length)})`;
+        allSubBtn.onclick = () => setSubCategoryFilter('ALL');
+        subBar.appendChild(allSubBtn);
+
+        const groupedBySub = {};
+        items.forEach(it => {
+          const keySub = (it.subCategory && it.subCategory.trim()) ? it.subCategory.trim() : 'সাধারণ';
+          if (!groupedBySub[keySub]) groupedBySub[keySub] = [];
+          groupedBySub[keySub].push(it);
+        });
+
+        const orderedSubKeys = [
+          ...subCats,
+          ...Object.keys(groupedBySub).filter(k => k !== 'সাধারণ' && !subCats.some(s => s.toLowerCase() === k.toLowerCase())),
+          ...(groupedBySub['সাধারণ'] ? ['সাধারণ'] : [])
+        ];
+
+        orderedSubKeys.forEach(sk => {
+          const cnt = (groupedBySub[sk] || []).length;
+          const sBtn = document.createElement('button');
+          sBtn.type = 'button';
+          sBtn.className = `subcat-tab-btn ${activeSubCategoryFilter === sk ? 'active' : ''}`;
+          sBtn.textContent = `${sk} (${toBanglaNum(cnt)})`;
+          sBtn.onclick = () => setSubCategoryFilter(sk);
+          subBar.appendChild(sBtn);
+        });
+
+        body.appendChild(subBar);
+
+        const keysToRender = activeSubCategoryFilter === 'ALL'
+          ? orderedSubKeys
+          : orderedSubKeys.filter(k => k === activeSubCategoryFilter);
+
+        keysToRender.forEach(sk => {
+          const groupItems = groupedBySub[sk] || [];
+          if (groupItems.length === 0 && !isAdmin) return;
+
+          const headDiv = document.createElement('div');
+          headDiv.className = 'subcat-group-heading';
+          const quickAddBtnHtml = (isAdmin && sk !== 'সাধারণ')
+            ? `<button type="button" class="btn-subcat-quick-add" onclick="openAdminHeritageAddModal('${escapeHtml(sk)}')">+ যোগ করুন</button>`
+            : '';
+          headDiv.innerHTML = `
+            <span>🏰 ${escapeHtml(sk)}</span>
+            <div class="subcat-group-right">
+              ${quickAddBtnHtml}
+              <span class="subcat-group-count">${toBanglaNum(groupItems.length)}টি</span>
+            </div>
+          `;
+          body.appendChild(headDiv);
+
+          if (groupItems.length === 0 && isAdmin) {
+            const emptySub = document.createElement('div');
+            emptySub.style.cssText = 'text-align:center; padding:12px; color:var(--muted); font-size:13px;';
+            emptySub.textContent = 'এই বিভাগে এখনো কোনো ঐতিহাসিক তথ্য নেই।';
+            body.appendChild(emptySub);
+          } else {
+            groupItems.forEach(item => {
+              body.appendChild(buildHeritageCardElement(service, item));
+            });
+          }
+        });
+      } else {
+        items.forEach(item => {
+          body.appendChild(buildHeritageCardElement(service, item));
+        });
+      }
+    }
+
+    function renderHeritageDraftPhotosUI() {
+      const wrap = document.getElementById('herDraftPhotosWrap');
+      if (!wrap) return;
+      const list = window._draftHeritageImgs || [];
+      if (list.length === 0) {
+        wrap.innerHTML = '';
+        wrap.style.display = 'none';
+        return;
+      }
+      wrap.style.display = 'grid';
+      wrap.innerHTML = list.map((src, idx) => `
+        <div class="heritage-draft-tile">
+          <img src="${escapeHtml(src)}" alt="ছবি ${idx + 1}" />
+          <button type="button" class="heritage-draft-remove" onclick="removeHeritageDraftPhoto(${idx})" title="ছবি সরান">✕</button>
+        </div>
+      `).join('');
+    }
+
+    async function handleHeritagePhotoSelect(inputEl) {
+      const files = inputEl && inputEl.files ? Array.from(inputEl.files) : [];
+      if (files.length === 0) return;
+
+      if (!Array.isArray(window._draftHeritageImgs)) window._draftHeritageImgs = [];
+      const remainingSlots = 3 - window._draftHeritageImgs.length;
+      if (remainingSlots <= 0) {
+        showToast('একটি পোস্টে সর্বোচ্চ ৩টি ছবি যুক্ত করা যাবে');
+        inputEl.value = '';
+        return;
+      }
+
+      const toProcess = files.slice(0, remainingSlots);
+      showToast('ছবি প্রসেস হচ্ছে...');
+
+      const totalAfter = window._draftHeritageImgs.length + toProcess.length;
+      const maxW = totalAfter === 1 ? 920 : (totalAfter === 2 ? 720 : 600);
+      const qual = totalAfter === 1 ? 0.74 : (totalAfter === 2 ? 0.66 : 0.60);
+
+      try {
+        for (const f of toProcess) {
+          let compressed = await compressImageFile(f, maxW, qual);
+          if (compressed.length > 260000 && totalAfter > 1) {
+            compressed = await compressImageFile(f, 540, 0.56);
+          }
+          window._draftHeritageImgs.push(compressed);
+        }
+        renderHeritageDraftPhotosUI();
+        inputEl.value = '';
+        showToast(`✅ মোট ${toBanglaNum(window._draftHeritageImgs.length)}টি ছবি প্রস্তুত!`);
+      } catch (err) {
+        console.error(err);
+        showToast('❌ ছবিটি লোড করা যায়নি');
+      }
+    }
+
+    function removeHeritageDraftPhoto(idx) {
+      if (!Array.isArray(window._draftHeritageImgs)) return;
+      window._draftHeritageImgs.splice(idx, 1);
+      renderHeritageDraftPhotosUI();
+      showToast('ছবিটি সরানো হয়েছে');
+    }
+
+    function openAdminHeritageAddModal(presetSubCat = '') {
+      if (!isAdmin) {
+        openAdminLoginModal();
+        return;
+      }
+      activeModalServiceId = null;
+      activeModalType = 'heritage_add';
+      window._draftHeritageImgs = [];
+
+      const existingSubs = getServiceSubCategories('heritage');
+      const suggestedSubs = [...existingSubs];
+      HERITAGE_DEFAULT_SUBCATS.forEach(s => {
+        if (!suggestedSubs.some(x => x.toLowerCase() === s.toLowerCase())) {
+          suggestedSubs.push(s);
+        }
+      });
+
+      const initialSub = presetSubCat || (activeSubCategoryFilter !== 'ALL' && activeSubCategoryFilter !== 'সাধারণ' ? activeSubCategoryFilter : '');
+
+      document.getElementById('modalIcon').textContent = '🏰';
+      document.getElementById('modalTitle').textContent = 'ঐতিহাসিক স্থাপনা ও ইতিহাস যোগ';
+      document.getElementById('modalSubtitle').textContent = 'ছবি ও বিস্তারিত ইতিহাসের বর্ণনা যুক্ত করুন (Live)';
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="saveAdminHeritageItem(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <input type="hidden" id="herEditMode" value="add" />
+          <input type="hidden" id="herItemId" value="" />
+          <input type="hidden" id="herIsDefault" value="0" />
+          <input type="hidden" id="herDefaultId" value="" />
+
+          <div class="profile-box" style="background:#ecfdf5; border-color:#6ee7b7;">
+            <div class="profile-box-head">
+              <span>📸 স্থাপনা বা ইতিহাসের ছবি যুক্ত করুন (১ থেকে ৩টি ছবি)</span>
+            </div>
+            <input type="file" accept="image/*" multiple onchange="handleHeritagePhotoSelect(this)" style="background:#fff; padding:8px; border-radius:9px; border:1px solid #cbd5e1; font-size:13px;" />
+            <div style="font-size:11.5px; color:var(--muted);">একটি স্থাপনার ১ থেকে ৩টি পর্যন্ত ছবি দিতে পারবেন। ছবি না দিলেও শুধু লেখা সেভ করা যাবে।</div>
+            <div class="heritage-draft-grid" id="herDraftPhotosWrap" style="display:none;"></div>
+          </div>
+
+          <div class="form-group">
+            <label>স্থাপনা বা ইতিহাসের শিরোনাম *</label>
+            <input type="text" id="herName" placeholder="যেমন: দোহাজারী প্রাচীন জামে মসজিদ / শঙ্খ পাড়ের ইতিহাস" required />
+          </div>
+
+          <div class="form-group">
+            <label>সময়কাল / ধরন (ট্যাগ) *</label>
+            <input type="text" id="herTag" placeholder="যেমন: মোগল আমল / ব্রিটিশ আমল / প্রাচীন স্থাপনা / ১৯৭১" required />
+          </div>
+
+          <div class="form-group">
+            <label>সাব-ক্যাটাগরি (ঐচ্ছিক)</label>
+            <input type="text" id="herSubCat" list="herSubCatList" value="${escapeHtml(initialSub)}" placeholder="যেমন: প্রাচীন স্থাপনা / ধর্মীয় ঐতিহ্য / ঐতিহাসিক ঘটনা" />
+            <datalist id="herSubCatList">${suggestedSubs.map(s => `<option value="${escapeHtml(s)}"></option>`).join('')}</datalist>
+            <div class="subcat-chip-selector" id="herSubCatChips"></div>
+          </div>
+
+          <div class="form-group">
+            <label>অবস্থান / ঠিকানা (ঐচ্ছিক)</label>
+            <input type="text" id="herLocation" placeholder="যেমন: জামিজুরি, দোহাজারী পৌরসভা, চন্দনাইশ" />
+          </div>
+
+          <div class="form-group">
+            <label>ইতিহাসের বিস্তারিত বর্ণনা *</label>
+            <textarea id="herDesc" rows="5" placeholder="এখানে স্থাপনাটির নির্মাণকাল, ঐতিহাসিক গুরুত্ব ও সম্পূর্ণ ইতিহাসের বিবরণ লিখুন..." required></textarea>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" id="herHighlight" checked />
+            <span>বিশেষ ঐতিহ্য হিসেবে সবুজ হাইলাইট কার্ডে দেখান</span>
+          </label>
+
+          <button type="submit" id="herSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            💾 ছবি ও ইতিহাস সেভ করুন (Live)
+          </button>
+          <button type="button" class="btn-copy" style="text-align:center;" onclick="openServiceModal('heritage')">
+            ← ঐতিহাসিক স্থাপনা ও ইতিহাসে ফিরে যান
+          </button>
+        </form>
+      `;
+
+      bindHeritageSubCatChips(suggestedSubs);
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function openAdminHeritageEditModal(item) {
+      if (!isAdmin) return;
+      activeModalServiceId = null;
+      activeModalType = 'heritage_edit';
+      window._draftHeritageImgs = [...getHeritagePhotoList(item)];
+
+      const existingSubs = getServiceSubCategories('heritage');
+      const suggestedSubs = [...existingSubs];
+      HERITAGE_DEFAULT_SUBCATS.forEach(s => {
+        if (!suggestedSubs.some(x => x.toLowerCase() === s.toLowerCase())) {
+          suggestedSubs.push(s);
+        }
+      });
+
+      document.getElementById('modalIcon').textContent = '✏️';
+      document.getElementById('modalTitle').textContent = 'ইতিহাস ও ছবি পরিবর্তন (Edit)';
+      document.getElementById('modalSubtitle').textContent = 'আপডেট করলে সাথে সাথে সবার ফোনে পরিবর্তন হবে';
+
+      const body = document.getElementById('modalBody');
+      body.innerHTML = `
+        <form onsubmit="saveAdminHeritageItem(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <input type="hidden" id="herEditMode" value="edit" />
+          <input type="hidden" id="herItemId" value="${escapeHtml(item.id)}" />
+          <input type="hidden" id="herIsDefault" value="${item.isDefault ? '1' : '0'}" />
+          <input type="hidden" id="herDefaultId" value="${escapeHtml(item.defaultId || '')}" />
+
+          <div class="profile-box" style="background:#ecfdf5; border-color:#6ee7b7;">
+            <div class="profile-box-head">
+              <span>📸 স্থাপনা বা ইতিহাসের ছবি (সর্বোচ্চ ৩টি)</span>
+            </div>
+            <input type="file" accept="image/*" multiple onchange="handleHeritagePhotoSelect(this)" style="background:#fff; padding:8px; border-radius:9px; border:1px solid #cbd5e1; font-size:13px;" />
+            <div style="font-size:11.5px; color:var(--muted);">নতুন ছবি যোগ করতে বা আগের ছবি সরাতে পারেন।</div>
+            <div class="heritage-draft-grid" id="herDraftPhotosWrap" style="display:none;"></div>
+          </div>
+
+          <div class="form-group">
+            <label>স্থাপনা বা ইতিহাসের শিরোনাম *</label>
+            <input type="text" id="herName" value="${escapeHtml(item.name)}" required />
+          </div>
+
+          <div class="form-group">
+            <label>সময়কাল / ধরন (ট্যাগ) *</label>
+            <input type="text" id="herTag" value="${escapeHtml(item.tag)}" required />
+          </div>
+
+          <div class="form-group">
+            <label>সাব-ক্যাটাগরি (ঐচ্ছিক)</label>
+            <input type="text" id="herSubCat" list="herSubCatList" value="${escapeHtml(item.subCategory || '')}" placeholder="যেমন: প্রাচীন স্থাপনা / ধর্মীয় ঐতিহ্য" />
+            <datalist id="herSubCatList">${suggestedSubs.map(s => `<option value="${escapeHtml(s)}"></option>`).join('')}</datalist>
+            <div class="subcat-chip-selector" id="herSubCatChips"></div>
+          </div>
+
+          <div class="form-group">
+            <label>অবস্থান / ঠিকানা (ঐচ্ছিক)</label>
+            <input type="text" id="herLocation" value="${escapeHtml(item.location || '')}" placeholder="যেমন: দোহাজারী পৌরসভা, চন্দনাইশ" />
+          </div>
+
+          <div class="form-group">
+            <label>ইতিহাসের বিস্তারিত বর্ণনা *</label>
+            <textarea id="herDesc" rows="5" required>${escapeHtml(item.desc)}</textarea>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" id="herHighlight" ${item.highlight ? 'checked' : ''} />
+            <span>বিশেষ ঐতিহ্য হিসেবে সবুজ হাইলাইট কার্ডে দেখান</span>
+          </label>
+
+          <button type="submit" id="herSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
+            ✅ পরিবর্তন সেভ করুন
+          </button>
+          <button type="button" class="btn-copy" style="text-align:center;" onclick="openServiceModal('heritage')">
+            ← বাতিল করুন
+          </button>
+        </form>
+      `;
+
+      renderHeritageDraftPhotosUI();
+      bindHeritageSubCatChips(suggestedSubs);
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function bindHeritageSubCatChips(suggestedSubs) {
+      const subInputEl = document.getElementById('herSubCat');
+      const chipsWrap = document.getElementById('herSubCatChips');
+      if (!subInputEl || !chipsWrap) return;
+
+      const syncChips = () => {
+        const cur = subInputEl.value.trim().toLowerCase();
+        chipsWrap.querySelectorAll('.subcat-pick-pill').forEach(p => {
+          p.classList.toggle('selected', p.dataset.val.toLowerCase() === cur && cur !== '');
+        });
+      };
+
+      const clearBtn = document.createElement('button');
+      clearBtn.type = 'button';
+      clearBtn.className = 'subcat-pick-pill';
+      clearBtn.dataset.val = '';
+      clearBtn.textContent = 'সাধারণ';
+      clearBtn.onclick = () => {
+        subInputEl.value = '';
+        syncChips();
+      };
+      chipsWrap.appendChild(clearBtn);
+
+      suggestedSubs.forEach(s => {
+        const pill = document.createElement('button');
+        pill.type = 'button';
+        pill.className = 'subcat-pick-pill';
+        pill.dataset.val = s;
+        pill.textContent = s;
+        pill.onclick = () => {
+          subInputEl.value = s;
+          syncChips();
+        };
+        chipsWrap.appendChild(pill);
+      });
+
+      subInputEl.addEventListener('input', syncChips);
+      syncChips();
+    }
+
+    async function saveAdminHeritageItem(e) {
+      e.preventDefault();
+      const btn = document.getElementById('herSaveBtn');
+      const origLabel = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'সেভ হচ্ছে...';
+
+      const mode = document.getElementById('herEditMode').value;
+      const itemId = document.getElementById('herItemId').value;
+      const isDefault = document.getElementById('herIsDefault').value === '1';
+      const defaultId = document.getElementById('herDefaultId').value;
+
+      const name = document.getElementById('herName').value.trim();
+      const tag = document.getElementById('herTag').value.trim();
+      const subCategory = document.getElementById('herSubCat').value.trim();
+      const location = document.getElementById('herLocation').value.trim();
+      const desc = document.getElementById('herDesc').value.trim();
+      const highlight = document.getElementById('herHighlight').checked;
+      const imgs = Array.isArray(window._draftHeritageImgs) ? window._draftHeritageImgs.filter(Boolean) : [];
+      const primaryImg = imgs.length > 0 ? imgs[0] : '';
+
+      const payload = {
+        serviceId: 'heritage',
+        subCategory,
+        name,
+        tag,
+        location,
+        phone: '',
+        desc,
+        img: primaryImg,
+        imgs,
+        highlight,
+        updatedAt: serverTimestamp()
+      };
+
+      if (JSON.stringify(payload).length > 900000) {
+        showToast('❌ ছবির মোট সাইজ বেশি বড় হয়ে গেছে — ১টি ছবি কমিয়ে চেষ্টা করুন');
+        btn.disabled = false;
+        btn.textContent = origLabel;
+        return;
+      }
+
+      try {
+        if (subCategory && subCategory !== 'সাধারণ') {
+          const curSubs = getServiceSubCategories('heritage');
+          if (!curSubs.some(s => s.toLowerCase() === subCategory.toLowerCase())) {
+            const allSrv = getAllServices();
+            const herSrv = allSrv.find(s => s.id === 'heritage');
+            const updatedSubs = [...curSubs, subCategory];
+            const catPayload = {
+              subCategories: updatedSubs,
+              updatedAt: serverTimestamp()
+            };
+            if (herSrv && herSrv.isDefaultCat) {
+              catPayload.replacesDefaultCatId = 'heritage';
+              catPayload.deletedDefaultCat = false;
+              catPayload.title = herSrv.title;
+              catPayload.sub = herSrv.sub;
+              catPayload.icon = herSrv.icon;
+              catPayload.keywords = herSrv.keywords || '';
+            }
+            await setDoc(doc(db, CATEGORIES_COL, 'heritage'), catPayload, { merge: true });
+          }
+          activeSubCategoryFilter = subCategory;
+        }
+
+        if (mode === 'edit') {
+          if (isDefault) {
+            payload.replacesDefaultId = defaultId;
+            payload.deletedDefault = false;
+            await setDoc(doc(db, LISTINGS_COL, defaultId), payload);
+          } else {
+            if (defaultId) {
+              payload.replacesDefaultId = defaultId;
+              payload.deletedDefault = false;
+            }
+            await setDoc(doc(db, LISTINGS_COL, itemId), payload, { merge: true });
+          }
+          showToast('✅ ঐতিহাসিক তথ্য আপডেট হয়েছে!');
+        } else {
+          payload.createdAt = serverTimestamp();
+          await addDoc(collection(db, LISTINGS_COL), payload);
+          showToast('✅ নতুন ঐতিহাসিক স্থাপনা ও ইতিহাস যুক্ত হয়েছে!');
+        }
+
+        activeModalType = null;
+        openServiceModal('heritage');
+      } catch (err) {
+        console.error(err);
+        showToast('❌ সেভ করতে সমস্যা হয়েছে! আবার চেষ্টা করুন।');
+        btn.disabled = false;
+        btn.textContent = origLabel;
+      }
+    }
+
+    // ==================== FULL-SCREEN LIGHTBOX VIEWER ====================
+
+    function openGalleryLightbox(list, startIndex = 0) {
+      if (!Array.isArray(list) || list.length === 0) return;
+      activeGalleryLightboxList = list;
+      activeGalleryLightboxIndex = Math.max(0, Math.min(startIndex, list.length - 1));
+      renderGalleryLightbox();
+      document.getElementById('galleryLightbox').classList.add('open');
+    }
+
+    function renderGalleryLightbox() {
+      const list = activeGalleryLightboxList;
+      if (!list || list.length === 0) return;
+      const item = list[activeGalleryLightboxIndex];
+      if (!item) return;
+
+      const imgEl = document.getElementById('lightboxImg');
+      const counterEl = document.getElementById('lightboxCounter');
+      const albumEl = document.getElementById('lightboxAlbumTag');
+      const capEl = document.getElementById('lightboxCaption');
+      const prevBtn = document.getElementById('lightboxPrevBtn');
+      const nextBtn = document.getElementById('lightboxNextBtn');
+
+      if (imgEl) imgEl.src = item.img || '';
+      if (counterEl) {
+        counterEl.textContent = `${toBanglaNum(activeGalleryLightboxIndex + 1)} / ${toBanglaNum(list.length)}`;
+      }
+      if (albumEl) {
+        const alb = (item.subCategory && item.subCategory.trim()) ? item.subCategory.trim() : '';
+        albumEl.textContent = alb;
+        albumEl.style.display = alb ? 'inline-block' : 'none';
+      }
+      if (capEl) {
+        const cap = (item.desc && item.desc.trim()) ? item.desc.trim() : '';
+        capEl.textContent = cap;
+      }
+      if (prevBtn) prevBtn.style.display = list.length > 1 ? 'grid' : 'none';
+      if (nextBtn) nextBtn.style.display = list.length > 1 ? 'grid' : 'none';
+    }
+
+    function moveGalleryLightbox(delta) {
+      const len = activeGalleryLightboxList.length;
+      if (len <= 1) return;
+      activeGalleryLightboxIndex = ((activeGalleryLightboxIndex + delta) % len + len) % len;
+      renderGalleryLightbox();
+    }
+
+    function closeGalleryLightbox() {
+      document.getElementById('galleryLightbox').classList.remove('open');
+    }
+
+    function closeLightboxOnBackdrop(e) {
+      if (e.target.id === 'galleryLightbox' || e.target.id === 'lightboxStage') {
+        closeGalleryLightbox();
+      }
+    }
+
+    function downloadCurrentGalleryPhoto() {
+      const item = activeGalleryLightboxList[activeGalleryLightboxIndex];
+      if (!item || !item.img) return;
+      const a = document.createElement('a');
+      a.href = item.img;
+      a.download = `amar-dohazari-photo-${activeGalleryLightboxIndex + 1}.jpg`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      showToast('⬇️ ছবি ডাউনলোড শুরু হয়েছে...');
+    }
+
+    function initGalleryLightboxTouch() {
+      const stage = document.getElementById('lightboxStage');
+      if (!stage || stage.dataset.touchBound) return;
+      stage.dataset.touchBound = '1';
+
+      stage.addEventListener('touchstart', e => {
+        if (e.touches && e.touches.length === 1) {
+          lightboxTouchStartX = e.touches[0].clientX;
+        }
+      }, { passive: true });
+
+      stage.addEventListener('touchend', e => {
+        if (e.changedTouches && e.changedTouches.length === 1) {
+          const diffX = e.changedTouches[0].clientX - lightboxTouchStartX;
+          if (Math.abs(diffX) > 40) {
+            moveGalleryLightbox(diffX < 0 ? 1 : -1);
+          }
+        }
+      }, { passive: true });
+
+      document.addEventListener('keydown', e => {
+        const lb = document.getElementById('galleryLightbox');
+        if (!lb || !lb.classList.contains('open')) return;
+        if (e.key === 'Escape') closeGalleryLightbox();
+        else if (e.key === 'ArrowRight') moveGalleryLightbox(1);
+        else if (e.key === 'ArrowLeft') moveGalleryLightbox(-1);
+      });
+    }
+
+    // ==================== SITE PROFILE & HERO BANNER SLIDESHOW ====================
 
     function updateFavicon(imgUrl) {
       if (!imgUrl) return;
@@ -3857,12 +5812,220 @@
       link.href = imgUrl;
     }
 
+    function getActiveHeroSlides() {
+      if (firestoreHeroSlides.length > 0) {
+        return firestoreHeroSlides;
+      }
+      if (siteProfile && siteProfile.heroImg) {
+        return [{ id: '__legacy_hero__', img: siteProfile.heroImg, caption: '', isLegacy: true }];
+      }
+      return [];
+    }
+
+    function stopHeroAutoSlide() {
+      if (heroSliderTimer) {
+        clearInterval(heroSliderTimer);
+        heroSliderTimer = null;
+      }
+    }
+
+    function startHeroAutoSlide() {
+      stopHeroAutoSlide();
+      const slides = getActiveHeroSlides();
+      if (slides.length <= 1) return;
+      const intervalMs = Math.max(1800, Number(siteProfile.slideInterval) || 3500);
+      heroSliderTimer = setInterval(() => {
+        goToHeroSlide(heroSlideIndex + 1, false);
+      }, intervalMs);
+    }
+
+    function goToHeroSlide(targetIndex, restartTimer = true) {
+      const slides = getActiveHeroSlides();
+      if (slides.length === 0) return;
+      heroSlideIndex = ((targetIndex % slides.length) + slides.length) % slides.length;
+
+      const mode = siteProfile.slideMode || 'frame';
+
+      if (mode === 'background') {
+        const bgImgs = document.querySelectorAll('#heroBgSlider .hero-bg-slide');
+        bgImgs.forEach((imgEl, i) => {
+          imgEl.classList.toggle('active', i === heroSlideIndex);
+        });
+        const bgDots = document.querySelectorAll('#heroBgControls .hero-slider-dot');
+        bgDots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === heroSlideIndex);
+        });
+        const bgCapEl = document.getElementById('heroBgCaptionPill');
+        if (bgCapEl) {
+          const cap = slides[heroSlideIndex] && slides[heroSlideIndex].caption ? slides[heroSlideIndex].caption : '';
+          bgCapEl.textContent = cap;
+          bgCapEl.style.display = cap ? 'inline-block' : 'none';
+        }
+      } else {
+        const track = document.getElementById('heroSliderTrack');
+        if (track) {
+          track.style.transform = `translateX(-${heroSlideIndex * 100}%)`;
+        }
+        const dots = document.querySelectorAll('#heroSliderDots .hero-slider-dot');
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === heroSlideIndex);
+        });
+        const counterEl = document.getElementById('heroSlideCounter');
+        if (counterEl && slides.length > 1) {
+          counterEl.textContent = `${toBanglaNum(heroSlideIndex + 1)} / ${toBanglaNum(slides.length)}`;
+        }
+      }
+
+      if (restartTimer) {
+        startHeroAutoSlide();
+      }
+    }
+
+    function moveHeroSlide(delta) {
+      goToHeroSlide(heroSlideIndex + delta, true);
+    }
+
+    function renderHeroSlider() {
+      const slides = getActiveHeroSlides();
+      const mode = siteProfile.slideMode || 'frame';
+
+      const frameWrap = document.getElementById('heroProfileWrap');
+      const track = document.getElementById('heroSliderTrack');
+      const dotsEl = document.getElementById('heroSliderDots');
+      const prevBtn = document.getElementById('heroPrevBtn');
+      const nextBtn = document.getElementById('heroNextBtn');
+      const counterEl = document.getElementById('heroSlideCounter');
+      const slideAdminBtn = document.getElementById('heroSlideAdminBtn');
+
+      const bgSlider = document.getElementById('heroBgSlider');
+      const bgControls = document.getElementById('heroBgControls');
+      const emptyAdminBox = document.getElementById('heroEmptyAdminBox');
+
+      stopHeroAutoSlide();
+
+      if (slides.length === 0) {
+        if (frameWrap) frameWrap.style.display = 'none';
+        if (bgSlider) {
+          bgSlider.classList.remove('active');
+          bgSlider.innerHTML = '';
+        }
+        if (bgControls) {
+          bgControls.classList.remove('active');
+          bgControls.innerHTML = '';
+        }
+        if (emptyAdminBox) {
+          emptyAdminBox.style.display = isAdmin ? 'flex' : 'none';
+        }
+        return;
+      }
+
+      if (emptyAdminBox) emptyAdminBox.style.display = 'none';
+      if (heroSlideIndex >= slides.length) heroSlideIndex = 0;
+
+      if (mode === 'background') {
+        if (frameWrap) frameWrap.style.display = 'none';
+        if (bgSlider) {
+          bgSlider.innerHTML = slides.map((s, idx) =>
+            `<img src="${escapeHtml(s.img)}" alt="${escapeHtml(s.caption || 'আমার দোহাজারী')}" class="hero-bg-slide ${idx === heroSlideIndex ? 'active' : ''}" />`
+          ).join('') + '<div class="hero-bg-overlay"></div>';
+          bgSlider.classList.add('active');
+        }
+        if (bgControls) {
+          const curCap = slides[heroSlideIndex] && slides[heroSlideIndex].caption ? slides[heroSlideIndex].caption : '';
+          const controlsParts = [];
+          if (slides.length > 1) {
+            const dotsHtml = slides.map((_, idx) =>
+              `<button type="button" class="hero-slider-dot ${idx === heroSlideIndex ? 'active' : ''}" onclick="goToHeroSlide(${idx}, true)" aria-label="ছবি ${idx + 1}"></button>`
+            ).join('');
+            controlsParts.push(`<button type="button" class="hero-bg-nav-btn" onclick="moveHeroSlide(-1)" aria-label="আগের ছবি">❮</button>`);
+            controlsParts.push(`<div class="hero-bg-dots">${dotsHtml}</div>`);
+            controlsParts.push(`<button type="button" class="hero-bg-nav-btn" onclick="moveHeroSlide(1)" aria-label="পরের ছবি">❯</button>`);
+          }
+          controlsParts.push(`<span id="heroBgCaptionPill" class="hero-bg-caption-pill" style="display:${curCap ? 'inline-block' : 'none'};">${escapeHtml(curCap)}</span>`);
+          if (isAdmin) {
+            controlsParts.push(`<button type="button" class="btn-admin-slide" onclick="openAdminSlidesModal()">🎞️ স্লাইড ম্যানেজ</button>`);
+          }
+          bgControls.innerHTML = controlsParts.join('');
+          bgControls.classList.toggle('active', slides.length > 1 || !!curCap || isAdmin);
+        }
+      } else {
+        if (bgSlider) {
+          bgSlider.classList.remove('active');
+          bgSlider.innerHTML = '';
+        }
+        if (bgControls) {
+          bgControls.classList.remove('active');
+          bgControls.innerHTML = '';
+        }
+
+        if (frameWrap && track) {
+          track.innerHTML = slides.map((s, idx) => `
+            <div class="hero-slide-item">
+              <img src="${escapeHtml(s.img)}" alt="${escapeHtml(s.caption || 'আমার দোহাজারী — ছবি ' + (idx + 1))}" />
+              ${s.caption ? `<div class="hero-slide-caption"><span>${escapeHtml(s.caption)}</span></div>` : ''}
+            </div>
+          `).join('');
+          track.style.transform = `translateX(-${heroSlideIndex * 100}%)`;
+
+          if (slideAdminBtn) {
+            slideAdminBtn.style.display = isAdmin ? 'inline-block' : 'none';
+          }
+
+          if (slides.length > 1) {
+            if (prevBtn) prevBtn.style.display = 'grid';
+            if (nextBtn) nextBtn.style.display = 'grid';
+            if (counterEl) {
+              counterEl.textContent = `${toBanglaNum(heroSlideIndex + 1)} / ${toBanglaNum(slides.length)}`;
+              counterEl.style.display = 'block';
+            }
+            if (dotsEl) {
+              dotsEl.innerHTML = slides.map((_, idx) =>
+                `<button type="button" class="hero-slider-dot ${idx === heroSlideIndex ? 'active' : ''}" onclick="goToHeroSlide(${idx}, true)" aria-label="ছবি ${idx + 1}"></button>`
+              ).join('');
+              dotsEl.style.display = 'flex';
+            }
+          } else {
+            if (prevBtn) prevBtn.style.display = 'none';
+            if (nextBtn) nextBtn.style.display = 'none';
+            if (counterEl) counterEl.style.display = 'none';
+            if (dotsEl) dotsEl.style.display = 'none';
+          }
+
+          frameWrap.style.display = 'block';
+        }
+      }
+
+      startHeroAutoSlide();
+    }
+
+    function initHeroSliderTouch() {
+      const vp = document.getElementById('heroSliderViewport');
+      if (!vp || vp.dataset.touchBound) return;
+      vp.dataset.touchBound = '1';
+
+      vp.addEventListener('touchstart', e => {
+        if (e.touches && e.touches.length === 1) {
+          heroTouchStartX = e.touches[0].clientX;
+          stopHeroAutoSlide();
+        }
+      }, { passive: true });
+
+      vp.addEventListener('touchend', e => {
+        if (e.changedTouches && e.changedTouches.length === 1) {
+          const diffX = e.changedTouches[0].clientX - heroTouchStartX;
+          if (Math.abs(diffX) > 36) {
+            moveHeroSlide(diffX < 0 ? 1 : -1);
+          } else {
+            startHeroAutoSlide();
+          }
+        }
+      }, { passive: true });
+    }
+
     function applySiteProfileToDOM() {
       const brandIconEl = document.getElementById('siteBrandIcon');
       const brandTitleEl = document.getElementById('siteBrandTitle');
       const brandSubEl = document.getElementById('siteBrandSub');
-      const heroWrapEl = document.getElementById('heroProfileWrap');
-      const heroImgEl = document.getElementById('heroProfileImg');
       const creatorImgEl = document.getElementById('creatorAvatarImg');
       const creatorTextEl = document.getElementById('creatorNameText');
 
@@ -3881,16 +6044,6 @@
         brandSubEl.textContent = siteProfile.siteSub || 'Amar Dohazari • A to Z পোর্টাল';
       }
 
-      if (heroWrapEl && heroImgEl) {
-        if (siteProfile.heroImg) {
-          heroImgEl.src = siteProfile.heroImg;
-          heroWrapEl.style.display = 'block';
-        } else {
-          heroWrapEl.style.display = 'none';
-          heroImgEl.src = '';
-        }
-      }
-
       if (creatorImgEl) {
         creatorImgEl.style.display = 'block';
         creatorImgEl.src = siteProfile.creatorImg || 'tazim.jpg';
@@ -3898,6 +6051,8 @@
       if (creatorTextEl) {
         creatorTextEl.textContent = siteProfile.creatorText || 'Developed By Tazim Ullah';
       }
+
+      renderHeroSlider();
     }
 
     function compressImageFile(file, maxWidth, quality) {
@@ -3926,18 +6081,275 @@
       });
     }
 
+    // ==================== ADMIN BANNER SLIDESHOW MANAGER ====================
+
+    function openAdminSlidesModal() {
+      if (!isAdmin) {
+        openAdminLoginModal();
+        return;
+      }
+      activeModalServiceId = null;
+      activeModalType = 'hero_slides';
+
+      const slides = getActiveHeroSlides();
+      const curInterval = String(siteProfile.slideInterval || 3500);
+      const curMode = siteProfile.slideMode || 'frame';
+
+      document.getElementById('modalIcon').textContent = '🎞️';
+      document.getElementById('modalTitle').textContent = 'ব্যানার স্লাইডার ম্যানেজার';
+      document.getElementById('modalSubtitle').textContent = `মোট ${toBanglaNum(slides.length)}টি ছবি ব্যানারে স্লাইড হচ্ছে`;
+
+      const body = document.getElementById('modalBody');
+
+      const slidesListHtml = slides.length === 0
+        ? `<div style="text-align:center; padding:16px 10px; color:var(--muted); font-size:13px; background:#f8fafc; border-radius:10px; border:1px dashed #cbd5e1;">
+            এখনো কোনো ব্যানার স্লাইড ছবি যুক্ত করা হয়নি। নিচে থেকে গ্যালারির ছবি বাছাই করে যুক্ত করুন।
+           </div>`
+        : `<div class="slide-mgr-list">
+            ${slides.map((s, idx) => `
+              <div class="slide-mgr-item">
+                <img src="${escapeHtml(s.img)}" alt="Slide ${idx + 1}" class="slide-mgr-thumb" />
+                <div class="slide-mgr-info">
+                  <div class="slide-mgr-title">ছবি #${toBanglaNum(idx + 1)}${s.caption ? ' — ' + escapeHtml(s.caption) : ''}</div>
+                  <div class="slide-mgr-btns">
+                    ${!s.isLegacy && idx > 0 ? `<button type="button" class="btn-slide-mini" onclick="reorderHeroSlide('${escapeHtml(s.id)}', -1)">⬆️ উপরে</button>` : ''}
+                    ${!s.isLegacy && idx < slides.length - 1 ? `<button type="button" class="btn-slide-mini" onclick="reorderHeroSlide('${escapeHtml(s.id)}', 1)">⬇️ নিচে</button>` : ''}
+                    ${!s.isLegacy ? `<button type="button" class="btn-slide-mini edit" onclick="editHeroSlideCaption('${escapeHtml(s.id)}')">✏️ ক্যাপশন</button>` : ''}
+                    <button type="button" class="btn-slide-mini del" onclick="deleteHeroSlide('${escapeHtml(s.id)}', ${s.isLegacy ? 'true' : 'false'})">🗑️ মুছুন</button>
+                  </div>
+                </div>
+              </div>
+            `).join('')}
+           </div>`;
+
+      body.innerHTML = `
+        <!-- Add Multiple Slide Photos -->
+        <form onsubmit="uploadAdminHeroSlides(event)" class="profile-box" style="background:#ecfdf5; border-color:#6ee7b7;">
+          <div class="profile-box-head">
+            <span>➕ নতুন স্লাইড ছবি যুক্ত করুন (১ বা একাধিক)</span>
+          </div>
+          <div class="form-group">
+            <label>গ্যালারি থেকে ছবি নির্বাচন করুন *</label>
+            <input type="file" id="admSlideFiles" accept="image/*" multiple required style="background:#fff; padding:8px; font-size:13px;" />
+            <div style="font-size:11.5px; color:var(--muted);">একসাথে একাধিক ছবি সিলেক্ট করতে পারবেন — প্রতিটি আলাদা স্লাইড হিসেবে যুক্ত হবে।</div>
+          </div>
+          <div class="form-group">
+            <label>ছবির ক্যাপশন / শিরোনাম (ঐচ্ছিক)</label>
+            <input type="text" id="admSlideCaption" placeholder="যেমন: দোহাজারী রেলওয়ে স্টেশন / শঙ্খ সেতু" />
+          </div>
+          <button type="submit" id="admSlideUploadBtn" class="add-btn" style="justify-content:center; padding:10px; font-size:14px;">
+            📤 ব্যানার স্লাইডে যুক্ত করুন (Live)
+          </button>
+        </form>
+
+        <!-- Slider Speed & Style Settings -->
+        <form onsubmit="saveHeroSliderSettings(event)" class="profile-box">
+          <div class="profile-box-head">
+            <span>⚙️ স্লাইডার সেটিংস (স্টাইল ও গতি)</span>
+          </div>
+          <div class="form-group">
+            <label>ব্যানার দেখানোর ধরন</label>
+            <select id="admSlideMode">
+              <option value="frame" ${curMode === 'frame' ? 'selected' : ''}>🖼️ ব্যানার ফ্রেম (উপরে আলাদা পরিষ্কার ফ্রেমে স্লাইড)</option>
+              <option value="background" ${curMode === 'background' ? 'selected' : ''}>🌄 হিরো ব্যাকগ্রাউন্ড ("আমার দোহাজারী" লেখার পেছনে স্লাইড)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>স্লাইড পরিবর্তনের সময় (গতি)</label>
+            <select id="admSlideInterval">
+              <option value="2500" ${curInterval === '2500' ? 'selected' : ''}>দ্রুত (২.৫ সেকেন্ড পরপর)</option>
+              <option value="3500" ${curInterval === '3500' ? 'selected' : ''}>স্বাভাবিক (৩.৫ সেকেন্ড পরপর)</option>
+              <option value="5000" ${curInterval === '5000' ? 'selected' : ''}>ধীর (৫ সেকেন্ড পরপর)</option>
+              <option value="7000" ${curInterval === '7000' ? 'selected' : ''}>খুব ধীর (৭ সেকেন্ড পরপর)</option>
+            </select>
+          </div>
+          <button type="submit" id="admSlideSettingsBtn" class="btn-edit-admin" style="justify-content:center; padding:9px; font-size:13.5px; text-align:center;">
+            💾 স্লাইডার সেটিংস সেভ করুন
+          </button>
+        </form>
+
+        <!-- Existing Slides List -->
+        <div class="profile-box">
+          <div class="profile-box-head">
+            <span>🖼️ বর্তমান স্লাইড তালিকা (${toBanglaNum(slides.length)}টি)</span>
+          </div>
+          ${slidesListHtml}
+        </div>
+      `;
+
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    async function uploadAdminHeroSlides(e) {
+      e.preventDefault();
+      const inputEl = document.getElementById('admSlideFiles');
+      const caption = document.getElementById('admSlideCaption').value.trim();
+      const btn = document.getElementById('admSlideUploadBtn');
+      const files = inputEl && inputEl.files ? Array.from(inputEl.files) : [];
+
+      if (files.length === 0) {
+        showToast('অন্তত একটি ছবি বাছাই করুন');
+        return;
+      }
+
+      btn.disabled = true;
+      let successCount = 0;
+
+      // Determine starting order
+      let maxOrder = firestoreHeroSlides.reduce((mx, s) => Math.max(mx, Number(s.order) || 0), 0);
+
+      try {
+        // If there was an old legacy single heroImg and no hero_slide docs yet, migrate it first so it isn't lost
+        if (firestoreHeroSlides.length === 0 && siteProfile && siteProfile.heroImg) {
+          maxOrder += 1;
+          await addDoc(collection(db, SETTINGS_COL), {
+            docType: 'hero_slide',
+            img: siteProfile.heroImg,
+            caption: '',
+            order: maxOrder,
+            createdAt: serverTimestamp()
+          });
+          await setDoc(doc(db, SETTINGS_COL, PROFILE_DOC_ID), { heroImg: '' }, { merge: true });
+        }
+
+        for (let i = 0; i < files.length; i++) {
+          btn.textContent = `আপলোড হচ্ছে (${toBanglaNum(i + 1)}/${toBanglaNum(files.length)})...`;
+          const compressed = await compressImageFile(files[i], 960, 0.76);
+          if (compressed.length > 850000) {
+            // Re-compress more aggressively if still large
+            const smaller = await compressImageFile(files[i], 720, 0.62);
+            maxOrder += 1;
+            await addDoc(collection(db, SETTINGS_COL), {
+              docType: 'hero_slide',
+              img: smaller,
+              caption: files.length === 1 ? caption : (caption ? `${caption} (${toBanglaNum(i + 1)})` : ''),
+              order: maxOrder,
+              createdAt: serverTimestamp()
+            });
+          } else {
+            maxOrder += 1;
+            await addDoc(collection(db, SETTINGS_COL), {
+              docType: 'hero_slide',
+              img: compressed,
+              caption: files.length === 1 ? caption : (caption ? `${caption} (${toBanglaNum(i + 1)})` : ''),
+              order: maxOrder,
+              createdAt: serverTimestamp()
+            });
+          }
+          successCount++;
+        }
+
+        showToast(`✅ ${toBanglaNum(successCount)}টি স্লাইড ছবি যুক্ত হয়েছে!`);
+        inputEl.value = '';
+        document.getElementById('admSlideCaption').value = '';
+        btn.disabled = false;
+        btn.textContent = '📤 ব্যানার স্লাইডে যুক্ত করুন (Live)';
+      } catch (err) {
+        console.error(err);
+        showToast('❌ ছবি সেভ হয়নি! Firestore Rules চেক করুন।');
+        btn.disabled = false;
+        btn.textContent = '📤 ব্যানার স্লাইডে যুক্ত করুন (Live)';
+      }
+    }
+
+    async function saveHeroSliderSettings(e) {
+      e.preventDefault();
+      const btn = document.getElementById('admSlideSettingsBtn');
+      btn.disabled = true;
+      btn.textContent = 'সেভ হচ্ছে...';
+
+      const slideMode = document.getElementById('admSlideMode').value;
+      const slideInterval = Number(document.getElementById('admSlideInterval').value) || 3500;
+
+      try {
+        await setDoc(doc(db, SETTINGS_COL, PROFILE_DOC_ID), {
+          slideMode,
+          slideInterval,
+          updatedAt: serverTimestamp()
+        }, { merge: true });
+        showToast('✅ স্লাইডার সেটিংস আপডেট হয়েছে!');
+        btn.disabled = false;
+        btn.textContent = '💾 স্লাইডার সেটিংস সেভ করুন';
+      } catch (err) {
+        console.error(err);
+        showToast('❌ সেটিংস সেভ করতে সমস্যা হয়েছে');
+        btn.disabled = false;
+        btn.textContent = '💾 স্লাইডার সেটিংস সেভ করুন';
+      }
+    }
+
+    async function editHeroSlideCaption(slideId) {
+      if (!isAdmin) return;
+      const slide = firestoreHeroSlides.find(s => s.id === slideId);
+      if (!slide) return;
+      const newCap = prompt('ছবির ক্যাপশন লিখুন (ফাঁকা রাখলে ক্যাপশন দেখাবে না):', slide.caption || '');
+      if (newCap === null) return;
+
+      try {
+        await setDoc(doc(db, SETTINGS_COL, slideId), {
+          caption: newCap.trim(),
+          updatedAt: serverTimestamp()
+        }, { merge: true });
+        showToast('✅ ক্যাপশন আপডেট হয়েছে!');
+      } catch (err) {
+        console.error(err);
+        showToast('❌ ক্যাপশন আপডেট হয়নি');
+      }
+    }
+
+    async function reorderHeroSlide(slideId, direction) {
+      if (!isAdmin) return;
+      const idx = firestoreHeroSlides.findIndex(s => s.id === slideId);
+      const targetIdx = idx + direction;
+      if (idx === -1 || targetIdx < 0 || targetIdx >= firestoreHeroSlides.length) return;
+
+      const listCopy = [...firestoreHeroSlides];
+      const temp = listCopy[idx];
+      listCopy[idx] = listCopy[targetIdx];
+      listCopy[targetIdx] = temp;
+
+      try {
+        await Promise.all(listCopy.map((s, newPos) =>
+          setDoc(doc(db, SETTINGS_COL, s.id), { order: newPos + 1 }, { merge: true })
+        ));
+        showToast('✅ ছবির ক্রম পরিবর্তন হয়েছে!');
+      } catch (err) {
+        console.error(err);
+        showToast('❌ ক্রম পরিবর্তন করতে সমস্যা হয়েছে');
+      }
+    }
+
+    async function deleteHeroSlide(slideId, isLegacy = false) {
+      if (!isAdmin) return;
+      if (!confirm('আপনি কি নিশ্চিতভাবে এই ব্যানার ছবিটি মুছে ফেলতে চান?')) return;
+
+      try {
+        if (isLegacy) {
+          await setDoc(doc(db, SETTINGS_COL, PROFILE_DOC_ID), { heroImg: '' }, { merge: true });
+        } else {
+          await deleteDoc(doc(db, SETTINGS_COL, slideId));
+        }
+        showToast('🗑️ ব্যানার ছবিটি মুছে ফেলা হয়েছে');
+      } catch (err) {
+        console.error(err);
+        showToast('❌ ছবিটি মুছে ফেলতে সমস্যা হয়েছে');
+      }
+    }
+
     function openAdminProfileModal() {
       if (!isAdmin) {
         openAdminLoginModal();
         return;
       }
       activeModalServiceId = null;
+      activeModalType = 'site_profile';
 
       window._draftProfile = {
         logoImg: siteProfile.logoImg || '',
-        heroImg: siteProfile.heroImg || '',
         creatorImg: siteProfile.creatorImg || ''
       };
+
+      const slidesCount = getActiveHeroSlides().length;
 
       document.getElementById('modalIcon').textContent = '🖼️';
       document.getElementById('modalTitle').textContent = 'ওয়েবসাইট প্রোফাইল সেটিংস';
@@ -3970,19 +6382,17 @@
             </div>
           </div>
 
-          <!-- 2. Hero Profile Banner -->
-          <div class="profile-box">
+          <!-- 2. Hero Banner Slideshow Shortcut -->
+          <div class="profile-box" style="background:#ecfdf5; border-color:#6ee7b7;">
             <div class="profile-box-head">
-              <span>২. হোমপেজ প্রোফাইল ব্যানার (উপরের বড় ছবি)</span>
-              <button type="button" class="btn-mini-danger" onclick="clearProfileImage('heroImg')">মুছুন</button>
+              <span>২. হোমপেজ ব্যানার স্লাইডার (${toBanglaNum(slidesCount)}টি ছবি)</span>
             </div>
-            <div class="profile-preview-row">
-              <img id="prev_heroImg" class="profile-thumb wide" src="${escapeHtml(window._draftProfile.heroImg)}" style="display:${window._draftProfile.heroImg ? 'block' : 'none'};" />
-              <div style="flex:1;">
-                <input type="file" accept="image/*" onchange="handleProfileImageSelect('heroImg', this, 780, 0.72)" style="width:100%; font-size:12.5px;" />
-                <div style="font-size:11.5px; color:var(--muted); margin-top:4px;">দোহাজারী স্টেশন বা এলাকার ছবি এখানে দিন</div>
-              </div>
+            <div style="font-size:12.5px; color:var(--muted);">
+              একাধিক ছবি একটার পর একটা স্লাইড আকারে দেখাতে, ছবি যোগ বা ডিলিট করতে নিচের বাটনে চাপুন।
             </div>
+            <button type="button" class="add-btn" style="justify-content:center;" onclick="openAdminSlidesModal()">
+              🎞️ ব্যানার স্লাইড ম্যানেজ করুন
+            </button>
           </div>
 
           <!-- 3. Developer Profile (Footer) -->
@@ -4062,7 +6472,6 @@
         siteSub: document.getElementById('profSiteSub').value.trim(),
         creatorText: document.getElementById('profCreatorText').value.trim(),
         logoImg: window._draftProfile.logoImg || '',
-        heroImg: window._draftProfile.heroImg || '',
         creatorImg: window._draftProfile.creatorImg || '',
         updatedAt: serverTimestamp()
       };
@@ -4333,6 +6742,7 @@
         inlineCatBtn.classList.remove('visible');
       }
       updateAtozAdminButtonsUI();
+      renderHeroSlider();
 
       if (activeModalServiceId) {
         openServiceModal(activeModalServiceId);
@@ -4372,11 +6782,33 @@
       console.warn("Firestore A-to-Z listener notice:", err.message);
     });
 
-    onSnapshot(doc(db, SETTINGS_COL, PROFILE_DOC_ID), docSnap => {
-      siteProfile = docSnap.exists() ? docSnap.data() : {};
+    onSnapshot(collection(db, SETTINGS_COL), snapshot => {
+      let prof = {};
+      const slides = [];
+      snapshot.forEach(docSnap => {
+        const data = docSnap.data();
+        if (docSnap.id === PROFILE_DOC_ID) {
+          prof = data || {};
+        } else if (data && data.docType === 'hero_slide' && data.img) {
+          slides.push({ id: docSnap.id, ...data });
+        }
+      });
+      slides.sort((a, b) => {
+        const oa = Number(a.order) || 0;
+        const ob = Number(b.order) || 0;
+        if (oa !== ob) return oa - ob;
+        const ta = a.createdAt && a.createdAt.seconds ? a.createdAt.seconds : 0;
+        const tb = b.createdAt && b.createdAt.seconds ? b.createdAt.seconds : 0;
+        return ta - tb;
+      });
+      siteProfile = prof;
+      firestoreHeroSlides = slides;
       applySiteProfileToDOM();
+      if (activeModalType === 'hero_slides' && isAdmin) {
+        openAdminSlidesModal();
+      }
     }, err => {
-      console.warn("Firestore profile listener notice:", err.message);
+      console.warn("Firestore settings/slides listener notice:", err.message);
     });
 
     onSnapshot(collection(db, LISTINGS_COL), snapshot => {
@@ -4404,6 +6836,31 @@
     window.handleProfileImageSelect = handleProfileImageSelect;
     window.clearProfileImage = clearProfileImage;
     window.saveAdminProfile = saveAdminProfile;
+    window.openAdminSlidesModal = openAdminSlidesModal;
+    window.uploadAdminHeroSlides = uploadAdminHeroSlides;
+    window.saveHeroSliderSettings = saveHeroSliderSettings;
+    window.editHeroSlideCaption = editHeroSlideCaption;
+    window.reorderHeroSlide = reorderHeroSlide;
+    window.deleteHeroSlide = deleteHeroSlide;
+    window.goToHeroSlide = goToHeroSlide;
+    window.moveHeroSlide = moveHeroSlide;
+    window.openAdminGalleryUploadModal = openAdminGalleryUploadModal;
+    window.previewSelectedGalleryFiles = previewSelectedGalleryFiles;
+    window.uploadAdminGalleryPhotos = uploadAdminGalleryPhotos;
+    window.openAdminEditGalleryPhotoModal = openAdminEditGalleryPhotoModal;
+    window.handleEditGalleryPhotoSelect = handleEditGalleryPhotoSelect;
+    window.saveAdminEditedGalleryPhoto = saveAdminEditedGalleryPhoto;
+    window.openGalleryLightbox = openGalleryLightbox;
+    window.moveGalleryLightbox = moveGalleryLightbox;
+    window.closeGalleryLightbox = closeGalleryLightbox;
+    window.closeLightboxOnBackdrop = closeLightboxOnBackdrop;
+    window.downloadCurrentGalleryPhoto = downloadCurrentGalleryPhoto;
+    window.openAdminHeritageAddModal = openAdminHeritageAddModal;
+    window.openAdminHeritageEditModal = openAdminHeritageEditModal;
+    window.handleHeritagePhotoSelect = handleHeritagePhotoSelect;
+    window.removeHeritageDraftPhoto = removeHeritageDraftPhoto;
+    window.saveAdminHeritageItem = saveAdminHeritageItem;
+    window.toggleHeritageReadMore = toggleHeritageReadMore;
     window.openAdminEditAtozModal = openAdminEditAtozModal;
     window.saveAdminAtozSection = saveAdminAtozSection;
     window.jumpToAtoz = jumpToAtoz;
@@ -4442,6 +6899,8 @@
     window.closeModalOnBackdrop = closeModalOnBackdrop;
 
     // Initial Render
+    initHeroSliderTouch();
+    initGalleryLightboxTouch();
     applySiteProfileToDOM();
     captureDefaultAtozSections();
     applyAtozSectionsToDOM();
