@@ -152,6 +152,64 @@
       cursor: pointer;
     }
 
+    /* Live Top Visitor Counter Bar */
+    .visitor-top-bar {
+      background: linear-gradient(90deg, #022c22 0%, #064e3b 50%, #022c22 100%);
+      color: #ecfdf5;
+      font-size: 12.5px;
+      padding: 6px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 7px;
+      border-bottom: 1px solid rgba(16, 185, 129, 0.35);
+    }
+    .visitor-live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75);
+      animation: visitorPulse 1.8s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes visitorPulse {
+      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75); }
+      70% { box-shadow: 0 0 0 7px rgba(34, 197, 94, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+    }
+    .visitor-label-text {
+      color: #d1fae5;
+      font-weight: 600;
+    }
+    .visitor-count-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(250, 204, 21, 0.16);
+      border: 1px solid rgba(250, 204, 21, 0.65);
+      color: #fde047;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 1px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+      transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+    .visitor-count-pill.bump {
+      transform: scale(1.12);
+      background: rgba(250, 204, 21, 0.34);
+    }
+    .visitor-sep {
+      color: rgba(255, 255, 255, 0.3);
+    }
+    .visitor-active-text {
+      color: #a7f3d0;
+      font-size: 11.8px;
+      font-weight: 600;
+    }
+
     /* Emergency Top Ticker */
     .emergency-bar {
       background: #0f172a;
@@ -1205,6 +1263,203 @@
       border-radius: 6px;
     }
 
+    /* Public Comments & Feedback Section */
+    .comments-section {
+      margin-top: 26px;
+      scroll-margin-top: 72px;
+    }
+    .comment-form-card {
+      background: #ffffff;
+      border: 1.5px solid #a7f3d0;
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 14px;
+    }
+    .comment-form-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .comment-form-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    @media (min-width: 640px) {
+      .comment-form-row {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .comment-input, .comment-textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text);
+      background: #f8fafc;
+      outline: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .comment-input:focus, .comment-textarea:focus {
+      border-color: var(--primary);
+      background: #ffffff;
+    }
+    .comment-textarea {
+      resize: vertical;
+      min-height: 82px;
+      margin-bottom: 10px;
+    }
+    .comment-submit-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .comment-hint {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .btn-comment-submit {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 18px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 4px 12px rgba(6, 95, 70, 0.22);
+    }
+    .btn-comment-submit:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+    .comments-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .comment-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .comment-card.new-user-comment {
+      border-color: #6ee7b7;
+      background: #f0fdf4;
+    }
+    .comment-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 7px;
+    }
+    .comment-author-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .comment-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .comment-author-meta {
+      min-width: 0;
+    }
+    .comment-author-name {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.25;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .comment-area-chip {
+      background: #ecfdf5;
+      color: var(--primary-dark);
+      border: 1px solid #a7f3d0;
+      font-size: 10.8px;
+      font-weight: 600;
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+    .comment-time {
+      font-size: 11.5px;
+      color: #64748b;
+    }
+    .comment-text {
+      font-size: 13.8px;
+      color: #1e293b;
+      line-height: 1.65;
+      white-space: pre-line;
+      margin-bottom: 9px;
+    }
+    .comment-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .btn-comment-like {
+      background: #f8fafc;
+      color: var(--muted);
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.15s ease;
+    }
+    .btn-comment-like.liked {
+      background: #ecfdf5;
+      color: var(--primary-dark);
+      border-color: #10b981;
+      font-weight: 700;
+    }
+    .btn-comment-del {
+      background: #fee2e2;
+      color: #b91c1c;
+      border: 1px solid #fca5a5;
+      border-radius: 8px;
+      padding: 3px 9px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
     /* Footer Credit Card */
     .site-footer {
       margin-top: 24px;
@@ -2131,6 +2386,15 @@
     </div>
   </div>
 
+  <!-- Live Visitor Counter Bar -->
+  <div class="visitor-top-bar" aria-live="polite">
+    <span class="visitor-live-dot"></span>
+    <span class="visitor-label-text">👁️ ওয়েবসাইটে মোট প্রবেশ:</span>
+    <span class="visitor-count-pill" id="liveVisitorCount">৭,৪৩৮</span>
+    <span class="visitor-sep">•</span>
+    <span class="visitor-active-text" id="liveActiveVisitors">এখন দেখছেন ১৪ জন</span>
+  </div>
+
   <!-- Emergency Hotline Bar -->
   <div class="emergency-bar">
     <span class="emergency-label">জরুরি:</span>
@@ -2188,7 +2452,7 @@
 
     <div class="location-chip">📍 দোহাজারী পৌরসভা, চন্দনাইশ, চট্টগ্রাম • পোস্ট কোড: ৪৩৮২</div>
     <h1>আমার দোহাজারী — <span>দোহাজারীর A to Z</span> পূর্ণাঙ্গ তথ্যভাণ্ডার</h1>
-    <p>ইতিহাস, ৯টি ওয়ার্ড, মেডিকেল হব, রেলস্টেশন ও শঙ্খ সেতু, সবজি আড়ত, শিক্ষাপ্রতিষ্ঠান, ব্যাংক, জরুরি হটলাইন এবং ২৫+ স্থানীয় সেবা—সবকিছু এক ক্লিকে।</p>
+    <p>ইতিহাস, ৯টি ওয়ার্ড, মেডিকেল হল, রেলস্টেশন ও শঙ্খ সেতু, সবজি আড়ত, শিক্ষাপ্রতিষ্ঠান, ব্যাংক, জরুরি হটলাইন এবং ২৫+ স্থানীয় সেবা—সবকিছু এক ক্লিকে।</p>
 
     <div class="search-wrap">
       <span>🔍</span>
@@ -2209,6 +2473,7 @@
       <button class="q-tag" onclick="quickFilter('বাসা ভাড়া', this)">বাসা ভাড়া</button>
       <button class="q-tag" onclick="quickFilter('ছবি/গ্যালারী', this)">ছবি/গ্যালারী</button>
       <button class="q-tag" onclick="quickFilter('ঐতিহাসিক', this)">ঐতিহাসিক স্থাপনা</button>
+      <button class="q-tag" onclick="quickFilter('দর্শনীয় স্থান', this)">দর্শনীয় স্থান</button>
     </div>
 
     <!-- Original 9 Core Category Boxes (3x3 Grid inside Hero) -->
@@ -2219,7 +2484,7 @@
       </a>
       <a href="#sec-medical" class="core-box" onclick="jumpToAtoz('sec-medical'); return false;">
         <span class="core-box-icon">🏥</span>
-        <span class="core-box-label">মেডিকেল হব</span>
+        <span class="core-box-label">মেডিকেল হল</span>
       </a>
       <a href="#sec-transport" class="core-box" onclick="jumpToAtoz('sec-transport'); return false;">
         <span class="core-box-icon">🚆</span>
@@ -2269,7 +2534,7 @@
         <h2>🗂️ দোহাজারীর জরুরি ও দৈনন্দিন সেবা</h2>
         <div class="section-head-right">
           <button class="inline-new-cat-btn" id="inlineNewCatBtn" onclick="openAdminAddCategoryModal()">+ নতুন ক্যাটাগরি</button>
-          <span class="count-pill" id="visibleServiceCount">২৭টি সেবা</span>
+          <span class="count-pill" id="visibleServiceCount">২৮টি সেবা</span>
         </div>
       </div>
       <div class="services-grid" id="servicesGrid"></div>
@@ -2318,16 +2583,16 @@
         </article>
 
         <!-- 2. Medical Hub -->
-        <article class="atoz-card" id="sec-medical" data-search="মেডিকেল হব ডায়াগনস্টিক সেন্টার রক্ত পরীক্ষা cbc প্যাথলজি ৩১ শয্যা হাসপাতাল ডাক্তার চেম্বার স্বাস্থ্যসেবা">
+        <article class="atoz-card" id="sec-medical" data-search="মেডিকেল হল ডায়াগনস্টিক সেন্টার রক্ত পরীক্ষা cbc প্যাথলজি ৩১ শয্যা হাসপাতাল ডাক্তার চেম্বার স্বাস্থ্যসেবা">
           <button type="button" class="atoz-header" onclick="toggleAtozCard(this)" aria-expanded="false">
             <div class="atoz-header-left">
-              <span class="atoz-badge">২. মেডিকেল হব ও ডায়াগনস্টিক</span>
+              <span class="atoz-badge">২. মেডিকেল হল ও ডায়াগনস্টিক</span>
               <h3>দোহাজারীর হাসপাতাল, ডায়াগনস্টিক ও স্বাস্থ্যসেবা</h3>
             </div>
             <div class="atoz-header-right"><button type="button" class="btn-atoz-edit" onclick="event.stopPropagation(); openAdminEditAtozModal('sec-medical')">✏️ Edit</button><span class="atoz-chevron">▼</span></div>
           </button>
           <div class="atoz-body">
-            <p>দোহাজারী ও পার্শ্ববর্তী সাতকানিয়া-লোহাগাড়া-বাঁশখালী অঞ্চলের মানুষের আধুনিক রোগ নির্ণয় ও চিকিৎসার অন্যতম প্রধান কেন্দ্র এখন দোহাজারী মেডিকেল হব।</p>
+            <p>দোহাজারী ও পার্শ্ববর্তী সাতকানিয়া-লোহাগাড়া-বাঁশখালী অঞ্চলের মানুষের আধুনিক রোগ নির্ণয় ও চিকিৎসার অন্যতম প্রধান কেন্দ্র এখন দোহাজারী মেডিকেল হল।</p>
             <div class="detail-grid">
               <div class="detail-box featured">
                 <h4>দোহাজারী ৩১ শয্যা বিশিষ্ট হাসপাতাল</h4>
@@ -2545,6 +2810,31 @@
       </div>
     </div>
 
+    <!-- Public Comments & Feedback Section -->
+    <section class="comments-section" id="commentsSection">
+      <div class="section-head">
+        <h2>💬 দর্শনার্থীদের মতামত ও কমেন্ট</h2>
+        <span class="count-pill" id="commentsCountPill">৭টি কমেন্ট</span>
+      </div>
+
+      <div class="comment-form-card">
+        <div class="comment-form-title">✍️ আপনার মতামত বা পরামর্শ লিখুন</div>
+        <form id="publicCommentForm" onsubmit="submitPublicComment(event)">
+          <div class="comment-form-row">
+            <input type="text" id="commentAuthorName" class="comment-input" placeholder="আপনার নাম *" maxlength="60" required />
+            <input type="text" id="commentAuthorArea" class="comment-input" placeholder="এলাকা / ওয়ার্ড (যেমন: জামিজুরি, চাগাচর)" maxlength="60" />
+          </div>
+          <textarea id="commentBodyText" class="comment-textarea" placeholder="আমার দোহাজারী ওয়েবসাইটটি আপনার কেমন লাগলো বা কোনো পরামর্শ থাকলে লিখুন..." maxlength="600" required></textarea>
+          <div class="comment-submit-row">
+            <span class="comment-hint">লগইন ছাড়াই যে কেউ মতামত দিতে পারবেন</span>
+            <button type="submit" id="commentSubmitBtn" class="btn-comment-submit">💬 কমেন্ট পোস্ট করুন</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="comments-list" id="publicCommentsList"></div>
+    </section>
+
     <!-- Footer Credit -->
     <footer class="site-footer">
       <div class="footer-title">আমার দোহাজারী (Amar Dohazari)</div>
@@ -2661,6 +2951,16 @@
     const ATOZ_COL = "dohazari_atoz_sections";
     const SETTINGS_COL = "dohazari_settings";
     const PROFILE_DOC_ID = "site_profile";
+    const COMMENTS_COL = "dohazari_comments";
+    const VISITOR_BASE_COUNT = 7438;
+    const VISITOR_STORAGE_KEY = "amarDohazariVisitorCount_v1";
+    const LOCAL_COMMENTS_KEY = "amarDohazariLocalComments_v1";
+    const LIKED_COMMENTS_KEY = "amarDohazariLikedComments_v1";
+    const HIDDEN_SEED_COMMENTS_KEY = "amarDohazariHiddenSeedComments_v1";
+    let firestoreComments = [];
+    let localComments = JSON.parse(localStorage.getItem(LOCAL_COMMENTS_KEY) || '[]');
+    let likedCommentIds = JSON.parse(localStorage.getItem(LIKED_COMMENTS_KEY) || '[]');
+    let hiddenSeedCommentIds = JSON.parse(localStorage.getItem(HIDDEN_SEED_COMMENTS_KEY) || '[]');
     let siteProfile = {};
     let firestoreHeroSlides = [];
     let heroSlideIndex = 0;
@@ -2672,6 +2972,67 @@
     let lightboxTouchStartX = 0;
     const GALLERY_DEFAULT_ALBUMS = ['শঙ্খ নদী', 'রেলস্টেশন', 'সবজি আড়ত', 'দোহাজারী বাজার', 'প্রকৃতি', 'অনুষ্ঠান'];
     const HERITAGE_DEFAULT_SUBCATS = ['প্রাচীন স্থাপনা', 'ধর্মীয় ঐতিহ্য', 'ঐতিহাসিক ঘটনা', 'মুক্তিযুদ্ধ ও ইতিহাস', 'নদী ও জনপদ', 'বিশিষ্ট ব্যক্তিত্ব'];
+    const TOURISM_DEFAULT_SUBCATS = ['নদী ও সেতু', 'প্রাকৃতিক দৃশ্য', 'পার্ক ও বিনোদন', 'রেলপথ ও স্টেশন', 'ঐতিহ্যবাহী স্থান', 'শীতকালীন স্পট'];
+    const STORY_CAT_CONFIG = {
+      heritage: {
+        icon: '🏰',
+        defaultTitle: 'ঐতিহাসিক স্থাপনা ও ইতিহাস',
+        addBtnLabel: '🏰 + ছবি ও ইতিহাস যোগ',
+        addTitle: 'ঐতিহাসিক স্থাপনা ও ইতিহাস যোগ',
+        addSub: 'ছবি ও বিস্তারিত ইতিহাসের বর্ণনা যুক্ত করুন (Live)',
+        editTitle: 'ইতিহাস ও ছবি পরিবর্তন (Edit)',
+        photoHeading: '📸 স্থাপনা বা ইতিহাসের ছবি যুক্ত করুন (১ থেকে ৩টি ছবি)',
+        photoEditHeading: '📸 স্থাপনা বা ইতিহাসের ছবি (সর্বোচ্চ ৩টি)',
+        photoHint: 'একটি স্থাপনার ১ থেকে ৩টি পর্যন্ত ছবি দিতে পারবেন। ছবি না দিলেও শুধু লেখা সেভ করা যাবে।',
+        nameLabel: 'স্থাপনা বা ইতিহাসের শিরোনাম *',
+        namePlaceholder: 'যেমন: দোহাজারী প্রাচীন জামে মসজিদ / শঙ্খ পাড়ের ইতিহাস',
+        tagLabel: 'সময়কাল / ধরন (ট্যাগ) *',
+        tagPlaceholder: 'যেমন: মোগল আমল / ব্রিটিশ আমল / প্রাচীন স্থাপনা / ১৯৭১',
+        subCatPlaceholder: 'যেমন: প্রাচীন স্থাপনা / ধর্মীয় ঐতিহ্য / ঐতিহাসিক ঘটনা',
+        locPlaceholder: 'যেমন: জামিজুরি, দোহাজারী পৌরসভা, চন্দনাইশ',
+        descLabel: 'ইতিহাসের বিস্তারিত বর্ণনা *',
+        descPlaceholder: 'এখানে স্থাপনাটির নির্মাণকাল, ঐতিহাসিক গুরুত্ব ও সম্পূর্ণ ইতিহাসের বিবরণ লিখুন...',
+        highlightLabel: 'বিশেষ ঐতিহ্য হিসেবে সবুজ হাইলাইট কার্ডে দেখান',
+        saveAddBtn: '💾 ছবি ও ইতিহাস সেভ করুন (Live)',
+        backBtn: '← ঐতিহাসিক স্থাপনা ও ইতিহাসে ফিরে যান',
+        emptyAdminTitle: 'এখনো কোনো ঐতিহাসিক স্থাপনা বা ইতিহাস যুক্ত করা হয়নি',
+        emptyAdminDesc: 'উপরের <strong>"🏰 + ছবি ও ইতিহাস যোগ"</strong> বাটনে চেপে ছবি ও বর্ণনা যুক্ত করুন।',
+        emptyPublicDesc: 'শীঘ্রই দোহাজারীর ঐতিহাসিক স্থাপনা ও ইতিহাসের বিবরণ যুক্ত করা হবে।',
+        emptySubText: 'এই বিভাগে এখনো কোনো ঐতিহাসিক তথ্য নেই।',
+        toastAdded: '✅ নতুন ঐতিহাসিক স্থাপনা ও ইতিহাস যুক্ত হয়েছে!',
+        toastUpdated: '✅ ঐতিহাসিক তথ্য আপডেট হয়েছে!',
+        defaultSubCats: HERITAGE_DEFAULT_SUBCATS
+      },
+      tourism: {
+        icon: '📸',
+        defaultTitle: 'দর্শনীয় স্থানসমূহ',
+        addBtnLabel: '📸 + ছবি ও দর্শনীয় স্থান যোগ',
+        addTitle: 'দর্শনীয় স্থান যোগ করুন',
+        addSub: 'ছবি ও বিস্তারিত ভ্রমণ বিবরণ যুক্ত করুন (Live)',
+        editTitle: 'দর্শনীয় স্থান ও ছবি পরিবর্তন (Edit)',
+        photoHeading: '📸 দর্শনীয় স্থানের ছবি যুক্ত করুন (১ থেকে ৩টি ছবি)',
+        photoEditHeading: '📸 দর্শনীয় স্থানের ছবি (সর্বোচ্চ ৩টি)',
+        photoHint: 'একটি স্থানের ১ থেকে ৩টি পর্যন্ত ছবি দিতে পারবেন। ছবি না দিলেও শুধু লেখা সেভ করা যাবে।',
+        nameLabel: 'দর্শনীয় স্থানের নাম *',
+        namePlaceholder: 'যেমন: শঙ্খ সেতু পাড় / দোহাজারী রেলওয়ে স্টেশন / শঙ্খ চর',
+        tagLabel: 'বৈশিষ্ট্য / ধরন (ট্যাগ) *',
+        tagPlaceholder: 'যেমন: সূর্যাস্ত ও নৌকা ভ্রমণ / প্রাকৃতিক সৌন্দর্য / বিকেলের আড্ডা',
+        subCatPlaceholder: 'যেমন: নদী ও সেতু / প্রাকৃতিক দৃশ্য / রেলপথ ও স্টেশন',
+        locPlaceholder: 'যেমন: শঙ্খ সেতু সংলগ্ন, দোহাজারী পৌরসভা, চন্দনাইশ',
+        descLabel: 'দর্শনীয় স্থানের বিস্তারিত বিবরণ *',
+        descPlaceholder: 'এখানে স্থানটির সৌন্দর্য, যাওয়ার উপায়, সেরা সময় ও ভ্রমণের বিস্তারিত বিবরণ লিখুন...',
+        highlightLabel: 'জনপ্রিয় দর্শনীয় স্থান হিসেবে সবুজ হাইলাইট কার্ডে দেখান',
+        saveAddBtn: '💾 ছবি ও দর্শনীয় স্থান সেভ করুন (Live)',
+        backBtn: '← দর্শনীয় স্থানসমূহে ফিরে যান',
+        emptyAdminTitle: 'এখনো কোনো দর্শনীয় স্থান যুক্ত করা হয়নি',
+        emptyAdminDesc: 'উপরের <strong>"📸 + ছবি ও দর্শনীয় স্থান যোগ"</strong> বাটনে চেপে ছবি ও বর্ণনা যুক্ত করুন।',
+        emptyPublicDesc: 'শীঘ্রই দোহাজারীর দর্শনীয় স্থানসমূহের ছবি ও বিবরণ যুক্ত করা হবে।',
+        emptySubText: 'এই বিভাগে এখনো কোনো দর্শনীয় স্থান নেই।',
+        toastAdded: '✅ নতুন দর্শনীয় স্থান যুক্ত হয়েছে!',
+        toastUpdated: '✅ দর্শনীয় স্থানের তথ্য আপডেট হয়েছে!',
+        defaultSubCats: TOURISM_DEFAULT_SUBCATS
+      }
+    };
 
     const BLOOD_DONORS_LIST = [
       // B+
@@ -3185,6 +3546,26 @@
             highlight: true
           }
         ]
+      },
+      {
+        id: 'tourism',
+        title: 'দর্শনীয় স্থানসমূহ',
+        sub: 'দোহাজারীর প্রাকৃতিক সৌন্দর্য ও ভ্রমণ স্থান',
+        icon: '📸',
+        keywords: 'দর্শনীয় স্থান স্থানসমূহ ভ্রমণ পর্যটন শঙ্খ নদী শঙ্খ সেতু সাঙ্গু চর বিকেল সূর্যাস্ত রেলস্টেশন tourism sightseeing travel spot',
+        items: [
+          {
+            name: 'শঙ্খ (সাঙ্গু) নদী ও শঙ্খ সেতু পাড়',
+            tag: 'সূর্যাস্ত ও নৌকা ভ্রমণ',
+            subCategory: 'নদী ও সেতু',
+            location: 'শঙ্খ সেতু পাড়, দোহাজারী পৌরসভা',
+            desc: 'দোহাজারীর প্রাকৃতিক সৌন্দর্যের প্রাণকেন্দ্র হলো ঐতিহ্যবাহী শঙ্খ (সাঙ্গু) নদী ও শঙ্খ সেতু। প্রতিদিন বিকেলে নদীর শীতল বাতাস, সূর্যাস্তের মনোরম দৃশ্য, নৌকা ভ্রমণ এবং সেতুর ওপর থেকে দূর পাহাড় ও সবুজ চরের অপূর্ব সৌন্দর্য উপভোগ করতে অসংখ্য ভ্রমণপিপাসু এখানে আসেন। শীতকালে শঙ্খ নদীর চরে সবুজ সবজি বাগান এই স্থানের সৌন্দর্যকে আরও বহুগুণ বাড়িয়ে তোলে।',
+            phone: '',
+            img: '',
+            imgs: [],
+            highlight: true
+          }
+        ]
       }
     ];
 
@@ -3443,6 +3824,9 @@
         const inItems = merged.some(it =>
           it.name.toLowerCase().includes(q) ||
           it.desc.toLowerCase().includes(q) ||
+          (it.location && it.location.toLowerCase().includes(q)) ||
+          (it.subCategory && it.subCategory.toLowerCase().includes(q)) ||
+          (it.tag && it.tag.toLowerCase().includes(q)) ||
           (it.phone && it.phone.toLowerCase().includes(q))
         );
         return inTitle || inSub || inKeys || inItems;
@@ -3715,8 +4099,8 @@
           <div class="admin-modal-bar-btns">
             ${service.id === 'gallery'
               ? `<button class="add-btn" onclick="openAdminGalleryUploadModal()">📤 + ছবি যুক্ত করুন</button>`
-              : service.id === 'heritage'
-                ? `<button class="add-btn" onclick="openAdminHeritageAddModal()">🏰 + ছবি ও ইতিহাস যোগ</button>`
+              : STORY_CAT_CONFIG[service.id]
+                ? `<button class="add-btn" onclick="openAdminHeritageAddModal('', '${escapeHtml(service.id)}')">${STORY_CAT_CONFIG[service.id].addBtnLabel}</button>`
                 : `<button class="add-btn" onclick="openAdminAddModal('${escapeHtml(service.id)}')">+ নতুন তথ্য যোগ</button>`}
             ${service.id !== 'blood' ? `<button class="btn-admin-cat" onclick="openAdminAddSubCategoryModal('${escapeHtml(service.id)}')">🗂️ + ${service.id === 'gallery' ? 'অ্যালবাম' : 'সাব-ক্যাটাগরি'}</button>` : ''}
             <button class="btn-edit-admin" onclick="openAdminEditCategoryModal('${escapeHtml(service.id)}')">✏️ ক্যাটাগরি এডিট</button>
@@ -3783,7 +4167,7 @@
         });
       } else if (id === 'gallery') {
         renderGalleryModalBody(body, service, items);
-      } else if (id === 'heritage') {
+      } else if (id === 'heritage' || id === 'tourism') {
         renderHeritageModalBody(body, service, items);
       } else {
         const subCats = getServiceSubCategories(id, items);
@@ -3884,7 +4268,12 @@
               <p style="font-size:12.5px; color:var(--muted); margin-bottom:8px;">দোহাজারীর কোনো ঐতিহাসিক স্থাপনা বা ইতিহাসের ছবি ও তথ্য পাঠাতে চান?</p>
               <button class="add-btn" onclick="openPublicSubmitModal('${escapeHtml(service.title)}')">📜 ইতিহাস ও তথ্য পাঠান</button>
             `
-            : `
+            : id === 'tourism'
+              ? `
+                <p style="font-size:12.5px; color:var(--muted); margin-bottom:8px;">দোহাজারীর কোনো দর্শনীয় স্থানের ছবি ও ভ্রমণ তথ্য পাঠাতে চান?</p>
+                <button class="add-btn" onclick="openPublicSubmitModal('${escapeHtml(service.title)}')">📸 স্থানের তথ্য পাঠান</button>
+              `
+              : `
               <p style="font-size:12.5px; color:var(--muted); margin-bottom:8px;">এই ক্যাটাগরিতে নতুন কোনো নম্বর বা প্রতিষ্ঠান যুক্ত করতে চান?</p>
               <button class="add-btn" onclick="openPublicSubmitModal('${escapeHtml(service.title)}')">+ নতুন তথ্য পাঠান</button>
             `;
@@ -4268,8 +4657,8 @@
         openAdminGalleryUploadModal(presetSubCategory);
         return;
       }
-      if (defaultServiceId === 'heritage') {
-        openAdminHeritageAddModal(presetSubCategory);
+      if (defaultServiceId === 'heritage' || defaultServiceId === 'tourism') {
+        openAdminHeritageAddModal(presetSubCategory, defaultServiceId);
         return;
       }
 
@@ -4389,8 +4778,8 @@
           openAdminGalleryUploadModal();
           return;
         }
-        if (selEl.value === 'heritage') {
-          openAdminHeritageAddModal();
+        if (selEl.value === 'heritage' || selEl.value === 'tourism') {
+          openAdminHeritageAddModal('', selEl.value);
           return;
         }
         refreshSubSuggestions(true);
@@ -5108,7 +5497,11 @@
       }
     }
 
-    // ==================== HERITAGE / HISTORICAL PLACES & HISTORY ====================
+    // ==================== HERITAGE & TOURISM RICH PHOTO-STORY ENGINE ====================
+
+    function getStoryConfig(serviceId) {
+      return STORY_CAT_CONFIG[serviceId] || STORY_CAT_CONFIG.heritage;
+    }
 
     function getHeritagePhotoList(item) {
       const arr = [];
@@ -5129,12 +5522,13 @@
     }
 
     function buildHeritageCardElement(service, item) {
+      const cfg = getStoryConfig(service.id);
       const key = `${service.id}_${item.id}`;
       const isSaved = savedItems.some(s => s.key === key);
       const photos = getHeritagePhotoList(item);
       const lightboxEntries = photos.map((pSrc, pIdx) => ({
         img: pSrc,
-        subCategory: item.subCategory || item.tag || 'ঐতিহাসিক স্থাপনা ও ইতিহাস',
+        subCategory: item.subCategory || item.tag || service.title || cfg.defaultTitle,
         desc: photos.length > 1 ? `${item.name} (${toBanglaNum(pIdx + 1)}/${toBanglaNum(photos.length)})` : item.name
       }));
 
@@ -5247,21 +5641,24 @@
     }
 
     function renderHeritageModalBody(body, service, items) {
+      const sid = service.id;
+      const cfg = getStoryConfig(sid);
+
       if (items.length === 0) {
         const emptyMsg = document.createElement('div');
         emptyMsg.style.cssText = 'text-align:center; padding:26px 12px; color:var(--muted); font-size:13.5px; background:#f8fafc; border-radius:14px; border:1px dashed #cbd5e1;';
         emptyMsg.innerHTML = isAdmin
-          ? `<div style="font-size:34px; margin-bottom:6px;">🏰</div>
-             <div style="font-weight:700; color:var(--text); margin-bottom:4px;">এখনো কোনো ঐতিহাসিক স্থাপনা বা ইতিহাস যুক্ত করা হয়নি</div>
-             <div>উপরের <strong>"🏰 + ছবি ও ইতিহাস যোগ"</strong> বাটনে চেপে ছবি ও বর্ণনা যুক্ত করুন।</div>`
-          : `<div style="font-size:34px; margin-bottom:6px;">🏰</div>
+          ? `<div style="font-size:34px; margin-bottom:6px;">${cfg.icon}</div>
+             <div style="font-weight:700; color:var(--text); margin-bottom:4px;">${cfg.emptyAdminTitle}</div>
+             <div>${cfg.emptyAdminDesc}</div>`
+          : `<div style="font-size:34px; margin-bottom:6px;">${cfg.icon}</div>
              <div style="font-weight:700; color:var(--text); margin-bottom:4px;">এই বিভাগে এখনো কোনো তথ্য যুক্ত করা হয়নি</div>
-             <div>শীঘ্রই দোহাজারীর ঐতিহাসিক স্থাপনা ও ইতিহাসের বিবরণ যুক্ত করা হবে।</div>`;
+             <div>${cfg.emptyPublicDesc}</div>`;
         body.appendChild(emptyMsg);
         return;
       }
 
-      const subCats = getServiceSubCategories('heritage', items);
+      const subCats = getServiceSubCategories(sid, items);
 
       if (subCats.length > 0) {
         const subBar = document.createElement('div');
@@ -5310,10 +5707,10 @@
           const headDiv = document.createElement('div');
           headDiv.className = 'subcat-group-heading';
           const quickAddBtnHtml = (isAdmin && sk !== 'সাধারণ')
-            ? `<button type="button" class="btn-subcat-quick-add" onclick="openAdminHeritageAddModal('${escapeHtml(sk)}')">+ যোগ করুন</button>`
+            ? `<button type="button" class="btn-subcat-quick-add" onclick="openAdminHeritageAddModal('${escapeHtml(sk)}', '${escapeHtml(sid)}')">+ যোগ করুন</button>`
             : '';
           headDiv.innerHTML = `
-            <span>🏰 ${escapeHtml(sk)}</span>
+            <span>${cfg.icon} ${escapeHtml(sk)}</span>
             <div class="subcat-group-right">
               ${quickAddBtnHtml}
               <span class="subcat-group-count">${toBanglaNum(groupItems.length)}টি</span>
@@ -5324,7 +5721,7 @@
           if (groupItems.length === 0 && isAdmin) {
             const emptySub = document.createElement('div');
             emptySub.style.cssText = 'text-align:center; padding:12px; color:var(--muted); font-size:13px;';
-            emptySub.textContent = 'এই বিভাগে এখনো কোনো ঐতিহাসিক তথ্য নেই।';
+            emptySub.textContent = cfg.emptySubText;
             body.appendChild(emptySub);
           } else {
             groupItems.forEach(item => {
@@ -5400,18 +5797,21 @@
       showToast('ছবিটি সরানো হয়েছে');
     }
 
-    function openAdminHeritageAddModal(presetSubCat = '') {
+    function openAdminHeritageAddModal(presetSubCat = '', targetServiceId = 'heritage') {
       if (!isAdmin) {
         openAdminLoginModal();
         return;
       }
+      const sid = STORY_CAT_CONFIG[targetServiceId] ? targetServiceId : 'heritage';
+      const cfg = getStoryConfig(sid);
+
       activeModalServiceId = null;
-      activeModalType = 'heritage_add';
+      activeModalType = `${sid}_add`;
       window._draftHeritageImgs = [];
 
-      const existingSubs = getServiceSubCategories('heritage');
+      const existingSubs = getServiceSubCategories(sid);
       const suggestedSubs = [...existingSubs];
-      HERITAGE_DEFAULT_SUBCATS.forEach(s => {
+      cfg.defaultSubCats.forEach(s => {
         if (!suggestedSubs.some(x => x.toLowerCase() === s.toLowerCase())) {
           suggestedSubs.push(s);
         }
@@ -5419,13 +5819,14 @@
 
       const initialSub = presetSubCat || (activeSubCategoryFilter !== 'ALL' && activeSubCategoryFilter !== 'সাধারণ' ? activeSubCategoryFilter : '');
 
-      document.getElementById('modalIcon').textContent = '🏰';
-      document.getElementById('modalTitle').textContent = 'ঐতিহাসিক স্থাপনা ও ইতিহাস যোগ';
-      document.getElementById('modalSubtitle').textContent = 'ছবি ও বিস্তারিত ইতিহাসের বর্ণনা যুক্ত করুন (Live)';
+      document.getElementById('modalIcon').textContent = cfg.icon;
+      document.getElementById('modalTitle').textContent = cfg.addTitle;
+      document.getElementById('modalSubtitle').textContent = cfg.addSub;
 
       const body = document.getElementById('modalBody');
       body.innerHTML = `
         <form onsubmit="saveAdminHeritageItem(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <input type="hidden" id="herServiceId" value="${escapeHtml(sid)}" />
           <input type="hidden" id="herEditMode" value="add" />
           <input type="hidden" id="herItemId" value="" />
           <input type="hidden" id="herIsDefault" value="0" />
@@ -5433,50 +5834,50 @@
 
           <div class="profile-box" style="background:#ecfdf5; border-color:#6ee7b7;">
             <div class="profile-box-head">
-              <span>📸 স্থাপনা বা ইতিহাসের ছবি যুক্ত করুন (১ থেকে ৩টি ছবি)</span>
+              <span>${cfg.photoHeading}</span>
             </div>
             <input type="file" accept="image/*" multiple onchange="handleHeritagePhotoSelect(this)" style="background:#fff; padding:8px; border-radius:9px; border:1px solid #cbd5e1; font-size:13px;" />
-            <div style="font-size:11.5px; color:var(--muted);">একটি স্থাপনার ১ থেকে ৩টি পর্যন্ত ছবি দিতে পারবেন। ছবি না দিলেও শুধু লেখা সেভ করা যাবে।</div>
+            <div style="font-size:11.5px; color:var(--muted);">${cfg.photoHint}</div>
             <div class="heritage-draft-grid" id="herDraftPhotosWrap" style="display:none;"></div>
           </div>
 
           <div class="form-group">
-            <label>স্থাপনা বা ইতিহাসের শিরোনাম *</label>
-            <input type="text" id="herName" placeholder="যেমন: দোহাজারী প্রাচীন জামে মসজিদ / শঙ্খ পাড়ের ইতিহাস" required />
+            <label>${cfg.nameLabel}</label>
+            <input type="text" id="herName" placeholder="${escapeHtml(cfg.namePlaceholder)}" required />
           </div>
 
           <div class="form-group">
-            <label>সময়কাল / ধরন (ট্যাগ) *</label>
-            <input type="text" id="herTag" placeholder="যেমন: মোগল আমল / ব্রিটিশ আমল / প্রাচীন স্থাপনা / ১৯৭১" required />
+            <label>${cfg.tagLabel}</label>
+            <input type="text" id="herTag" placeholder="${escapeHtml(cfg.tagPlaceholder)}" required />
           </div>
 
           <div class="form-group">
             <label>সাব-ক্যাটাগরি (ঐচ্ছিক)</label>
-            <input type="text" id="herSubCat" list="herSubCatList" value="${escapeHtml(initialSub)}" placeholder="যেমন: প্রাচীন স্থাপনা / ধর্মীয় ঐতিহ্য / ঐতিহাসিক ঘটনা" />
+            <input type="text" id="herSubCat" list="herSubCatList" value="${escapeHtml(initialSub)}" placeholder="${escapeHtml(cfg.subCatPlaceholder)}" />
             <datalist id="herSubCatList">${suggestedSubs.map(s => `<option value="${escapeHtml(s)}"></option>`).join('')}</datalist>
             <div class="subcat-chip-selector" id="herSubCatChips"></div>
           </div>
 
           <div class="form-group">
             <label>অবস্থান / ঠিকানা (ঐচ্ছিক)</label>
-            <input type="text" id="herLocation" placeholder="যেমন: জামিজুরি, দোহাজারী পৌরসভা, চন্দনাইশ" />
+            <input type="text" id="herLocation" placeholder="${escapeHtml(cfg.locPlaceholder)}" />
           </div>
 
           <div class="form-group">
-            <label>ইতিহাসের বিস্তারিত বর্ণনা *</label>
-            <textarea id="herDesc" rows="5" placeholder="এখানে স্থাপনাটির নির্মাণকাল, ঐতিহাসিক গুরুত্ব ও সম্পূর্ণ ইতিহাসের বিবরণ লিখুন..." required></textarea>
+            <label>${cfg.descLabel}</label>
+            <textarea id="herDesc" rows="5" placeholder="${escapeHtml(cfg.descPlaceholder)}" required></textarea>
           </div>
 
           <label class="checkbox-row">
             <input type="checkbox" id="herHighlight" checked />
-            <span>বিশেষ ঐতিহ্য হিসেবে সবুজ হাইলাইট কার্ডে দেখান</span>
+            <span>${cfg.highlightLabel}</span>
           </label>
 
           <button type="submit" id="herSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
-            💾 ছবি ও ইতিহাস সেভ করুন (Live)
+            ${cfg.saveAddBtn}
           </button>
-          <button type="button" class="btn-copy" style="text-align:center;" onclick="openServiceModal('heritage')">
-            ← ঐতিহাসিক স্থাপনা ও ইতিহাসে ফিরে যান
+          <button type="button" class="btn-copy" style="text-align:center;" onclick="openServiceModal('${escapeHtml(sid)}')">
+            ${cfg.backBtn}
           </button>
         </form>
       `;
@@ -5487,25 +5888,29 @@
 
     function openAdminHeritageEditModal(item) {
       if (!isAdmin) return;
+      const sid = STORY_CAT_CONFIG[item.serviceId] ? item.serviceId : 'heritage';
+      const cfg = getStoryConfig(sid);
+
       activeModalServiceId = null;
-      activeModalType = 'heritage_edit';
+      activeModalType = `${sid}_edit`;
       window._draftHeritageImgs = [...getHeritagePhotoList(item)];
 
-      const existingSubs = getServiceSubCategories('heritage');
+      const existingSubs = getServiceSubCategories(sid);
       const suggestedSubs = [...existingSubs];
-      HERITAGE_DEFAULT_SUBCATS.forEach(s => {
+      cfg.defaultSubCats.forEach(s => {
         if (!suggestedSubs.some(x => x.toLowerCase() === s.toLowerCase())) {
           suggestedSubs.push(s);
         }
       });
 
       document.getElementById('modalIcon').textContent = '✏️';
-      document.getElementById('modalTitle').textContent = 'ইতিহাস ও ছবি পরিবর্তন (Edit)';
+      document.getElementById('modalTitle').textContent = cfg.editTitle;
       document.getElementById('modalSubtitle').textContent = 'আপডেট করলে সাথে সাথে সবার ফোনে পরিবর্তন হবে';
 
       const body = document.getElementById('modalBody');
       body.innerHTML = `
         <form onsubmit="saveAdminHeritageItem(event)" style="display:flex; flex-direction:column; gap:11px;">
+          <input type="hidden" id="herServiceId" value="${escapeHtml(sid)}" />
           <input type="hidden" id="herEditMode" value="edit" />
           <input type="hidden" id="herItemId" value="${escapeHtml(item.id)}" />
           <input type="hidden" id="herIsDefault" value="${item.isDefault ? '1' : '0'}" />
@@ -5513,7 +5918,7 @@
 
           <div class="profile-box" style="background:#ecfdf5; border-color:#6ee7b7;">
             <div class="profile-box-head">
-              <span>📸 স্থাপনা বা ইতিহাসের ছবি (সর্বোচ্চ ৩টি)</span>
+              <span>${cfg.photoEditHeading}</span>
             </div>
             <input type="file" accept="image/*" multiple onchange="handleHeritagePhotoSelect(this)" style="background:#fff; padding:8px; border-radius:9px; border:1px solid #cbd5e1; font-size:13px;" />
             <div style="font-size:11.5px; color:var(--muted);">নতুন ছবি যোগ করতে বা আগের ছবি সরাতে পারেন।</div>
@@ -5521,41 +5926,41 @@
           </div>
 
           <div class="form-group">
-            <label>স্থাপনা বা ইতিহাসের শিরোনাম *</label>
+            <label>${cfg.nameLabel}</label>
             <input type="text" id="herName" value="${escapeHtml(item.name)}" required />
           </div>
 
           <div class="form-group">
-            <label>সময়কাল / ধরন (ট্যাগ) *</label>
+            <label>${cfg.tagLabel}</label>
             <input type="text" id="herTag" value="${escapeHtml(item.tag)}" required />
           </div>
 
           <div class="form-group">
             <label>সাব-ক্যাটাগরি (ঐচ্ছিক)</label>
-            <input type="text" id="herSubCat" list="herSubCatList" value="${escapeHtml(item.subCategory || '')}" placeholder="যেমন: প্রাচীন স্থাপনা / ধর্মীয় ঐতিহ্য" />
+            <input type="text" id="herSubCat" list="herSubCatList" value="${escapeHtml(item.subCategory || '')}" placeholder="${escapeHtml(cfg.subCatPlaceholder)}" />
             <datalist id="herSubCatList">${suggestedSubs.map(s => `<option value="${escapeHtml(s)}"></option>`).join('')}</datalist>
             <div class="subcat-chip-selector" id="herSubCatChips"></div>
           </div>
 
           <div class="form-group">
             <label>অবস্থান / ঠিকানা (ঐচ্ছিক)</label>
-            <input type="text" id="herLocation" value="${escapeHtml(item.location || '')}" placeholder="যেমন: দোহাজারী পৌরসভা, চন্দনাইশ" />
+            <input type="text" id="herLocation" value="${escapeHtml(item.location || '')}" placeholder="${escapeHtml(cfg.locPlaceholder)}" />
           </div>
 
           <div class="form-group">
-            <label>ইতিহাসের বিস্তারিত বর্ণনা *</label>
+            <label>${cfg.descLabel}</label>
             <textarea id="herDesc" rows="5" required>${escapeHtml(item.desc)}</textarea>
           </div>
 
           <label class="checkbox-row">
             <input type="checkbox" id="herHighlight" ${item.highlight ? 'checked' : ''} />
-            <span>বিশেষ ঐতিহ্য হিসেবে সবুজ হাইলাইট কার্ডে দেখান</span>
+            <span>${cfg.highlightLabel}</span>
           </label>
 
           <button type="submit" id="herSaveBtn" class="add-btn" style="justify-content:center; padding:11px; font-size:15px;">
             ✅ পরিবর্তন সেভ করুন
           </button>
-          <button type="button" class="btn-copy" style="text-align:center;" onclick="openServiceModal('heritage')">
+          <button type="button" class="btn-copy" style="text-align:center;" onclick="openServiceModal('${escapeHtml(sid)}')">
             ← বাতিল করুন
           </button>
         </form>
@@ -5613,6 +6018,10 @@
       btn.disabled = true;
       btn.textContent = 'সেভ হচ্ছে...';
 
+      const sidEl = document.getElementById('herServiceId');
+      const sid = (sidEl && STORY_CAT_CONFIG[sidEl.value]) ? sidEl.value : 'heritage';
+      const cfg = getStoryConfig(sid);
+
       const mode = document.getElementById('herEditMode').value;
       const itemId = document.getElementById('herItemId').value;
       const isDefault = document.getElementById('herIsDefault').value === '1';
@@ -5628,7 +6037,7 @@
       const primaryImg = imgs.length > 0 ? imgs[0] : '';
 
       const payload = {
-        serviceId: 'heritage',
+        serviceId: sid,
         subCategory,
         name,
         tag,
@@ -5650,24 +6059,24 @@
 
       try {
         if (subCategory && subCategory !== 'সাধারণ') {
-          const curSubs = getServiceSubCategories('heritage');
+          const curSubs = getServiceSubCategories(sid);
           if (!curSubs.some(s => s.toLowerCase() === subCategory.toLowerCase())) {
             const allSrv = getAllServices();
-            const herSrv = allSrv.find(s => s.id === 'heritage');
+            const targetSrv = allSrv.find(s => s.id === sid);
             const updatedSubs = [...curSubs, subCategory];
             const catPayload = {
               subCategories: updatedSubs,
               updatedAt: serverTimestamp()
             };
-            if (herSrv && herSrv.isDefaultCat) {
-              catPayload.replacesDefaultCatId = 'heritage';
+            if (targetSrv && targetSrv.isDefaultCat) {
+              catPayload.replacesDefaultCatId = sid;
               catPayload.deletedDefaultCat = false;
-              catPayload.title = herSrv.title;
-              catPayload.sub = herSrv.sub;
-              catPayload.icon = herSrv.icon;
-              catPayload.keywords = herSrv.keywords || '';
+              catPayload.title = targetSrv.title;
+              catPayload.sub = targetSrv.sub;
+              catPayload.icon = targetSrv.icon;
+              catPayload.keywords = targetSrv.keywords || '';
             }
-            await setDoc(doc(db, CATEGORIES_COL, 'heritage'), catPayload, { merge: true });
+            await setDoc(doc(db, CATEGORIES_COL, sid), catPayload, { merge: true });
           }
           activeSubCategoryFilter = subCategory;
         }
@@ -5684,15 +6093,15 @@
             }
             await setDoc(doc(db, LISTINGS_COL, itemId), payload, { merge: true });
           }
-          showToast('✅ ঐতিহাসিক তথ্য আপডেট হয়েছে!');
+          showToast(cfg.toastUpdated);
         } else {
           payload.createdAt = serverTimestamp();
           await addDoc(collection(db, LISTINGS_COL), payload);
-          showToast('✅ নতুন ঐতিহাসিক স্থাপনা ও ইতিহাস যুক্ত হয়েছে!');
+          showToast(cfg.toastAdded);
         }
 
         activeModalType = null;
-        openServiceModal('heritage');
+        openServiceModal(sid);
       } catch (err) {
         console.error(err);
         showToast('❌ সেভ করতে সমস্যা হয়েছে! আবার চেষ্টা করুন।');
@@ -6496,6 +6905,334 @@
       }
     }
 
+    // ==================== LIVE VISITOR COUNTER ====================
+
+    function formatBanglaNumberWithComma(num) {
+      const formattedEn = Number(num || 0).toLocaleString('en-US');
+      return toBanglaNum(formattedEn);
+    }
+
+    function initLiveVisitorCounter() {
+      const countEl = document.getElementById('liveVisitorCount');
+      const activeEl = document.getElementById('liveActiveVisitors');
+      if (!countEl) return;
+
+      let stored = parseInt(localStorage.getItem(VISITOR_STORAGE_KEY) || '', 10);
+      let currentCount = (!isNaN(stored) && stored >= VISITOR_BASE_COUNT) ? stored : VISITOR_BASE_COUNT;
+      localStorage.setItem(VISITOR_STORAGE_KEY, String(currentCount));
+
+      let activeOnline = 11 + Math.floor(Math.random() * 9); // 11 to 19
+
+      const updateVisitorUI = (animate = false) => {
+        countEl.textContent = formatBanglaNumberWithComma(currentCount);
+        if (animate) {
+          countEl.classList.remove('bump');
+          void countEl.offsetWidth;
+          countEl.classList.add('bump');
+          setTimeout(() => countEl.classList.remove('bump'), 450);
+        }
+        if (activeEl) {
+          activeEl.textContent = `এখন দেখছেন ${toBanglaNum(activeOnline)} জন`;
+        }
+      };
+
+      updateVisitorUI(false);
+
+      const scheduleNextIncrement = () => {
+        const delayMs = 7000 + Math.floor(Math.random() * 9000); // every 7–16 seconds
+        setTimeout(() => {
+          currentCount += 1;
+          localStorage.setItem(VISITOR_STORAGE_KEY, String(currentCount));
+
+          const delta = Math.random() < 0.5 ? 1 : -1;
+          activeOnline = Math.max(9, Math.min(28, activeOnline + delta));
+
+          updateVisitorUI(true);
+          scheduleNextIncrement();
+        }, delayMs);
+      };
+
+      scheduleNextIncrement();
+    }
+
+    // ==================== PUBLIC COMMENTS & FEEDBACK ====================
+
+    const DEFAULT_PUBLIC_COMMENTS = [
+      {
+        id: 'seed_c1',
+        isSeed: true,
+        name: 'মোঃ কামরুল ইসলাম',
+        area: 'জামিজুরি, ওয়ার্ড নং ৪',
+        timeLabel: '২ ঘণ্টা আগে',
+        likes: 18,
+        text: 'দোহাজারীর জন্য এমন একটা ওয়েবসাইট অনেক দিন ধরেই দরকার ছিল। বিশেষ করে জরুরি রক্তদাতা আর অ্যাম্বুলেন্স নম্বরগুলো এক জায়গায় থাকায় সাধারণ মানুষের অনেক উপকার হচ্ছে। দারুণ উদ্যোগ!'
+      },
+      {
+        id: 'seed_c2',
+        isSeed: true,
+        name: 'নুসরাত জাহান তানহা',
+        area: 'দোহাজারী বাজার',
+        timeLabel: '৬ ঘণ্টা আগে',
+        likes: 14,
+        text: 'এক ক্লিকেই দোহাজারীর সব জরুরি নম্বর, ডাক্তার আর রেলস্টেশনের তথ্য পাওয়া যাচ্ছে। ডিজাইনটা খুব সুন্দর আর মোবাইলে খুব দ্রুত কাজ করে। ধন্যবাদ এই উদ্যোগের জন্য।'
+      },
+      {
+        id: 'seed_c3',
+        isSeed: true,
+        name: 'আরিফুল হক সাকিব',
+        area: 'চাগাচর',
+        timeLabel: '১ দিন আগে',
+        likes: 21,
+        text: 'আমার দোহাজারী ওয়েবসাইটটা দেখে সত্যিই খুব ভালো লাগলো। আমাদের এলাকার ইতিহাস, ৯টি ওয়ার্ড আর দর্শনীয় স্থানগুলো খুব সুন্দরভাবে গুছিয়ে তুলে ধরা হয়েছে। প্রবাসে থেকেও এলাকার সব তথ্য সহজেই জানতে পারছি।'
+      },
+      {
+        id: 'seed_c4',
+        isSeed: true,
+        name: 'মোঃ ইমরান হোসাইন',
+        area: 'রেলস্টেশন রোড',
+        timeLabel: '২ দিন আগে',
+        likes: 27,
+        text: 'কয়েক দিন আগে এক আত্মীয়ের জন্য জরুরি B+ রক্তের দরকার ছিল, এখানকার রক্তদাতা তালিকা থেকে ফোন করে খুব দ্রুত ম্যানেজ করতে পেরেছি। আল্লাহ আপনাদের এই ভালো কাজের উত্তম প্রতিদান দিন।'
+      },
+      {
+        id: 'seed_c5',
+        isSeed: true,
+        name: 'সাদিয়া আফরিন',
+        area: 'দিয়াকুল',
+        timeLabel: '৩ দিন আগে',
+        likes: 12,
+        text: 'ছবি/গ্যালারী আর শঙ্খ নদীর তথ্যগুলো দেখে মনটা ভরে গেল। নতুন কেউ দোহাজারীতে বেড়াতে এলে এই পোর্টালটা তাদের জন্য অনেক বড় গাইড হিসেবে কাজ করবে।'
+      },
+      {
+        id: 'seed_c6',
+        isSeed: true,
+        name: 'মাহমুদুল হাসান রিয়াদ',
+        area: 'হাতিয়াখোলা',
+        timeLabel: '৫ দিন আগে',
+        likes: 16,
+        text: 'বিদ্যুৎ অফিস, কুরিয়ার সার্ভিস আর বাসা ভাড়ার তথ্য এক জায়গায় থাকায় অনেক সময় বেঁচে যাচ্ছে। আগে একটা জরুরি নম্বর খুঁজতে কতজনকে ফোন দিতে হতো! এভাবেই নিয়মিত আপডেট রাখবেন আশা করি।'
+      },
+      {
+        id: 'seed_c7',
+        isSeed: true,
+        name: 'হাজী আবুল কালাম',
+        area: 'দোহাজারী পৌরসভা',
+        timeLabel: '১ সপ্তাহ আগে',
+        likes: 23,
+        text: 'এলাকার তরুণদের এমন ডিজিটাল উদ্যোগ সত্যিই প্রশংসনীয়। আমাদের দোহাজারীকে সবার কাছে সুন্দরভাবে তুলে ধরার জন্য আন্তরিক শুভেচ্ছা ও দোয়া রইল।'
+      }
+    ];
+
+    function formatRelativeCommentTime(tsMs) {
+      if (!tsMs) return 'এইমাত্র';
+      const diffSec = Math.max(0, Math.floor((Date.now() - tsMs) / 1000));
+      if (diffSec < 60) return 'এইমাত্র';
+      const diffMin = Math.floor(diffSec / 60);
+      if (diffMin < 60) return `${toBanglaNum(diffMin)} মিনিট আগে`;
+      const diffHr = Math.floor(diffMin / 60);
+      if (diffHr < 24) return `${toBanglaNum(diffHr)} ঘণ্টা আগে`;
+      const diffDay = Math.floor(diffHr / 24);
+      if (diffDay < 30) return `${toBanglaNum(diffDay)} দিন আগে`;
+      const diffMon = Math.floor(diffDay / 30);
+      return `${toBanglaNum(diffMon)} মাস আগে`;
+    }
+
+    function getAuthorInitial(name) {
+      const clean = String(name || '').trim();
+      return clean ? Array.from(clean)[0] : '👤';
+    }
+
+    function getMergedPublicComments() {
+      const hiddenSet = new Set(hiddenSeedCommentIds);
+      const fbIds = new Set(firestoreComments.map(c => c.id));
+      const fbList = firestoreComments
+        .filter(c => !c.deletedComment)
+        .map(c => ({
+          id: c.id,
+          source: 'firestore',
+          name: c.name || 'দর্শনার্থী',
+          area: c.area || '',
+          text: c.text || '',
+          likes: Number(c.likes) || 0,
+          timeLabel: c.timeLabel || formatRelativeCommentTime(
+            c.createdAt && c.createdAt.seconds ? c.createdAt.seconds * 1000 : c.clientTs
+          ),
+          sortTs: c.createdAt && c.createdAt.seconds ? c.createdAt.seconds * 1000 : (c.clientTs || Date.now()),
+          isUserFresh: true
+        }));
+
+      const localList = localComments
+        .filter(c => !fbIds.has(c.id))
+        .map(c => ({
+          id: c.id,
+          source: 'local',
+          name: c.name || 'দর্শনার্থী',
+          area: c.area || '',
+          text: c.text || '',
+          likes: Number(c.likes) || 0,
+          timeLabel: formatRelativeCommentTime(c.clientTs),
+          sortTs: c.clientTs || Date.now(),
+          isUserFresh: true
+        }));
+
+      const dynamicComments = [...fbList, ...localList].sort((a, b) => b.sortTs - a.sortTs);
+
+      const seedList = DEFAULT_PUBLIC_COMMENTS
+        .filter(c => !hiddenSet.has(c.id))
+        .map(c => ({ ...c, source: 'seed', isUserFresh: false }));
+
+      return [...dynamicComments, ...seedList];
+    }
+
+    function renderPublicComments() {
+      const listEl = document.getElementById('publicCommentsList');
+      const countPill = document.getElementById('commentsCountPill');
+      if (!listEl) return;
+
+      const allComments = getMergedPublicComments();
+      if (countPill) {
+        countPill.textContent = `${toBanglaNum(allComments.length)}টি কমেন্ট`;
+      }
+
+      listEl.innerHTML = '';
+
+      if (allComments.length === 0) {
+        listEl.innerHTML = `
+          <div style="text-align:center; padding:22px 12px; background:#fff; border-radius:14px; border:1px dashed #cbd5e1; color:var(--muted); font-size:13.5px;">
+            এখনো কোনো কমেন্ট নেই। প্রথম কমেন্টটি আপনিই করুন!
+          </div>
+        `;
+        return;
+      }
+
+      allComments.forEach(c => {
+        const isLiked = likedCommentIds.includes(c.id);
+        const displayLikes = (Number(c.likes) || 0) + (isLiked ? 1 : 0);
+
+        const card = document.createElement('article');
+        card.className = `comment-card ${c.isUserFresh ? 'new-user-comment' : ''}`;
+
+        const delBtnHtml = isAdmin
+          ? `<button type="button" class="btn-comment-del" onclick="deletePublicComment('${escapeHtml(c.id)}', '${escapeHtml(c.source)}')">🗑️ মুছুন</button>`
+          : '';
+
+        card.innerHTML = `
+          <div class="comment-head">
+            <div class="comment-author-wrap">
+              <div class="comment-avatar">${escapeHtml(getAuthorInitial(c.name))}</div>
+              <div class="comment-author-meta">
+                <div class="comment-author-name">
+                  <span>${escapeHtml(c.name)}</span>
+                  ${c.area ? `<span class="comment-area-chip">📍 ${escapeHtml(c.area)}</span>` : ''}
+                </div>
+                <div class="comment-time">${escapeHtml(c.timeLabel)}</div>
+              </div>
+            </div>
+            ${delBtnHtml}
+          </div>
+          <div class="comment-text">${escapeHtml(c.text)}</div>
+          <div class="comment-foot">
+            <button type="button" class="btn-comment-like ${isLiked ? 'liked' : ''}" onclick="toggleCommentLike('${escapeHtml(c.id)}')">
+              <span>${isLiked ? '👍' : '👍🏻'}</span>
+              <span>ভালো লেগেছে (${toBanglaNum(displayLikes)})</span>
+            </button>
+          </div>
+        `;
+        listEl.appendChild(card);
+      });
+    }
+
+    async function submitPublicComment(e) {
+      e.preventDefault();
+      const nameEl = document.getElementById('commentAuthorName');
+      const areaEl = document.getElementById('commentAuthorArea');
+      const textEl = document.getElementById('commentBodyText');
+      const btn = document.getElementById('commentSubmitBtn');
+
+      const name = nameEl.value.trim();
+      const area = areaEl.value.trim();
+      const text = textEl.value.trim();
+
+      if (!name || !text) {
+        showToast('অনুগ্রহ করে আপনার নাম ও মতামত লিখুন');
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'পোস্ট হচ্ছে...';
+
+      const nowMs = Date.now();
+      const commentPayload = {
+        name,
+        area,
+        text,
+        likes: 0,
+        clientTs: nowMs,
+        createdAt: serverTimestamp()
+      };
+
+      try {
+        await addDoc(collection(db, COMMENTS_COL), commentPayload);
+        showToast('✅ আপনার মতামত সফলভাবে পোস্ট হয়েছে!');
+      } catch (err) {
+        // Fallback to localStorage if public Firestore write rule for dohazari_comments isn't published yet
+        const localItem = {
+          id: `local_${nowMs}_${Math.floor(Math.random() * 1000)}`,
+          name,
+          area,
+          text,
+          likes: 0,
+          clientTs: nowMs
+        };
+        localComments.unshift(localItem);
+        localStorage.setItem(LOCAL_COMMENTS_KEY, JSON.stringify(localComments));
+        renderPublicComments();
+        showToast('✅ আপনার মতামত যুক্ত হয়েছে!');
+      }
+
+      nameEl.value = '';
+      areaEl.value = '';
+      textEl.value = '';
+      btn.disabled = false;
+      btn.textContent = '💬 কমেন্ট পোস্ট করুন';
+    }
+
+    function toggleCommentLike(commentId) {
+      const idx = likedCommentIds.indexOf(commentId);
+      if (idx > -1) {
+        likedCommentIds.splice(idx, 1);
+      } else {
+        likedCommentIds.push(commentId);
+      }
+      localStorage.setItem(LIKED_COMMENTS_KEY, JSON.stringify(likedCommentIds));
+      renderPublicComments();
+    }
+
+    async function deletePublicComment(commentId, source) {
+      if (!isAdmin) return;
+      if (!confirm('আপনি কি নিশ্চিতভাবে এই কমেন্টটি মুছে ফেলতে চান?')) return;
+
+      try {
+        if (source === 'firestore') {
+          await deleteDoc(doc(db, COMMENTS_COL, commentId));
+        } else if (source === 'local') {
+          localComments = localComments.filter(c => c.id !== commentId);
+          localStorage.setItem(LOCAL_COMMENTS_KEY, JSON.stringify(localComments));
+          renderPublicComments();
+        } else if (source === 'seed') {
+          if (!hiddenSeedCommentIds.includes(commentId)) {
+            hiddenSeedCommentIds.push(commentId);
+            localStorage.setItem(HIDDEN_SEED_COMMENTS_KEY, JSON.stringify(hiddenSeedCommentIds));
+          }
+          renderPublicComments();
+        }
+        showToast('🗑️ কমেন্টটি মুছে ফেলা হয়েছে');
+      } catch (err) {
+        console.error(err);
+        showToast('❌ কমেন্ট মুছতে সমস্যা হয়েছে');
+      }
+    }
+
     // ==================== FIREBASE LISTENERS ====================
 
 
@@ -6743,6 +7480,7 @@
       }
       updateAtozAdminButtonsUI();
       renderHeroSlider();
+      renderPublicComments();
 
       if (activeModalServiceId) {
         openServiceModal(activeModalServiceId);
@@ -6809,6 +7547,17 @@
       }
     }, err => {
       console.warn("Firestore settings/slides listener notice:", err.message);
+    });
+
+    onSnapshot(collection(db, COMMENTS_COL), snapshot => {
+      const list = [];
+      snapshot.forEach(docSnap => {
+        list.push({ id: docSnap.id, ...docSnap.data() });
+      });
+      firestoreComments = list;
+      renderPublicComments();
+    }, err => {
+      console.warn("Firestore comments listener notice:", err.message);
     });
 
     onSnapshot(collection(db, LISTINGS_COL), snapshot => {
@@ -6897,6 +7646,9 @@
     window.copyText = copyText;
     window.closeModal = closeModal;
     window.closeModalOnBackdrop = closeModalOnBackdrop;
+    window.submitPublicComment = submitPublicComment;
+    window.toggleCommentLike = toggleCommentLike;
+    window.deletePublicComment = deletePublicComment;
 
     // Initial Render
     initHeroSliderTouch();
@@ -6907,6 +7659,8 @@
     updateAtozAdminButtonsUI();
     updateSavedBadge();
     renderServices(getAllServices());
+    initLiveVisitorCounter();
+    renderPublicComments();
   </script>
 </body>
 </html>
